@@ -30,6 +30,7 @@ CSS = """
   --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
   --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --head:"Space Grotesk","Inter",system-ui,sans-serif;
+  --title:"Fraunces",Georgia,"Times New Roman",serif;
   color-scheme:light;
 }
 /* Couleur par thème */
@@ -46,23 +47,29 @@ a{color:inherit}
 .kick{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
 .dot{display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--c,var(--accent));margin-right:8px;vertical-align:1px}
 
-/* Barre du haut */
-.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);
+/* En-tête centré */
+.mast{text-align:center;padding:30px 0 22px;background:var(--card);border-bottom:1px solid var(--line)}
+.mast .kick{color:var(--muted);letter-spacing:.24em}
+.logo{display:inline-block;margin:10px 0 8px;font-family:var(--title);font-weight:800;font-size:clamp(46px,8vw,78px);
+  line-height:1;letter-spacing:-.025em;text-decoration:none;font-variation-settings:"opsz" 144}
+.logo span{font-family:var(--head);font-weight:700;font-size:.42em;vertical-align:.62em;margin-left:.18em;
+  background:var(--accent);color:var(--accent-ink);padding:.1em .32em;border-radius:.28em;letter-spacing:0}
+.tagline{font-family:var(--title);font-style:italic;font-size:17px;color:var(--muted)}
+.rule{width:64px;height:3px;background:var(--accent);border-radius:3px;margin:16px auto 0}
+/* Menu des thèmes */
+.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 90%,transparent);
   backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;gap:18px;min-height:62px;flex-wrap:wrap}
-.logo{font-family:var(--head);font-weight:700;font-size:24px;text-decoration:none;letter-spacing:-.02em;white-space:nowrap}
-.logo span{background:var(--accent);color:var(--accent-ink);padding:0 6px;border-radius:5px;margin-left:2px}
-.tagline{font-size:12px;line-height:1.3;color:var(--muted)}
-.top nav{margin-left:auto;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
-.top nav a{flex:none;text-decoration:none;font-size:13px;font-weight:500;padding:6px 10px;border-radius:8px;color:var(--muted)}
+.top nav{display:flex;justify-content:center;gap:4px;padding:10px 0;overflow-x:auto;scrollbar-width:none}
+@media (max-width:820px){ .top nav{justify-content:flex-start} }
+.top nav a{flex:none;text-decoration:none;font-size:13px;font-weight:500;padding:6px 11px;border-radius:8px;color:var(--muted)}
 .top nav a:hover{background:var(--card);color:var(--ink)}
 .top nav a.btn{background:var(--ink);color:var(--bg);font-weight:600}
 
 /* Titre du jour */
-.hero{padding:34px 0 10px}
+.hero{padding:34px 0 10px;text-align:center}
 .hero .kick{color:var(--accent)}
 .hero h1{font-family:var(--head);font-weight:700;font-size:clamp(26px,4vw,40px);line-height:1.15;
-  letter-spacing:-.02em;margin:10px 0 0;max-width:900px}
+  letter-spacing:-.02em;margin:10px auto 0;max-width:900px}
 .hero .meta{margin-top:12px;color:var(--muted);font-size:14px}
 .hero .meta a{color:var(--accent);text-decoration:none}
 
@@ -120,7 +127,7 @@ a{color:inherit}
 .arch .d{font-family:var(--mono);color:var(--accent);font-size:12px;text-transform:uppercase}
 .arch .t{font-family:var(--head);font-size:19px;line-height:1.3}
 .arch .n{font-family:var(--mono);font-size:12px;color:var(--muted);white-space:nowrap}
-@media (max-width:640px){ .arch a{grid-template-columns:1fr} .tagline{display:none} }
+@media (max-width:640px){ .arch a{grid-template-columns:1fr} }
 
 
 /* Icônes & logos */
@@ -141,7 +148,7 @@ footer a{color:var(--accent)}
 
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
          '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-         '<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700'
+         '<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,800;1,9..144,400&family=Space+Grotesk:wght@500;600;700'
          '&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">')
 
 # Icônes de thème (SVG maison, trait 2 px)
@@ -202,11 +209,13 @@ def page(title, body, desc=""):
 
 def topbar(prefix, sections=None):
     links = "".join(f'<a href="#{slug(s["theme"])}">{icon(s["theme"])}{e(s["theme"])}</a>' for s in (sections or []))
-    return f"""<header class="top"><div class="wrap">
+    return f"""<header class="mast"><div class="wrap">
+  <div class="kick">Veille quotidienne · Intelligence artificielle</div>
   <a class="logo" href="{prefix}index.html">Le Brief<span>IA</span></a>
-  <div class="tagline">La veille IA quotidienne<br>en 5 minutes, en français</div>
-  <nav>{links}<a class="btn" href="{prefix}archives/index.html">Archives</a></nav>
-</div></header>"""
+  <div class="tagline">L'actualité de l'IA en 5 minutes, chaque matin</div>
+  <div class="rule"></div>
+</div></header>
+<div class="top"><div class="wrap"><nav>{links}<a class="btn" href="{prefix}archives/index.html">Archives</a></nav></div></div>"""
 
 
 def footer(prefix):
