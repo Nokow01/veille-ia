@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-11",
+  "titre": "Les agents s'installent partout : Claude Duet ouvert à tous, Claude chez Google et Microsoft, OpenAI chiffre l'énergie d'une requête",
+  "essentiel": [
+    "Anthropic sort Claude Duet, son agent de travail proactif, de la préversion : il est disponible sans liste d'attente dans plus de 150 pays, mais pas encore en Europe.",
+    "Les modèles Claude entrent chez les concurrents : dans l'agent Gemini de Google pour les entreprises et dans Microsoft Copilot, avec un traitement des données dans l'UE.",
+    "OpenAI publie une étude : une requête ChatGPT médiane consomme 0,33 Wh d'électricité et une quantité d'eau infime dans ses centres de données."
+  ],
+  "sections": [
+    {
+      "theme": "Modèles & produits",
+      "articles": [
+        {
+          "titre": "Claude Duet sort de préversion dans plus de 150 pays",
+          "resume": "L'agent proactif d'Anthropic surveille les services connectés (e-mail, agenda, messageries) et lance des tâches de lui-même, en demandant une validation avant les actions sensibles comme un paiement ou une suppression. Il est ouvert sans liste d'attente aux abonnés Pro, Max, Ultra et Team, sauf dans l'EEE, au Royaume-Uni et en Suisse. Pour les offres Team, il sera activé le 17 décembre.",
+          "pourquoi": "Après l'agent qu'on sollicite, voici l'agent qui prend l'initiative : les utilisateurs européens, eux, restent pour l'instant à l'écart.",
+          "source": "Anthropic",
+          "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+          "importance": 3
+        },
+        {
+          "titre": "L'agent Gemini de Google accueille les modèles Claude, OpenAI suivra",
+          "resume": "Fait nouveau depuis le lancement d'hier : les administrateurs peuvent activer Claude Opus 5.5 et Sonnet 5.5 directement dans l'agent Gemini pour les entreprises. Les modèles d'OpenAI doivent arriver en préversion la semaine prochaine.",
+          "pourquoi": "Google mise sur une plateforme d'agents ouverte à plusieurs modèles plutôt que sur l'exclusivité de Gemini, pour attirer les entreprises qui ne veulent pas choisir un seul fournisseur.",
+          "source": "Computing.net",
+          "url": "https://computing.net/google-opens-its-gemini-agent-to-rival-ai-models-from-anthropic-and-openai",
+          "importance": 3
+        },
+        {
+          "titre": "Claude disponible dans Microsoft Copilot avec traitement des données dans l'UE",
+          "resume": "Les organisations éligibles de l'UE et de l'AELE peuvent utiliser Claude Opus 5.5 et Sonnet 5.5 dans Copilot, avec un traitement qui reste à l'intérieur de l'EU Data Boundary de Microsoft. Les administrateurs peuvent choisir l'hébergement ou restreindre l'accès.",
+          "pourquoi": "Pour les entreprises européennes, la question de la localisation des données levait un frein majeur à l'usage de modèles non Microsoft.",
+          "source": "Microsoft Copilot, via The Independent AI",
+          "url": "https://theindependentai.com/news/2026-12-10/claude-microsoft-copilot-stay-inside-eu",
+          "importance": 2
+        },
+        {
+          "titre": "ChatGPT Health lit désormais les analyses de Labcorp et Quest",
+          "resume": "Aux États-Unis, les utilisateurs peuvent connecter leurs résultats d'analyses de laboratoire Labcorp et Quest Diagnostics à l'espace Santé de ChatGPT. Le déploiement concerne les offres Free, Go, Plus et Pro.",
+          "pourquoi": "En se branchant sur les deux plus grands réseaux de laboratoires américains, OpenAI fait de ChatGPT un point d'entrée pour des données médicales très sensibles.",
+          "source": "OpenAI, via The Independent AI",
+          "url": "https://theindependentai.com/news/2026-12-10/chatgpt-health-reads-labcorp-quest-lab",
+          "importance": 2
+        },
+        {
+          "titre": "Google Search Live affiche des réponses visuelles pendant la conversation",
+          "resume": "Pendant un échange vocal avec la recherche Google, des réponses visuelles et des liens s'affichent désormais à l'écran. La fonction s'appuie sur le modèle Gemini 4 Live et est disponible dans l'application Google sur Android et iOS, partout où AI Mode est proposé.",
+          "pourquoi": "Google réintroduit des liens dans la recherche vocale, un enjeu clé pour les éditeurs de sites qui dépendent de son trafic.",
+          "source": "Google",
+          "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+          "importance": 1
+        },
+        {
+          "titre": "L'abonnement Google AI Ultra utilisable dans des agents de code tiers",
+          "resume": "Jusqu'au 9 janvier 2027, les abonnés individuels à Google AI Ultra disposent d'un quota mensuel séparé de modèles Gemini 4 dans des outils comme OpenCode, OpenClaw ou Amp. Les offres Pro, Workspace et familiales ne sont pas concernées.",
+          "pourquoi": "Google tente de faire de Gemini un moteur par défaut dans les agents de code indépendants, un terrain dominé par Claude.",
+          "source": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "importance": 1
+        },
+        {
+          "titre": "Perplexity rend ses « Teammates » collaboratifs",
+          "resume": "Plusieurs collègues et plusieurs agents Teammates peuvent désormais partager un même projet ou un canal Slack et modifier les mêmes livrables. La fonction est disponible sur le web pour les abonnés Max, avant un accès plus large dans les prochaines semaines.",
+          "pourquoi": "Les agents deviennent des membres d'équipe à part entière, et non plus des assistants individuels.",
+          "source": "Perplexity",
+          "url": "https://www.perplexity.ai/hub/blog/multiplayer-teammates",
+          "importance": 1
+        },
+        {
+          "titre": "Thinking Machines lance Tinker Serving en bêta publique",
+          "resume": "Le service héberge sur des points d'accès dédiés les modèles affinés avec Tinker, sans liste d'attente et au prix de l'échantillonnage habituel. Il couvre notamment Qwen4-35B-A3B, DeepSeek-V4.1-Flash et GLM-5.3.",
+          "pourquoi": "Le labo de Mira Murati boucle la chaîne entre l'affinage et la mise en production de modèles ouverts.",
+          "source": "Thinking Machines",
+          "url": "https://thinkingmachines.ai/news/tinker-serving/",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Recherche & science",
+      "articles": [
+        {
+          "titre": "OpenAI chiffre l'électricité et l'eau consommées par une requête",
+          "resume": "D'après une étude de juillet 2026 sur ChatGPT et Codex, une requête médiane consomme 0,33 Wh d'électricité (2,9 Wh en moyenne) et 0,002 mL d'eau dans les centres de données. L'eau indirecte liée à la production d'électricité atteint 0,91 mL en médiane. L'échantillon couvre un peu plus d'un quart de la capacité d'inférence d'OpenAI.",
+          "pourquoi": "Des chiffres rares venant d'un grand labo, mais l'écart entre médiane et moyenne montre que les requêtes lourdes (agents, raisonnement) pèsent beaucoup plus.",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+          "importance": 3
+        },
+        {
+          "titre": "Anthropic détaille les erreurs à éviter dans les « harnais » d'agents",
+          "resume": "Un billet d'Anthropic recense les mauvaises pratiques dans le code qui encadre les agents. Sur un banc d'essai interne de support client, un rituel de vérification systématique augmente le coût par ticket d'environ 23 % sans gain de précision ; les auteurs précisent que ces chiffres sont illustratifs.",
+          "pourquoi": "Avec des modèles plus capables, trop d'échafaudage coûte plus cher qu'il ne rapporte : une leçon utile pour toutes les équipes qui construisent des agents.",
+          "source": "Anthropic",
+          "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+          "importance": 2
+        },
+        {
+          "titre": "MIT : ICEBERG 2.0 identifie des molécules inconnues",
+          "resume": "Ce modèle d'apprentissage profond prédit comment une molécule se fragmente en spectrométrie de masse. La bonne molécule figure parmi ses dix premières propositions jusqu'à 92 % du temps. Les travaux sont publiés dans Nature Methods.",
+          "pourquoi": "Identifier les composés inconnus est un goulet d'étranglement en chimie, en biologie et en environnement.",
+          "source": "MIT News",
+          "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+          "importance": 2
+        }
+      ]
+    },
+    {
+      "theme": "Business & marché",
+      "articles": [
+        {
+          "titre": "Conduct, fondée par des anciens de Palantir, lève 100 M$",
+          "resume": "La start-up qui analyse les systèmes existants des entreprises (SAP, Oracle, Salesforce) pour planifier leur modernisation est valorisée 1,35 Md$, contre 300 M$ moins de six mois plus tôt. Le tour est mené par ICONIQ, avec Index Ventures et Creandum.",
+          "pourquoi": "Les investisseurs parient que le vrai goulet de la modernisation logicielle n'est pas l'écriture du code mais la compréhension de l'existant.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+          "importance": 2
+        },
+        {
+          "titre": "Nscale ralentit son campus Monarch faute de financement bouclé",
+          "resume": "Selon Reuters, Nscale freine la construction de son campus de centres de données en Virginie-Occidentale en attendant un financement attendu au premier trimestre 2027. Ce site sous-tend l'accord de capacité de 45 Md$ signé avec Anthropic en août.",
+          "pourquoi": "Un premier signe que la course aux centres de données bute sur le financement, et pas seulement sur l'électricité.",
+          "source": "Unite.AI, d'après Reuters",
+          "url": "https://www.unite.ai/nscale-ramps-down-monarch-ai-campus-construction-as-financing-lags/",
+          "importance": 2
+        },
+        {
+          "titre": "Feu vert local pour le campus Colossus 3 de SpaceX en Arizona",
+          "resume": "La commission d'urbanisme du comté de Cochise a approuvé le projet de 50 Md$ et 6 GW. D'autres autorisations restent nécessaires ; SpaceX promet 3,6 Md$ d'investissements dans le réseau électrique et vise une mise en service fin 2028.",
+          "pourquoi": "L'échelle des projets (6 GW) montre que l'IA redessine désormais les infrastructures électriques régionales.",
+          "source": "Analytics India Magazine, d'après Bloomberg",
+          "url": "https://analyticsindiamag.com/ai-news/spacex-gets-first-major-nod-for-50-billion-arizona-data-centre",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Régulation & société",
+      "articles": [
+        {
+          "titre": "Jensen Huang propose un modèle « de bout en bout » contre le détournement de puces",
+          "resume": "Devant la commission du renseignement de la Chambre, à huis clos, le PDG de Nvidia a annoncé que l'entreprise fournirait des systèmes complets dont elle garderait la propriété, exigerait des clouds qu'ils déclarent leurs clients finaux et procéderait à des inspections physiques. Le sénateur Mark Warner veut l'entendre à nouveau en janvier.",
+          "pourquoi": "Sous la pression des enquêtes, Nvidia propose de devenir lui-même le gendarme de l'export de ses puces, ce qui changerait son modèle commercial.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "importance": 2
+        },
+        {
+          "titre": "Cryptographie : l'IA aurait trouvé une faille plus sérieuse que prévu (non confirmé)",
+          "resume": "Selon le New York Times, qui cite des sources anonymes, Anthropic aurait averti le 2 décembre de grandes entreprises et des agences gouvernementales qu'un modèle non publié avait trouvé une attaque pratique contre une forme plus faible de cryptographie sur courbes elliptiques. Le coût estimé de l'attaque se chiffrerait en centaines de millions de dollars, et Anthropic aurait recommandé de passer au chiffrement post-quantique. Ni la courbe ni les détails n'ont été rendus publics.",
+          "pourquoi": "Si elle se confirme, l'information rendrait urgente une migration vers le chiffrement post-quantique que beaucoup d'organisations repoussent encore.",
+          "source": "New York Times, via The Independent AI",
+          "url": "https://theindependentai.com/news/2026-12-10/ai-found-encryption-weakness-more-serious",
+          "importance": 2
+        }
+      ]
+    }
+  ]
+}

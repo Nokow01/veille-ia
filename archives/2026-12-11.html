@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le Brief IA · Vendredi 11 décembre 2026</title>
+<meta name="description" content="Les agents s&#x27;installent partout : Claude Duet ouvert à tous, Claude chez Google et Microsoft, OpenAI chiffre l&#x27;énergie d&#x27;une requête">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f7f4ee; --card:#fffdf9; --ink:#1b1a17; --muted:#6b665c; --line:#e4ded2;
+  --accent:#d9480f; --accent-soft:#fff0e6; --chip:#efe9dd;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --paper:#14130f; --card:#1d1b17; --ink:#f1ece2; --muted:#a39d90; --line:#34302a;
+         --accent:#ff8a4c; --accent-soft:#2c1e15; --chip:#2a2722; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font:17px/1.6 "Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  -webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:880px;margin:0 auto;padding:0 22px}
+.serif{font-family:"Fraunces",Georgia,"Times New Roman",serif}
+
+/* En-tête */
+.mast{border-bottom:3px double var(--ink);padding:34px 0 18px;text-align:center}
+.mast .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.mast h1{font-family:"Fraunces",Georgia,serif;font-weight:800;font-size:clamp(40px,8vw,72px);
+  line-height:1;margin:8px 0 10px;letter-spacing:-.02em}
+.mast h1 a{text-decoration:none}
+.mast h1 span{color:var(--accent)}
+.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;
+  font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px;margin-top:14px}
+.meta a{text-decoration:none;border-bottom:1px solid var(--line)}
+.meta a:hover{color:var(--accent);border-color:var(--accent)}
+
+/* Titre du jour */
+.headline{padding:34px 0 8px}
+.headline h2{font-family:"Fraunces",Georgia,serif;font-weight:700;font-size:clamp(26px,4.4vw,38px);
+  line-height:1.15;margin:0;letter-spacing:-.01em}
+
+/* L'essentiel */
+.essentiel{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--accent);
+  border-radius:10px;padding:20px 24px;margin:22px 0 10px}
+.essentiel h3{margin:0 0 10px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+.essentiel ol{margin:0;padding:0;list-style:none;counter-reset:e}
+.essentiel li{counter-increment:e;position:relative;padding:8px 0 8px 40px;border-top:1px solid var(--line)}
+.essentiel li:first-child{border-top:0}
+.essentiel li::before{content:counter(e);position:absolute;left:0;top:7px;width:26px;height:26px;
+  border-radius:50%;background:var(--accent);color:#fff;font-weight:700;font-size:14px;
+  display:flex;align-items:center;justify-content:center}
+
+/* Navigation */
+nav.themes{position:sticky;top:0;z-index:5;background:var(--paper);padding:12px 0;
+  border-bottom:1px solid var(--line);display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+nav.themes a{flex:none;text-decoration:none;font-size:14px;padding:6px 12px;border-radius:999px;
+  background:var(--chip)}
+nav.themes a:hover{background:var(--accent);color:#fff}
+
+/* Sections & articles */
+section{padding-top:26px;scroll-margin-top:60px}
+section>h3{font-family:"Fraunces",Georgia,serif;font-size:24px;margin:0 0 14px;
+  display:flex;align-items:baseline;gap:10px}
+section>h3 small{font-family:"Inter",system-ui,sans-serif;font-size:13px;color:var(--muted);font-weight:500}
+.grid{display:grid;gap:14px}
+article{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;
+  transition:transform .15s ease, box-shadow .15s ease}
+article:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,0,0,.06)}
+article.une{border-color:var(--accent);box-shadow:inset 4px 0 0 var(--accent)}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--accent);background:var(--accent-soft);padding:3px 8px;border-radius:4px;margin-bottom:8px}
+article h4{font-family:"Fraunces",Georgia,serif;font-size:21px;line-height:1.25;margin:0 0 8px}
+article h4 a{text-decoration:none}
+article h4 a:hover{color:var(--accent)}
+article p{margin:0 0 10px}
+.why{font-size:15px;color:var(--muted);border-left:2px solid var(--line);padding-left:12px}
+.why b{color:var(--ink)}
+.src{font-size:13px;color:var(--muted);margin-top:8px}
+.src a{color:var(--accent);text-decoration:none;font-weight:600}
+.src a:hover{text-decoration:underline}
+
+/* Archives */
+.arch{list-style:none;padding:0;margin:26px 0}
+.arch li{border-bottom:1px solid var(--line)}
+.arch a{display:grid;grid-template-columns:170px 1fr auto;gap:14px;padding:16px 4px;text-decoration:none;align-items:baseline}
+.arch a:hover{background:var(--card)}
+.arch .d{color:var(--accent);font-weight:600;font-size:14px}
+.arch .t{font-family:"Fraunces",Georgia,serif;font-size:19px;line-height:1.3}
+.arch .n{font-size:13px;color:var(--muted);white-space:nowrap}
+@media (max-width:640px){ .arch a{grid-template-columns:1fr} }
+
+footer{margin:48px 0 0;padding:22px 0 40px;border-top:3px double var(--ink);
+  font-size:13px;color:var(--muted);text-align:center}
+footer a{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="kicker">Veille quotidienne · Intelligence artificielle</div>
+  <h1><a href="../index.html">Le Brief <span>IA</span></a></h1>
+  <div class="meta"><span>Édition n°2 · Vendredi 11 décembre 2026</span><span>16 sujets · <a href="../archives/index.html">Archives</a></span></div>
+</header>
+<div class="headline"><h2>Les agents s&#x27;installent partout : Claude Duet ouvert à tous, Claude chez Google et Microsoft, OpenAI chiffre l&#x27;énergie d&#x27;une requête</h2></div>
+<div class="essentiel"><h3>L'essentiel en 3 points</h3><ol><li>Anthropic sort Claude Duet, son agent de travail proactif, de la préversion : il est disponible sans liste d&#x27;attente dans plus de 150 pays, mais pas encore en Europe.</li><li>Les modèles Claude entrent chez les concurrents : dans l&#x27;agent Gemini de Google pour les entreprises et dans Microsoft Copilot, avec un traitement des données dans l&#x27;UE.</li><li>OpenAI publie une étude : une requête ChatGPT médiane consomme 0,33 Wh d&#x27;électricité et une quantité d&#x27;eau infime dans ses centres de données.</li></ol></div>
+<nav class="themes"><a href="#modeles-produits">Modèles &amp; produits</a><a href="#recherche-science">Recherche &amp; science</a><a href="#business-marche">Business &amp; marché</a><a href="#regulation-societe">Régulation &amp; société</a></nav>
+<section id="modeles-produits"><h3>Modèles &amp; produits <small>8 sujets</small></h3><div class="grid"><article class="une">
+  <div class="tag">À la une</div>
+  <h4><a href="https://claude.com/changelog/claude-duet-out-of-research-preview" target="_blank" rel="noopener">Claude Duet sort de préversion dans plus de 150 pays</a></h4>
+  <p>L&#x27;agent proactif d&#x27;Anthropic surveille les services connectés (e-mail, agenda, messageries) et lance des tâches de lui-même, en demandant une validation avant les actions sensibles comme un paiement ou une suppression. Il est ouvert sans liste d&#x27;attente aux abonnés Pro, Max, Ultra et Team, sauf dans l&#x27;EEE, au Royaume-Uni et en Suisse. Pour les offres Team, il sera activé le 17 décembre.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Après l&#x27;agent qu&#x27;on sollicite, voici l&#x27;agent qui prend l&#x27;initiative : les utilisateurs européens, eux, restent pour l&#x27;instant à l&#x27;écart.</p>
+  <div class="src">Source : <a href="https://claude.com/changelog/claude-duet-out-of-research-preview" target="_blank" rel="noopener">Anthropic ↗</a></div>
+</article><article class="une">
+  <div class="tag">À la une</div>
+  <h4><a href="https://computing.net/google-opens-its-gemini-agent-to-rival-ai-models-from-anthropic-and-openai" target="_blank" rel="noopener">L&#x27;agent Gemini de Google accueille les modèles Claude, OpenAI suivra</a></h4>
+  <p>Fait nouveau depuis le lancement d&#x27;hier : les administrateurs peuvent activer Claude Opus 5.5 et Sonnet 5.5 directement dans l&#x27;agent Gemini pour les entreprises. Les modèles d&#x27;OpenAI doivent arriver en préversion la semaine prochaine.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Google mise sur une plateforme d&#x27;agents ouverte à plusieurs modèles plutôt que sur l&#x27;exclusivité de Gemini, pour attirer les entreprises qui ne veulent pas choisir un seul fournisseur.</p>
+  <div class="src">Source : <a href="https://computing.net/google-opens-its-gemini-agent-to-rival-ai-models-from-anthropic-and-openai" target="_blank" rel="noopener">Computing.net ↗</a></div>
+</article><article class="">
+  
+  <h4><a href="https://theindependentai.com/news/2026-12-10/claude-microsoft-copilot-stay-inside-eu" target="_blank" rel="noopener">Claude disponible dans Microsoft Copilot avec traitement des données dans l&#x27;UE</a></h4>
+  <p>Les organisations éligibles de l&#x27;UE et de l&#x27;AELE peuvent utiliser Claude Opus 5.5 et Sonnet 5.5 dans Copilot, avec un traitement qui reste à l&#x27;intérieur de l&#x27;EU Data Boundary de Microsoft. Les administrateurs peuvent choisir l&#x27;hébergement ou restreindre l&#x27;accès.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Pour les entreprises européennes, la question de la localisation des données levait un frein majeur à l&#x27;usage de modèles non Microsoft.</p>
+  <div class="src">Source : <a href="https://theindependentai.com/news/2026-12-10/claude-microsoft-copilot-stay-inside-eu" target="_blank" rel="noopener">Microsoft Copilot, via The Independent AI ↗</a></div>
+</article><article class="">
+  
+  <h4><a href="https://theindependentai.com/news/2026-12-10/chatgpt-health-reads-labcorp-quest-lab" target="_blank" rel="noopener">ChatGPT Health lit désormais les analyses de Labcorp et Quest</a></h4>
+  <p>Aux États-Unis, les utilisateurs peuvent connecter leurs résultats d&#x27;analyses de laboratoire Labcorp et Quest Diagnostics à l&#x27;espace Santé de ChatGPT. Le déploiement concerne les offres Free, Go, Plus et Pro.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> En se branchant sur les deux plus grands réseaux de laboratoires américains, OpenAI fait de ChatGPT un point d&#x27;entrée pour des données médicales très sensibles.</p>
+  <div class="src">Source : <a href="https://theindependentai.com/news/2026-12-10/chatgpt-health-reads-labcorp-quest-lab" target="_blank" rel="noopener">OpenAI, via The Independent AI ↗</a></div>
+</article><article class="">
+  
+  <h4><a href="https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/" target="_blank" rel="noopener">Google Search Live affiche des réponses visuelles pendant la conversation</a></h4>
+  <p>Pendant un échange vocal avec la recherche Google, des réponses visuelles et des liens s&#x27;affichent désormais à l&#x27;écran. La fonction s&#x27;appuie sur le modèle Gemini 4 Live et est disponible dans l&#x27;application Google sur Android et iOS, partout où AI Mode est proposé.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Google réintroduit des liens dans la recherche vocale, un enjeu clé pour les éditeurs de sites qui dépendent de son trafic.</p>
+  <div class="src">Source : <a href="https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/" target="_blank" rel="noopener">Google ↗</a></div>
+</article><article class="">
+  
+  <h4><a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/" target="_blank" rel="noopener">L&#x27;abonnement Google AI Ultra utilisable dans des agents de code tiers</a></h4>
+  <p>Jusqu&#x27;au 9 janvier 2027, les abonnés individuels à Google AI Ultra disposent d&#x27;un quota mensuel séparé de modèles Gemini 4 dans des outils comme OpenCode, OpenClaw ou Amp. Les offres Pro, Workspace et familiales ne sont pas concernées.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Google tente de faire de Gemini un moteur par défaut dans les agents de code indépendants, un terrain dominé par Claude.</p>
+  <div class="src">Source : <a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/" target="_blank" rel="noopener">Google ↗</a></div>
+</article><article class="">
+  
+  <h4><a href="https://www.perplexity.ai/hub/blog/multiplayer-teammates" target="_blank" rel="noopener">Perplexity rend ses « Teammates » collaboratifs</a></h4>
+  <p>Plusieurs collègues et plusieurs agents Teammates peuvent désormais partager un même projet ou un canal Slack et modifier les mêmes livrables. La fonction est disponible sur le web pour les abonnés Max, avant un accès plus large dans les prochaines semaines.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Les agents deviennent des membres d&#x27;équipe à part entière, et non plus des assistants individuels.</p>
+  <div class="src">Source : <a href="https://www.perplexity.ai/hub/blog/multiplayer-teammates" target="_blank" rel="noopener">Perplexity ↗</a></div>
+</article><article class="">
+  
+  <h4><a href="https://thinkingmachines.ai/news/tinker-serving/" target="_blank" rel="noopener">Thinking Machines lance Tinker Serving en bêta publique</a></h4>
+  <p>Le service héberge sur des points d&#x27;accès dédiés les modèles affinés avec Tinker, sans liste d&#x27;attente et au prix de l&#x27;échantillonnage habituel. Il couvre notamment Qwen4-35B-A3B, DeepSeek-V4.1-Flash et GLM-5.3.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Le labo de Mira Murati boucle la chaîne entre l&#x27;affinage et la mise en production de modèles ouverts.</p>
+  <div class="src">Source : <a href="https://thinkingmachines.ai/news/tinker-serving/" target="_blank" rel="noopener">Thinking Machines ↗</a></div>
+</article></div></section>
+<section id="recherche-science"><h3>Recherche &amp; science <small>3 sujets</small></h3><div class="grid"><article class="une">
+  <div class="tag">À la une</div>
+  <h4><a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use/" target="_blank" rel="noopener">OpenAI chiffre l&#x27;électricité et l&#x27;eau consommées par une requête</a></h4>
+  <p>D&#x27;après une étude de juillet 2026 sur ChatGPT et Codex, une requête médiane consomme 0,33 Wh d&#x27;électricité (2,9 Wh en moyenne) et 0,002 mL d&#x27;eau dans les centres de données. L&#x27;eau indirecte liée à la production d&#x27;électricité atteint 0,91 mL en médiane. L&#x27;échantillon couvre un peu plus d&#x27;un quart de la capacité d&#x27;inférence d&#x27;OpenAI.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Des chiffres rares venant d&#x27;un grand labo, mais l&#x27;écart entre médiane et moyenne montre que les requêtes lourdes (agents, raisonnement) pèsent beaucoup plus.</p>
+  <div class="src">Source : <a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use/" target="_blank" rel="noopener">OpenAI ↗</a></div>
+</article><article class="">
+  
+  <h4><a href="https://claude.dev/blog/unhobbling-agent-harnesses/" target="_blank" rel="noopener">Anthropic détaille les erreurs à éviter dans les « harnais » d&#x27;agents</a></h4>
+  <p>Un billet d&#x27;Anthropic recense les mauvaises pratiques dans le code qui encadre les agents. Sur un banc d&#x27;essai interne de support client, un rituel de vérification systématique augmente le coût par ticket d&#x27;environ 23 % sans gain de précision ; les auteurs précisent que ces chiffres sont illustratifs.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Avec des modèles plus capables, trop d&#x27;échafaudage coûte plus cher qu&#x27;il ne rapporte : une leçon utile pour toutes les équipes qui construisent des agents.</p>
+  <div class="src">Source : <a href="https://claude.dev/blog/unhobbling-agent-harnesses/" target="_blank" rel="noopener">Anthropic ↗</a></div>
+</article><article class="">
+  
+  <h4><a href="https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209" target="_blank" rel="noopener">MIT : ICEBERG 2.0 identifie des molécules inconnues</a></h4>
+  <p>Ce modèle d&#x27;apprentissage profond prédit comment une molécule se fragmente en spectrométrie de masse. La bonne molécule figure parmi ses dix premières propositions jusqu&#x27;à 92 % du temps. Les travaux sont publiés dans Nature Methods.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Identifier les composés inconnus est un goulet d&#x27;étranglement en chimie, en biologie et en environnement.</p>
+  <div class="src">Source : <a href="https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209" target="_blank" rel="noopener">MIT News ↗</a></div>
+</article></div></section>
+<section id="business-marche"><h3>Business &amp; marché <small>3 sujets</small></h3><div class="grid"><article class="">
+  
+  <h4><a href="https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/" target="_blank" rel="noopener">Conduct, fondée par des anciens de Palantir, lève 100 M$</a></h4>
+  <p>La start-up qui analyse les systèmes existants des entreprises (SAP, Oracle, Salesforce) pour planifier leur modernisation est valorisée 1,35 Md$, contre 300 M$ moins de six mois plus tôt. Le tour est mené par ICONIQ, avec Index Ventures et Creandum.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Les investisseurs parient que le vrai goulet de la modernisation logicielle n&#x27;est pas l&#x27;écriture du code mais la compréhension de l&#x27;existant.</p>
+  <div class="src">Source : <a href="https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/" target="_blank" rel="noopener">TechCrunch ↗</a></div>
+</article><article class="">
+  
+  <h4><a href="https://www.unite.ai/nscale-ramps-down-monarch-ai-campus-construction-as-financing-lags/" target="_blank" rel="noopener">Nscale ralentit son campus Monarch faute de financement bouclé</a></h4>
+  <p>Selon Reuters, Nscale freine la construction de son campus de centres de données en Virginie-Occidentale en attendant un financement attendu au premier trimestre 2027. Ce site sous-tend l&#x27;accord de capacité de 45 Md$ signé avec Anthropic en août.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Un premier signe que la course aux centres de données bute sur le financement, et pas seulement sur l&#x27;électricité.</p>
+  <div class="src">Source : <a href="https://www.unite.ai/nscale-ramps-down-monarch-ai-campus-construction-as-financing-lags/" target="_blank" rel="noopener">Unite.AI, d&#x27;après Reuters ↗</a></div>
+</article><article class="">
+  
+  <h4><a href="https://analyticsindiamag.com/ai-news/spacex-gets-first-major-nod-for-50-billion-arizona-data-centre" target="_blank" rel="noopener">Feu vert local pour le campus Colossus 3 de SpaceX en Arizona</a></h4>
+  <p>La commission d&#x27;urbanisme du comté de Cochise a approuvé le projet de 50 Md$ et 6 GW. D&#x27;autres autorisations restent nécessaires ; SpaceX promet 3,6 Md$ d&#x27;investissements dans le réseau électrique et vise une mise en service fin 2028.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> L&#x27;échelle des projets (6 GW) montre que l&#x27;IA redessine désormais les infrastructures électriques régionales.</p>
+  <div class="src">Source : <a href="https://analyticsindiamag.com/ai-news/spacex-gets-first-major-nod-for-50-billion-arizona-data-centre" target="_blank" rel="noopener">Analytics India Magazine, d&#x27;après Bloomberg ↗</a></div>
+</article></div></section>
+<section id="regulation-societe"><h3>Régulation &amp; société <small>2 sujets</small></h3><div class="grid"><article class="">
+  
+  <h4><a href="https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/" target="_blank" rel="noopener">Jensen Huang propose un modèle « de bout en bout » contre le détournement de puces</a></h4>
+  <p>Devant la commission du renseignement de la Chambre, à huis clos, le PDG de Nvidia a annoncé que l&#x27;entreprise fournirait des systèmes complets dont elle garderait la propriété, exigerait des clouds qu&#x27;ils déclarent leurs clients finaux et procéderait à des inspections physiques. Le sénateur Mark Warner veut l&#x27;entendre à nouveau en janvier.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Sous la pression des enquêtes, Nvidia propose de devenir lui-même le gendarme de l&#x27;export de ses puces, ce qui changerait son modèle commercial.</p>
+  <div class="src">Source : <a href="https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/" target="_blank" rel="noopener">TechCrunch ↗</a></div>
+</article><article class="">
+  
+  <h4><a href="https://theindependentai.com/news/2026-12-10/ai-found-encryption-weakness-more-serious" target="_blank" rel="noopener">Cryptographie : l&#x27;IA aurait trouvé une faille plus sérieuse que prévu (non confirmé)</a></h4>
+  <p>Selon le New York Times, qui cite des sources anonymes, Anthropic aurait averti le 2 décembre de grandes entreprises et des agences gouvernementales qu&#x27;un modèle non publié avait trouvé une attaque pratique contre une forme plus faible de cryptographie sur courbes elliptiques. Le coût estimé de l&#x27;attaque se chiffrerait en centaines de millions de dollars, et Anthropic aurait recommandé de passer au chiffrement post-quantique. Ni la courbe ni les détails n&#x27;ont été rendus publics.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Si elle se confirme, l&#x27;information rendrait urgente une migration vers le chiffrement post-quantique que beaucoup d&#x27;organisations repoussent encore.</p>
+  <div class="src">Source : <a href="https://theindependentai.com/news/2026-12-10/ai-found-encryption-weakness-more-serious" target="_blank" rel="noopener">New York Times, via The Independent AI ↗</a></div>
+</article></div></section>
+<footer>
+  Revue générée automatiquement chaque matin par un agent Claude Code.
+  Les résumés sont des reformulations ; lisez les sources pour le détail.<br>
+  <a href="../archives/index.html">Toutes les éditions</a>
+</footer>
+</div>
+</body>
+</html>
