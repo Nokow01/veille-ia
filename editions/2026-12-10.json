@@ -16,7 +16,8 @@
           "pourquoi": "Google pousse l'agent directement dans les outils bureautiques les plus utilisés : la bataille des agents se joue désormais dans Workspace, face à Microsoft 365.",
           "source": "The Independent AI",
           "url": "https://theindependentai.com/news/2026-12-10",
-          "importance": 3
+          "importance": 3,
+          "logo": "google.com"
         },
         {
           "titre": "OpenAI teste des appels téléphoniques passés par ses agents Dots",
@@ -24,7 +25,8 @@
           "pourquoi": "Après le texte et le web, les agents grand public s'attaquent à la voix et au monde réel, avec des questions évidentes de consentement et d'usurpation.",
           "source": "Bloomberg, via Daily AI Report",
           "url": "https://dailyai.report/story/437a8606-c319-401c-92d8-33eec9a534b7",
-          "importance": 3
+          "importance": 3,
+          "logo": "openai.com"
         },
         {
           "titre": "Anthropic lance une galerie d'artefacts partagés en entreprise",
@@ -32,7 +34,8 @@
           "pourquoi": "Les productions de l'IA deviennent un capital d'équipe réutilisable plutôt que des conversations isolées.",
           "source": "Blog du Modérateur",
           "url": "https://www.blogdumoderateur.com/ia/",
-          "importance": 2
+          "importance": 2,
+          "logo": "anthropic.com"
         },
         {
           "titre": "Cohere publie Transcribe 2.0 et un modèle de reconnaissance vocale de 450M paramètres",
@@ -40,7 +43,8 @@
           "pourquoi": "Un modèle vocal compact et ouvert, utilisable en local ou sur l'appareil, sans dépendre d'une API.",
           "source": "MarkTechPost, via Daily AI Report",
           "url": "https://dailyai.report/archive/2026-12-10",
-          "importance": 2
+          "importance": 2,
+          "logo": "cohere.com"
         },
         {
           "titre": "Google DeepMind sort Gemini Transcribe Live 1 et Transcribe 1",
@@ -48,7 +52,8 @@
           "pourquoi": "La transcription devient un produit à part entière chez Google, en concurrence directe avec Cohere et OpenAI.",
           "source": "Daily AI Report",
           "url": "https://dailyai.report/story/be807bbb-b331-4162-9b2c-949ca6090e70",
-          "importance": 1
+          "importance": 1,
+          "logo": "deepmind.google"
         },
         {
           "titre": "Canva lance Cora, un agent qui mène un projet de bout en bout",
@@ -56,7 +61,8 @@
           "pourquoi": "Les outils de création grand public passent de « l'IA qui aide » à « l'IA qui livre ».",
           "source": "Actu.ai",
           "url": "https://www.actu.ai/actualites/",
-          "importance": 2
+          "importance": 2,
+          "logo": "canva.com"
         },
         {
           "titre": "Google étend SynthID Detector aux Content Credentials (C2PA)",
@@ -64,7 +70,8 @@
           "pourquoi": "Tombe à point avec l'obligation européenne de marquage des contenus générés, en vigueur depuis le 2 décembre.",
           "source": "Daily AI Report",
           "url": "https://dailyai.report/story/9251d3b2-6c9c-41b9-8e13-90f78f1c6313",
-          "importance": 1
+          "importance": 1,
+          "logo": "google.com"
         },
         {
           "titre": "Databricks rend disponible Genie Code CLI",
@@ -72,7 +79,8 @@
           "pourquoi": "Chaque grande plateforme de données veut désormais son propre agent de code en terminal.",
           "source": "Daily AI Report",
           "url": "https://dailyai.report/story/88729d1b-3d9f-4704-ab36-ed8b6833ad29",
-          "importance": 1
+          "importance": 1,
+          "logo": "databricks.com"
         }
       ]
     },
@@ -85,7 +93,8 @@
           "pourquoi": "Si ce résultat se confirme, la sécurité des modèles se jouerait dès le choix des données, et pas seulement dans les étapes de finition.",
           "source": "Daily AI Report",
           "url": "https://dailyai.report/archive/2026-12-10",
-          "importance": 3
+          "importance": 3,
+          "logo": "anthropic.com"
         },
         {
           "titre": "Maladies rares : l'IA RaDaR fait presque doubler le taux de bons diagnostics",
@@ -101,7 +110,8 @@
           "pourquoi": "L'IA sort du code et commence à piloter de vrais logiciels d'ingénierie pour résoudre des problèmes physiques.",
           "source": "Daily AI Report",
           "url": "https://dailyai.report/story/191cb8d8-11fb-4081-919c-c6b99394b18a",
-          "importance": 2
+          "importance": 2,
+          "logo": "openai.com"
         },
         {
           "titre": "Claude Fable 5.2 aide à repérer un candidat planète naine",
@@ -109,7 +119,8 @@
           "pourquoi": "Encore un exemple de modèle de pointe utilisé comme assistant de recherche sur des données scientifiques brutes.",
           "source": "Daily AI Report",
           "url": "https://dailyai.report/story/9c961a7c-d5e8-41b9-87e8-78b654efbde6",
-          "importance": 1
+          "importance": 1,
+          "logo": "anthropic.com"
         }
       ]
     },
@@ -122,7 +133,8 @@
           "pourquoi": "La « recherche web pour agents » devient une couche d'infrastructure à part entière, et les investisseurs paient très cher pour y être.",
           "source": "The Neuron",
           "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/",
-          "importance": 3
+          "importance": 3,
+          "logo": "exa.ai"
         },
         {
           "titre": "Broadcom : le chiffre d'affaires des puces IA bondit de 245 %",
@@ -130,7 +142,8 @@
           "pourquoi": "Les puces sur mesure (ASIC) des hyperscalers grignotent la domination de Nvidia.",
           "source": "Daily AI Report",
           "url": "https://dailyai.report/archive/2026-12-10",
-          "importance": 2
+          "importance": 2,
+          "logo": "broadcom.com"
         },
         {
           "titre": "Nvidia publie son rapport trimestriel retardé et fait état d'enquêtes",
@@ -138,7 +151,8 @@
           "pourquoi": "Un risque de gouvernance inédit pour le fournisseur central de l'écosystème IA.",
           "source": "Daily AI Report",
           "url": "https://dailyai.report/archive/2026-12-10",
-          "importance": 2
+          "importance": 2,
+          "logo": "nvidia.com"
         },
         {
           "titre": "Black Forest Labs rachète Mimic Robotics",
@@ -146,7 +160,8 @@
           "pourquoi": "Les labos de modèles génératifs se tournent vers « l'IA physique ».",
           "source": "Daily AI Report",
           "url": "https://dailyai.report/story/7a0511c5-9841-42a9-b929-4141e04e403b",
-          "importance": 1
+          "importance": 1,
+          "logo": "bfl.ai"
         }
       ]
     },
@@ -159,7 +174,8 @@
           "pourquoi": "S'il avançait, ce texte toucherait directement l'open source à la frontière, et donc des acteurs comme Meta ou Mistral.",
           "source": "Chip Dispatch",
           "url": "https://chipdispatch.com/articles/draft-safe-ai-act-would-freeze-open-weight-releases-for-frontier-models",
-          "importance": 2
+          "importance": 2,
+          "logo": "congress.gov"
         },
         {
           "titre": "La CIA partage du renseignement sur l'IA chinoise avec les grands labos américains",
@@ -167,7 +183,8 @@
           "pourquoi": "Le rapprochement entre sécurité nationale et labos privés s'institutionnalise.",
           "source": "Washington Post, via The Independent AI",
           "url": "https://theindependentai.com/news/2026-12-10",
-          "importance": 2
+          "importance": 2,
+          "logo": "cia.gov"
         }
       ]
     }

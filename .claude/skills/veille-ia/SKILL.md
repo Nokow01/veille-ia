@@ -37,6 +37,8 @@ pas vérifier un fait, n'en parle pas. Ne publie jamais de rumeur sans le dire.
 - Rédige **en français, avec tes propres mots** : aucune phrase copiée, aucune citation
   de plus de 15 mots. Les montants s'écrivent « 500 M$ », « 7 Md$ ».
 - `resume` : 1 à 3 phrases factuelles. `pourquoi` : 1 phrase d'analyse (l'enjeu, pas une redite).
+- `logo` : le domaine du site officiel de l'entreprise ou de l'organisation **dont parle** le sujet
+  (ex. `anthropic.com`, `openai.com`, `nvidia.com`), pas celui du média. Le site affiche son logo.
 - `titre` de l'édition : une phrase qui résume la journée.
 - `essentiel` : les 3 informations à retenir si on ne lit rien d'autre.
 - Sections, dans cet ordre (n'en crée pas d'autres, omets une section vide) :
@@ -60,6 +62,7 @@ Respecte exactement ce format (prends `editions/2026-12-10.json` comme modèle) 
           "pourquoi": "Une phrase sur l'enjeu.",
           "source": "Nom du média ou de l'entreprise",
           "url": "https://lien-direct-vers-la-source",
+          "logo": "entreprise-concernee.com",
           "importance": 3
         }
       ]

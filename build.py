@@ -110,7 +110,7 @@ a{color:inherit}
 .card .why b,.une .why b{color:inherit;font-weight:700}
 .card .src{margin-top:auto;padding-top:8px;font-family:var(--mono);font-size:11.5px;color:var(--muted)}
 .card .src a{color:var(--c);text-decoration:none}
-.lvl{float:right;font-family:var(--mono);font-size:11px;color:var(--muted)}
+.card .lvl{margin-left:auto;color:var(--c);font-size:15px;line-height:1}
 
 /* Archives */
 .arch{list-style:none;padding:0;margin:26px 0;display:grid;gap:12px}
@@ -122,6 +122,19 @@ a{color:inherit}
 .arch .n{font-family:var(--mono);font-size:12px;color:var(--muted);white-space:nowrap}
 @media (max-width:640px){ .arch a{grid-template-columns:1fr} .tagline{display:none} }
 
+
+/* Icônes & logos */
+.ico{width:20px;height:20px;flex:none}
+.blk-h h2 .ico{width:26px;height:26px;color:var(--c,var(--accent));margin-right:10px;padding:4px;
+  background:color-mix(in srgb,var(--c,var(--accent)) 12%,transparent);border-radius:8px;box-sizing:content-box}
+.top nav a .ico{width:15px;height:15px;vertical-align:-3px;margin-right:5px}
+.une .big{position:absolute;right:18px;top:18px;width:84px;height:84px;color:rgba(255,255,255,.22);stroke-width:1.5}
+.une h3{padding-right:90px}
+.who{display:flex;align-items:center;gap:10px;min-width:0}
+.logo-src{width:28px;height:28px;border-radius:8px;background:#fff;padding:3px;flex:none;
+  box-shadow:0 0 0 1px var(--line)}
+.une .logo-src{box-shadow:none}
+.who .kick{overflow:hidden;text-overflow:ellipsis}
 footer{margin:56px 0 0;padding:24px 0 44px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
 footer a{color:var(--accent)}
 """
@@ -130,6 +143,28 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
          '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          '<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700'
          '&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">')
+
+# Icônes de thème (SVG maison, trait 2 px)
+ICONS = {
+    "modeles-produits": '<path d="M9 3v2M15 3v2M9 19v2M15 19v2M3 9h2M3 15h2M19 9h2M19 15h2"/><rect x="5" y="5" width="14" height="14" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/>',
+    "recherche-science": '<path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7 15h10"/>',
+    "business-marche": '<path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/><path d="M15 7h5v5"/>',
+    "regulation-societe": '<path d="M12 3v18M7 21h10M5 7h14"/><path d="M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/>',
+}
+
+
+def icon(theme, cls="ico"):
+    body = ICONS.get(slug(theme), '<circle cx="12" cy="12" r="8"/>')
+    return (f'<svg class="{cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
+            f'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{body}</svg>')
+
+
+def logo(a):
+    from urllib.parse import urlparse
+    dom = a.get("logo") or urlparse(a["url"]).netloc
+    dom = dom.replace("www.", "")
+    return (f'<img class="logo-src" src="https://www.google.com/s2/favicons?domain={e(dom)}&amp;sz=64" '
+            f'alt="" width="28" height="28" loading="lazy">')
 
 
 def e(text):
@@ -166,7 +201,7 @@ def page(title, body, desc=""):
 
 
 def topbar(prefix, sections=None):
-    links = "".join(f'<a href="#{slug(s["theme"])}">{e(s["theme"])}</a>' for s in (sections or []))
+    links = "".join(f'<a href="#{slug(s["theme"])}">{icon(s["theme"])}{e(s["theme"])}</a>' for s in (sections or []))
     return f"""<header class="top"><div class="wrap">
   <a class="logo" href="{prefix}index.html">Le Brief<span>IA</span></a>
   <div class="tagline">La veille IA quotidienne<br>en 5 minutes, en français</div>
@@ -202,7 +237,8 @@ def render_edition(ed, numero, prefix):
     unes = [(s["theme"], a) for s in sections for a in s["articles"] if int(a.get("importance", 1)) >= 3]
     if unes:
         cards = "".join(f"""<article class="une t-{slug(t)}">
-  {kicker(a, t)}
+  {icon(t, "big")}
+  <div class="who">{logo(a)}{kicker(a, t)}</div>
   <h3><a href="{e(a['url'])}" target="_blank" rel="noopener">{e(a['titre'])}</a></h3>
   <p>{e(a['resume'])}</p>
   <p class="why"><b>Pourquoi ça compte.</b> {e(a['pourquoi'])}</p>
@@ -217,13 +253,13 @@ def render_edition(ed, numero, prefix):
             continue
         t = s["theme"]
         cards = "".join(f"""<article class="card">
-  <div class="kick">{'<span class="lvl">● important</span>' if int(a.get('importance', 1)) == 2 else ''}{e(a['source'])}</div>
+  <div class="who">{logo(a)}<div class="kick">{e(a['source'])}</div>{'<span class="lvl" title="Sujet important">★</span>' if int(a.get('importance', 1)) == 2 else ''}</div>
   <h3><a href="{e(a['url'])}" target="_blank" rel="noopener">{e(a['titre'])}</a></h3>
   <p>{e(a['resume'])}</p>
   <p class="why"><b>Pourquoi ça compte.</b> {e(a['pourquoi'])}</p>
   <div class="src"><a href="{e(a['url'])}" target="_blank" rel="noopener">Lire la source →</a></div>
 </article>""" for a in arts)
-        out.append(f'<section class="blk t-{slug(t)}" id="{slug(t)}"><div class="blk-h"><h2><span class="dot"></span>{e(t)}</h2>'
+        out.append(f'<section class="blk t-{slug(t)}" id="{slug(t)}"><div class="blk-h"><h2>{icon(t)}{e(t)}</h2>'
                    f'<span class="kick">{len(s["articles"])} sujet{"s" if len(s["articles"]) > 1 else ""}</span></div>'
                    f'<div class="grid">{cards}</div></section>')
     out.append(footer(prefix))

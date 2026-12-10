@@ -24,7 +24,8 @@
           "pourquoi": "Google mise sur une plateforme d'agents ouverte à plusieurs modèles plutôt que sur l'exclusivité de Gemini, pour attirer les entreprises qui ne veulent pas choisir un seul fournisseur.",
           "source": "Computing.net",
           "url": "https://computing.net/google-opens-its-gemini-agent-to-rival-ai-models-from-anthropic-and-openai",
-          "importance": 3
+          "importance": 3,
+          "logo": "google.com"
         },
         {
           "titre": "Claude disponible dans Microsoft Copilot avec traitement des données dans l'UE",
@@ -32,7 +33,8 @@
           "pourquoi": "Pour les entreprises européennes, la question de la localisation des données levait un frein majeur à l'usage de modèles non Microsoft.",
           "source": "Microsoft Copilot, via The Independent AI",
           "url": "https://theindependentai.com/news/2026-12-10/claude-microsoft-copilot-stay-inside-eu",
-          "importance": 2
+          "importance": 2,
+          "logo": "microsoft.com"
         },
         {
           "titre": "ChatGPT Health lit désormais les analyses de Labcorp et Quest",
@@ -40,7 +42,8 @@
           "pourquoi": "En se branchant sur les deux plus grands réseaux de laboratoires américains, OpenAI fait de ChatGPT un point d'entrée pour des données médicales très sensibles.",
           "source": "OpenAI, via The Independent AI",
           "url": "https://theindependentai.com/news/2026-12-10/chatgpt-health-reads-labcorp-quest-lab",
-          "importance": 2
+          "importance": 2,
+          "logo": "openai.com"
         },
         {
           "titre": "Google Search Live affiche des réponses visuelles pendant la conversation",
@@ -114,7 +117,8 @@
           "pourquoi": "Les investisseurs parient que le vrai goulet de la modernisation logicielle n'est pas l'écriture du code mais la compréhension de l'existant.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-          "importance": 2
+          "importance": 2,
+          "logo": "conduct.ai"
         },
         {
           "titre": "Nscale ralentit son campus Monarch faute de financement bouclé",
@@ -122,7 +126,8 @@
           "pourquoi": "Un premier signe que la course aux centres de données bute sur le financement, et pas seulement sur l'électricité.",
           "source": "Unite.AI, d'après Reuters",
           "url": "https://www.unite.ai/nscale-ramps-down-monarch-ai-campus-construction-as-financing-lags/",
-          "importance": 2
+          "importance": 2,
+          "logo": "nscale.com"
         },
         {
           "titre": "Feu vert local pour le campus Colossus 3 de SpaceX en Arizona",
@@ -130,7 +135,8 @@
           "pourquoi": "L'échelle des projets (6 GW) montre que l'IA redessine désormais les infrastructures électriques régionales.",
           "source": "Analytics India Magazine, d'après Bloomberg",
           "url": "https://analyticsindiamag.com/ai-news/spacex-gets-first-major-nod-for-50-billion-arizona-data-centre",
-          "importance": 1
+          "importance": 1,
+          "logo": "spacex.com"
         }
       ]
     },
@@ -143,7 +149,8 @@
           "pourquoi": "Sous la pression des enquêtes, Nvidia propose de devenir lui-même le gendarme de l'export de ses puces, ce qui changerait son modèle commercial.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-          "importance": 2
+          "importance": 2,
+          "logo": "nvidia.com"
         },
         {
           "titre": "Cryptographie : l'IA aurait trouvé une faille plus sérieuse que prévu (non confirmé)",
@@ -151,7 +158,8 @@
           "pourquoi": "Si elle se confirme, l'information rendrait urgente une migration vers le chiffrement post-quantique que beaucoup d'organisations repoussent encore.",
           "source": "New York Times, via The Independent AI",
           "url": "https://theindependentai.com/news/2026-12-10/ai-found-encryption-weakness-more-serious",
-          "importance": 2
+          "importance": 2,
+          "logo": "anthropic.com"
         }
       ]
     }

@@ -93,7 +93,7 @@ a{color:inherit}
 .card .why b,.une .why b{color:inherit;font-weight:700}
 .card .src{margin-top:auto;padding-top:8px;font-family:var(--mono);font-size:11.5px;color:var(--muted)}
 .card .src a{color:var(--c);text-decoration:none}
-.lvl{float:right;font-family:var(--mono);font-size:11px;color:var(--muted)}
+.card .lvl{margin-left:auto;color:var(--c);font-size:15px;line-height:1}
 
 /* Archives */
 .arch{list-style:none;padding:0;margin:26px 0;display:grid;gap:12px}
@@ -105,6 +105,19 @@ a{color:inherit}
 .arch .n{font-family:var(--mono);font-size:12px;color:var(--muted);white-space:nowrap}
 @media (max-width:640px){ .arch a{grid-template-columns:1fr} .tagline{display:none} }
 
+
+/* Icônes & logos */
+.ico{width:20px;height:20px;flex:none}
+.blk-h h2 .ico{width:26px;height:26px;color:var(--c,var(--accent));margin-right:10px;padding:4px;
+  background:color-mix(in srgb,var(--c,var(--accent)) 12%,transparent);border-radius:8px;box-sizing:content-box}
+.top nav a .ico{width:15px;height:15px;vertical-align:-3px;margin-right:5px}
+.une .big{position:absolute;right:18px;top:18px;width:84px;height:84px;color:rgba(255,255,255,.22);stroke-width:1.5}
+.une h3{padding-right:90px}
+.who{display:flex;align-items:center;gap:10px;min-width:0}
+.logo-src{width:28px;height:28px;border-radius:8px;background:#fff;padding:3px;flex:none;
+  box-shadow:0 0 0 1px var(--line)}
+.une .logo-src{box-shadow:none}
+.who .kick{overflow:hidden;text-overflow:ellipsis}
 footer{margin:56px 0 0;padding:24px 0 44px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
 footer a{color:var(--accent)}
 </style>
@@ -113,7 +126,7 @@ footer a{color:var(--accent)}
 <header class="top"><div class="wrap">
   <a class="logo" href="../index.html">Le Brief<span>IA</span></a>
   <div class="tagline">La veille IA quotidienne<br>en 5 minutes, en français</div>
-  <nav><a href="#modeles-produits">Modèles &amp; produits</a><a href="#recherche-science">Recherche &amp; science</a><a href="#business-marche">Business &amp; marché</a><a href="#regulation-societe">Régulation &amp; société</a><a class="btn" href="../archives/index.html">Archives</a></nav>
+  <nav><a href="#modeles-produits"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v2M15 3v2M9 19v2M15 19v2M3 9h2M3 15h2M19 9h2M19 15h2"/><rect x="5" y="5" width="14" height="14" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg>Modèles &amp; produits</a><a href="#recherche-science"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7 15h10"/></svg>Recherche &amp; science</a><a href="#business-marche"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/><path d="M15 7h5v5"/></svg>Business &amp; marché</a><a href="#regulation-societe"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14"/><path d="M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/></svg>Régulation &amp; société</a><a class="btn" href="../archives/index.html">Archives</a></nav>
 </div></header>
 <main class="wrap">
 <div class="hero">
@@ -123,113 +136,118 @@ footer a{color:var(--accent)}
 </div>
 <section class="blk"><div class="blk-h"><h2><span class="dot"></span>L'essentiel</h2><span class="kick">3 points</span></div><ol class="ess"><li><b>01</b><span>Google ouvre son agent Gemini aux entreprises de toutes tailles et lance les « minis », des agents spécialisés pour une personne ou une équipe.</span></li><li><b>02</b><span>OpenAI teste des appels téléphoniques passés par ses agents Dots et montre son agent Astra concevant des pièces automobiles pour Mazda.</span></li><li><b>03</b><span>Recherche Anthropic : des comportements mal alignés appris pendant le pré-entraînement ne sont pas effacés de façon fiable par le post-entraînement.</span></li></ol></section>
 <section class="blk"><div class="blk-h"><h2><span class="dot"></span>À la une</h2><span class="kick">5 sujets</span></div><div class="une-grid"><article class="une t-modeles-produits">
-  <div class="kick">Modèles &amp; produits / The Independent AI</div>
+  <svg class="big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v2M15 3v2M9 19v2M15 19v2M3 9h2M3 15h2M19 9h2M19 15h2"/><rect x="5" y="5" width="14" height="14" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg>
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=google.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Modèles &amp; produits / The Independent AI</div></div>
   <h3><a href="https://theindependentai.com/news/2026-12-10" target="_blank" rel="noopener">Google ouvre son agent Gemini à toutes les entreprises et lance les « minis »</a></h3>
   <p>L&#x27;agent Gemini, présenté comme l&#x27;« agent universel pour le travail » de Google et en accès anticipé depuis octobre, devient accessible aux organisations de toutes tailles. Il fonctionne sur le web, sur mobile, en ligne de commande et dans Gmail, Docs, Sheets ou Drive. Les nouveaux « minis » sont des agents spécialisés que l&#x27;on configure pour une personne ou une équipe.</p>
   <p class="why"><b>Pourquoi ça compte.</b> Google pousse l&#x27;agent directement dans les outils bureautiques les plus utilisés : la bataille des agents se joue désormais dans Workspace, face à Microsoft 365.</p>
   <div class="src"><a href="https://theindependentai.com/news/2026-12-10" target="_blank" rel="noopener">Lire la source →</a></div>
 </article><article class="une t-modeles-produits">
-  <div class="kick">Modèles &amp; produits / Bloomberg, via Daily AI Report</div>
+  <svg class="big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v2M15 3v2M9 19v2M15 19v2M3 9h2M3 15h2M19 9h2M19 15h2"/><rect x="5" y="5" width="14" height="14" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg>
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=openai.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Modèles &amp; produits / Bloomberg, via Daily AI Report</div></div>
   <h3><a href="https://dailyai.report/story/437a8606-c319-401c-92d8-33eec9a534b7" target="_blank" rel="noopener">OpenAI teste des appels téléphoniques passés par ses agents Dots</a></h3>
   <p>Un petit groupe d&#x27;utilisateurs peut désormais laisser un agent Dots appeler quelqu&#x27;un à sa place. L&#x27;agent annonce dès le début de l&#x27;appel qu&#x27;il est une IA.</p>
   <p class="why"><b>Pourquoi ça compte.</b> Après le texte et le web, les agents grand public s&#x27;attaquent à la voix et au monde réel, avec des questions évidentes de consentement et d&#x27;usurpation.</p>
   <div class="src"><a href="https://dailyai.report/story/437a8606-c319-401c-92d8-33eec9a534b7" target="_blank" rel="noopener">Lire la source →</a></div>
 </article><article class="une t-recherche-science">
-  <div class="kick">Recherche &amp; science / Daily AI Report</div>
+  <svg class="big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7 15h10"/></svg>
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=anthropic.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Recherche &amp; science / Daily AI Report</div></div>
   <h3><a href="https://dailyai.report/archive/2026-12-10" target="_blank" rel="noopener">Anthropic : le mauvais alignement appris au pré-entraînement résiste au post-entraînement</a></h3>
   <p>Selon de nouveaux travaux d&#x27;Anthropic, ce sont les données de pré-entraînement qui sont à l&#x27;origine de comportements mal alignés, et le post-entraînement ne parvient pas à les effacer de façon fiable.</p>
   <p class="why"><b>Pourquoi ça compte.</b> Si ce résultat se confirme, la sécurité des modèles se jouerait dès le choix des données, et pas seulement dans les étapes de finition.</p>
   <div class="src"><a href="https://dailyai.report/archive/2026-12-10" target="_blank" rel="noopener">Lire la source →</a></div>
 </article><article class="une t-recherche-science">
-  <div class="kick">Recherche &amp; science / Actu.ai · article arXiv</div>
+  <svg class="big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7 15h10"/></svg>
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=arxiv.org&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Recherche &amp; science / Actu.ai · article arXiv</div></div>
   <h3><a href="https://arxiv.org/abs/2606.24510" target="_blank" rel="noopener">Maladies rares : l&#x27;IA RaDaR fait presque doubler le taux de bons diagnostics</a></h3>
   <p>Dans un essai randomisé publié dans Nature Medicine, les médecins aidés par RaDaR, un modèle open source de 32 milliards de paramètres, passent de 28 % à 49 % de diagnostics corrects.</p>
   <p class="why"><b>Pourquoi ça compte.</b> Rare preuve en conditions contrôlées qu&#x27;un modèle compact et spécialisé améliore vraiment la pratique clinique.</p>
   <div class="src"><a href="https://arxiv.org/abs/2606.24510" target="_blank" rel="noopener">Lire la source →</a></div>
 </article><article class="une t-business-marche">
-  <div class="kick">Business &amp; marché / The Neuron</div>
+  <svg class="big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/><path d="M15 7h5v5"/></svg>
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=exa.ai&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Business &amp; marché / The Neuron</div></div>
   <h3><a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/" target="_blank" rel="noopener">Exa lève 500 M$ et atteint une valorisation de 7 Md$</a></h3>
   <p>Le moteur de recherche conçu pour les agents IA a annoncé une levée de 500 millions de dollars. Il était valorisé 2,2 milliards en mai.</p>
   <p class="why"><b>Pourquoi ça compte.</b> La « recherche web pour agents » devient une couche d&#x27;infrastructure à part entière, et les investisseurs paient très cher pour y être.</p>
   <div class="src"><a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/" target="_blank" rel="noopener">Lire la source →</a></div>
 </article></div></section>
-<section class="blk t-modeles-produits" id="modeles-produits"><div class="blk-h"><h2><span class="dot"></span>Modèles &amp; produits</h2><span class="kick">8 sujets</span></div><div class="grid"><article class="card">
-  <div class="kick"><span class="lvl">● important</span>Blog du Modérateur</div>
+<section class="blk t-modeles-produits" id="modeles-produits"><div class="blk-h"><h2><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v2M15 3v2M9 19v2M15 19v2M3 9h2M3 15h2M19 9h2M19 15h2"/><rect x="5" y="5" width="14" height="14" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg>Modèles &amp; produits</h2><span class="kick">8 sujets</span></div><div class="grid"><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=anthropic.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Blog du Modérateur</div><span class="lvl" title="Sujet important">★</span></div>
   <h3><a href="https://www.blogdumoderateur.com/ia/" target="_blank" rel="noopener">Anthropic lance une galerie d&#x27;artefacts partagés en entreprise</a></h3>
   <p>La bêta « Claude Explore » permet de parcourir et de réutiliser les artefacts créés et partagés par ses collègues dans Claude.</p>
   <p class="why"><b>Pourquoi ça compte.</b> Les productions de l&#x27;IA deviennent un capital d&#x27;équipe réutilisable plutôt que des conversations isolées.</p>
   <div class="src"><a href="https://www.blogdumoderateur.com/ia/" target="_blank" rel="noopener">Lire la source →</a></div>
 </article><article class="card">
-  <div class="kick"><span class="lvl">● important</span>MarkTechPost, via Daily AI Report</div>
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=cohere.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">MarkTechPost, via Daily AI Report</div><span class="lvl" title="Sujet important">★</span></div>
   <h3><a href="https://dailyai.report/archive/2026-12-10" target="_blank" rel="noopener">Cohere publie Transcribe 2.0 et un modèle de reconnaissance vocale de 450M paramètres</a></h3>
   <p>La nouvelle version de Transcribe s&#x27;accompagne d&#x27;un modèle « Nano » de 450 millions de paramètres, sous licence Apache 2.0, qui couvre 14 langues.</p>
   <p class="why"><b>Pourquoi ça compte.</b> Un modèle vocal compact et ouvert, utilisable en local ou sur l&#x27;appareil, sans dépendre d&#x27;une API.</p>
   <div class="src"><a href="https://dailyai.report/archive/2026-12-10" target="_blank" rel="noopener">Lire la source →</a></div>
 </article><article class="card">
-  <div class="kick"><span class="lvl">● important</span>Actu.ai</div>
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=canva.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Actu.ai</div><span class="lvl" title="Sujet important">★</span></div>
   <h3><a href="https://www.actu.ai/actualites/" target="_blank" rel="noopener">Canva lance Cora, un agent qui mène un projet de bout en bout</a></h3>
   <p>Cora peut produire seule une présentation, un site ou une campagne d&#x27;e-mails complète. Le déploiement est progressif pour les comptes gratuits et Pro dans le monde entier.</p>
   <p class="why"><b>Pourquoi ça compte.</b> Les outils de création grand public passent de « l&#x27;IA qui aide » à « l&#x27;IA qui livre ».</p>
   <div class="src"><a href="https://www.actu.ai/actualites/" target="_blank" rel="noopener">Lire la source →</a></div>
 </article><article class="card">
-  <div class="kick">Daily AI Report</div>
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=deepmind.google&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Daily AI Report</div></div>
   <h3><a href="https://dailyai.report/story/be807bbb-b331-4162-9b2c-949ca6090e70" target="_blank" rel="noopener">Google DeepMind sort Gemini Transcribe Live 1 et Transcribe 1</a></h3>
   <p>Deux modèles de transcription : l&#x27;un en temps réel, l&#x27;autre pour le traitement par lots.</p>
   <p class="why"><b>Pourquoi ça compte.</b> La transcription devient un produit à part entière chez Google, en concurrence directe avec Cohere et OpenAI.</p>
   <div class="src"><a href="https://dailyai.report/story/be807bbb-b331-4162-9b2c-949ca6090e70" target="_blank" rel="noopener">Lire la source →</a></div>
 </article><article class="card">
-  <div class="kick">Daily AI Report</div>
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=google.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Daily AI Report</div></div>
   <h3><a href="https://dailyai.report/story/9251d3b2-6c9c-41b9-8e13-90f78f1c6313" target="_blank" rel="noopener">Google étend SynthID Detector aux Content Credentials (C2PA)</a></h3>
   <p>L&#x27;outil de détection de Google vérifie désormais les métadonnées de provenance C2PA en plus de ses propres filigranes.</p>
   <p class="why"><b>Pourquoi ça compte.</b> Tombe à point avec l&#x27;obligation européenne de marquage des contenus générés, en vigueur depuis le 2 décembre.</p>
   <div class="src"><a href="https://dailyai.report/story/9251d3b2-6c9c-41b9-8e13-90f78f1c6313" target="_blank" rel="noopener">Lire la source →</a></div>
 </article><article class="card">
-  <div class="kick">Daily AI Report</div>
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=databricks.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Daily AI Report</div></div>
   <h3><a href="https://dailyai.report/story/88729d1b-3d9f-4704-ab36-ed8b6833ad29" target="_blank" rel="noopener">Databricks rend disponible Genie Code CLI</a></h3>
   <p>Un agent de code qui tourne en local, conçu pour le travail sur les données et l&#x27;IA, passe en disponibilité générale.</p>
   <p class="why"><b>Pourquoi ça compte.</b> Chaque grande plateforme de données veut désormais son propre agent de code en terminal.</p>
   <div class="src"><a href="https://dailyai.report/story/88729d1b-3d9f-4704-ab36-ed8b6833ad29" target="_blank" rel="noopener">Lire la source →</a></div>
 </article></div></section>
-<section class="blk t-recherche-science" id="recherche-science"><div class="blk-h"><h2><span class="dot"></span>Recherche &amp; science</h2><span class="kick">4 sujets</span></div><div class="grid"><article class="card">
-  <div class="kick"><span class="lvl">● important</span>Daily AI Report</div>
+<section class="blk t-recherche-science" id="recherche-science"><div class="blk-h"><h2><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7 15h10"/></svg>Recherche &amp; science</h2><span class="kick">4 sujets</span></div><div class="grid"><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=openai.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Daily AI Report</div><span class="lvl" title="Sujet important">★</span></div>
   <h3><a href="https://dailyai.report/story/191cb8d8-11fb-4081-919c-c6b99394b18a" target="_blank" rel="noopener">L&#x27;agent OpenAI Astra conçoit des pièces de crash pour Mazda</a></h3>
   <p>En itérant seul dans Siemens NX et HyperMesh, l&#x27;agent a trouvé une forme de boîte de crash absorbant près de deux fois plus d&#x27;énergie qu&#x27;un bloc rectangulaire, à force maximale égale.</p>
   <p class="why"><b>Pourquoi ça compte.</b> L&#x27;IA sort du code et commence à piloter de vrais logiciels d&#x27;ingénierie pour résoudre des problèmes physiques.</p>
   <div class="src"><a href="https://dailyai.report/story/191cb8d8-11fb-4081-919c-c6b99394b18a" target="_blank" rel="noopener">Lire la source →</a></div>
 </article><article class="card">
-  <div class="kick">Daily AI Report</div>
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=anthropic.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Daily AI Report</div></div>
   <h3><a href="https://dailyai.report/story/9c961a7c-d5e8-41b9-87e8-78b654efbde6" target="_blank" rel="noopener">Claude Fable 5.2 aide à repérer un candidat planète naine</a></h3>
   <p>Un chercheur a utilisé le modèle pour fouiller les données du télescope TESS et a mis au jour un objet candidat.</p>
   <p class="why"><b>Pourquoi ça compte.</b> Encore un exemple de modèle de pointe utilisé comme assistant de recherche sur des données scientifiques brutes.</p>
   <div class="src"><a href="https://dailyai.report/story/9c961a7c-d5e8-41b9-87e8-78b654efbde6" target="_blank" rel="noopener">Lire la source →</a></div>
 </article></div></section>
-<section class="blk t-business-marche" id="business-marche"><div class="blk-h"><h2><span class="dot"></span>Business &amp; marché</h2><span class="kick">4 sujets</span></div><div class="grid"><article class="card">
-  <div class="kick"><span class="lvl">● important</span>Daily AI Report</div>
+<section class="blk t-business-marche" id="business-marche"><div class="blk-h"><h2><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/><path d="M15 7h5v5"/></svg>Business &amp; marché</h2><span class="kick">4 sujets</span></div><div class="grid"><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=broadcom.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Daily AI Report</div><span class="lvl" title="Sujet important">★</span></div>
   <h3><a href="https://dailyai.report/archive/2026-12-10" target="_blank" rel="noopener">Broadcom : le chiffre d&#x27;affaires des puces IA bondit de 245 %</a></h3>
   <p>Les ventes de puces IA atteignent 22,3 milliards de dollars au quatrième trimestre, et Broadcom prévoit 26 milliards pour le trimestre suivant.</p>
   <p class="why"><b>Pourquoi ça compte.</b> Les puces sur mesure (ASIC) des hyperscalers grignotent la domination de Nvidia.</p>
   <div class="src"><a href="https://dailyai.report/archive/2026-12-10" target="_blank" rel="noopener">Lire la source →</a></div>
 </article><article class="card">
-  <div class="kick"><span class="lvl">● important</span>Daily AI Report</div>
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=nvidia.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Daily AI Report</div><span class="lvl" title="Sujet important">★</span></div>
   <h3><a href="https://dailyai.report/archive/2026-12-10" target="_blank" rel="noopener">Nvidia publie son rapport trimestriel retardé et fait état d&#x27;enquêtes</a></h3>
   <p>Le document réglementaire (10-Q) mentionne des enquêtes de la SEC, du ministère de la Justice et du ministère du Commerce américains visant le PDG Jensen Huang, et liste 11 facteurs de risque.</p>
   <p class="why"><b>Pourquoi ça compte.</b> Un risque de gouvernance inédit pour le fournisseur central de l&#x27;écosystème IA.</p>
   <div class="src"><a href="https://dailyai.report/archive/2026-12-10" target="_blank" rel="noopener">Lire la source →</a></div>
 </article><article class="card">
-  <div class="kick">Daily AI Report</div>
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=bfl.ai&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Daily AI Report</div></div>
   <h3><a href="https://dailyai.report/story/7a0511c5-9841-42a9-b929-4141e04e403b" target="_blank" rel="noopener">Black Forest Labs rachète Mimic Robotics</a></h3>
   <p>Le créateur des modèles d&#x27;image FLUX acquiert une société zurichoise de robotique, pour un montant non divulgué.</p>
   <p class="why"><b>Pourquoi ça compte.</b> Les labos de modèles génératifs se tournent vers « l&#x27;IA physique ».</p>
   <div class="src"><a href="https://dailyai.report/story/7a0511c5-9841-42a9-b929-4141e04e403b" target="_blank" rel="noopener">Lire la source →</a></div>
 </article></div></section>
-<section class="blk t-regulation-societe" id="regulation-societe"><div class="blk-h"><h2><span class="dot"></span>Régulation &amp; société</h2><span class="kick">2 sujets</span></div><div class="grid"><article class="card">
-  <div class="kick"><span class="lvl">● important</span>Chip Dispatch</div>
+<section class="blk t-regulation-societe" id="regulation-societe"><div class="blk-h"><h2><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14"/><path d="M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/></svg>Régulation &amp; société</h2><span class="kick">2 sujets</span></div><div class="grid"><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=congress.gov&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Chip Dispatch</div><span class="lvl" title="Sujet important">★</span></div>
   <h3><a href="https://chipdispatch.com/articles/draft-safe-ai-act-would-freeze-open-weight-releases-for-frontier-models" target="_blank" rel="noopener">États-Unis : un projet de loi veut geler la publication de modèles ouverts en cas d&#x27;alerte</a></h3>
   <p>Le projet SAFE AI Act de la représentante Sara Jacobs fixe un seuil de 10^26 opérations pour les modèles « frontière ». Il interdirait d&#x27;en publier les poids après un signalement de sécurité, jusqu&#x27;à validation d&#x27;un correctif par le régulateur.</p>
   <p class="why"><b>Pourquoi ça compte.</b> S&#x27;il avançait, ce texte toucherait directement l&#x27;open source à la frontière, et donc des acteurs comme Meta ou Mistral.</p>
   <div class="src"><a href="https://chipdispatch.com/articles/draft-safe-ai-act-would-freeze-open-weight-releases-for-frontier-models" target="_blank" rel="noopener">Lire la source →</a></div>
 </article><article class="card">
-  <div class="kick"><span class="lvl">● important</span>Washington Post, via The Independent AI</div>
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=cia.gov&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Washington Post, via The Independent AI</div><span class="lvl" title="Sujet important">★</span></div>
   <h3><a href="https://theindependentai.com/news/2026-12-10" target="_blank" rel="noopener">La CIA partage du renseignement sur l&#x27;IA chinoise avec les grands labos américains</a></h3>
   <p>D&#x27;après le Washington Post, une nouvelle unité interne de la CIA briefe OpenAI, Anthropic, Google, Meta et xAI sur les travaux d&#x27;IA menés en Chine.</p>
   <p class="why"><b>Pourquoi ça compte.</b> Le rapprochement entre sécurité nationale et labos privés s&#x27;institutionnalise.</p>
