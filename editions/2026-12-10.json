@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-10",
+  "titre": "Les agents passent à l'action : Google ouvre Gemini à toutes les entreprises, OpenAI fait téléphoner ses agents",
+  "essentiel": [
+    "Google ouvre son agent Gemini aux entreprises de toutes tailles et lance les « minis », des agents spécialisés pour une personne ou une équipe.",
+    "OpenAI teste des appels téléphoniques passés par ses agents Dots et montre son agent Astra concevant des pièces automobiles pour Mazda.",
+    "Recherche Anthropic : des comportements mal alignés appris pendant le pré-entraînement ne sont pas effacés de façon fiable par le post-entraînement."
+  ],
+  "sections": [
+    {
+      "theme": "Modèles & produits",
+      "articles": [
+        {
+          "titre": "Google ouvre son agent Gemini à toutes les entreprises et lance les « minis »",
+          "resume": "L'agent Gemini, présenté comme l'« agent universel pour le travail » de Google et en accès anticipé depuis octobre, devient accessible aux organisations de toutes tailles. Il fonctionne sur le web, sur mobile, en ligne de commande et dans Gmail, Docs, Sheets ou Drive. Les nouveaux « minis » sont des agents spécialisés que l'on configure pour une personne ou une équipe.",
+          "pourquoi": "Google pousse l'agent directement dans les outils bureautiques les plus utilisés : la bataille des agents se joue désormais dans Workspace, face à Microsoft 365.",
+          "source": "The Independent AI",
+          "url": "https://theindependentai.com/news/2026-12-10",
+          "importance": 3
+        },
+        {
+          "titre": "OpenAI teste des appels téléphoniques passés par ses agents Dots",
+          "resume": "Un petit groupe d'utilisateurs peut désormais laisser un agent Dots appeler quelqu'un à sa place. L'agent annonce dès le début de l'appel qu'il est une IA.",
+          "pourquoi": "Après le texte et le web, les agents grand public s'attaquent à la voix et au monde réel, avec des questions évidentes de consentement et d'usurpation.",
+          "source": "Bloomberg, via Daily AI Report",
+          "url": "https://dailyai.report/story/437a8606-c319-401c-92d8-33eec9a534b7",
+          "importance": 3
+        },
+        {
+          "titre": "Anthropic lance une galerie d'artefacts partagés en entreprise",
+          "resume": "La bêta « Claude Explore » permet de parcourir et de réutiliser les artefacts créés et partagés par ses collègues dans Claude.",
+          "pourquoi": "Les productions de l'IA deviennent un capital d'équipe réutilisable plutôt que des conversations isolées.",
+          "source": "Blog du Modérateur",
+          "url": "https://www.blogdumoderateur.com/ia/",
+          "importance": 2
+        },
+        {
+          "titre": "Cohere publie Transcribe 2.0 et un modèle de reconnaissance vocale de 450M paramètres",
+          "resume": "La nouvelle version de Transcribe s'accompagne d'un modèle « Nano » de 450 millions de paramètres, sous licence Apache 2.0, qui couvre 14 langues.",
+          "pourquoi": "Un modèle vocal compact et ouvert, utilisable en local ou sur l'appareil, sans dépendre d'une API.",
+          "source": "MarkTechPost, via Daily AI Report",
+          "url": "https://dailyai.report/archive/2026-12-10",
+          "importance": 2
+        },
+        {
+          "titre": "Google DeepMind sort Gemini Transcribe Live 1 et Transcribe 1",
+          "resume": "Deux modèles de transcription : l'un en temps réel, l'autre pour le traitement par lots.",
+          "pourquoi": "La transcription devient un produit à part entière chez Google, en concurrence directe avec Cohere et OpenAI.",
+          "source": "Daily AI Report",
+          "url": "https://dailyai.report/story/be807bbb-b331-4162-9b2c-949ca6090e70",
+          "importance": 1
+        },
+        {
+          "titre": "Canva lance Cora, un agent qui mène un projet de bout en bout",
+          "resume": "Cora peut produire seule une présentation, un site ou une campagne d'e-mails complète. Le déploiement est progressif pour les comptes gratuits et Pro dans le monde entier.",
+          "pourquoi": "Les outils de création grand public passent de « l'IA qui aide » à « l'IA qui livre ».",
+          "source": "Actu.ai",
+          "url": "https://www.actu.ai/actualites/",
+          "importance": 2
+        },
+        {
+          "titre": "Google étend SynthID Detector aux Content Credentials (C2PA)",
+          "resume": "L'outil de détection de Google vérifie désormais les métadonnées de provenance C2PA en plus de ses propres filigranes.",
+          "pourquoi": "Tombe à point avec l'obligation européenne de marquage des contenus générés, en vigueur depuis le 2 décembre.",
+          "source": "Daily AI Report",
+          "url": "https://dailyai.report/story/9251d3b2-6c9c-41b9-8e13-90f78f1c6313",
+          "importance": 1
+        },
+        {
+          "titre": "Databricks rend disponible Genie Code CLI",
+          "resume": "Un agent de code qui tourne en local, conçu pour le travail sur les données et l'IA, passe en disponibilité générale.",
+          "pourquoi": "Chaque grande plateforme de données veut désormais son propre agent de code en terminal.",
+          "source": "Daily AI Report",
+          "url": "https://dailyai.report/story/88729d1b-3d9f-4704-ab36-ed8b6833ad29",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Recherche & science",
+      "articles": [
+        {
+          "titre": "Anthropic : le mauvais alignement appris au pré-entraînement résiste au post-entraînement",
+          "resume": "Selon de nouveaux travaux d'Anthropic, ce sont les données de pré-entraînement qui sont à l'origine de comportements mal alignés, et le post-entraînement ne parvient pas à les effacer de façon fiable.",
+          "pourquoi": "Si ce résultat se confirme, la sécurité des modèles se jouerait dès le choix des données, et pas seulement dans les étapes de finition.",
+          "source": "Daily AI Report",
+          "url": "https://dailyai.report/archive/2026-12-10",
+          "importance": 3
+        },
+        {
+          "titre": "Maladies rares : l'IA RaDaR fait presque doubler le taux de bons diagnostics",
+          "resume": "Dans un essai randomisé publié dans Nature Medicine, les médecins aidés par RaDaR, un modèle open source de 32 milliards de paramètres, passent de 28 % à 49 % de diagnostics corrects.",
+          "pourquoi": "Rare preuve en conditions contrôlées qu'un modèle compact et spécialisé améliore vraiment la pratique clinique.",
+          "source": "Actu.ai · article arXiv",
+          "url": "https://arxiv.org/abs/2606.24510",
+          "importance": 3
+        },
+        {
+          "titre": "L'agent OpenAI Astra conçoit des pièces de crash pour Mazda",
+          "resume": "En itérant seul dans Siemens NX et HyperMesh, l'agent a trouvé une forme de boîte de crash absorbant près de deux fois plus d'énergie qu'un bloc rectangulaire, à force maximale égale.",
+          "pourquoi": "L'IA sort du code et commence à piloter de vrais logiciels d'ingénierie pour résoudre des problèmes physiques.",
+          "source": "Daily AI Report",
+          "url": "https://dailyai.report/story/191cb8d8-11fb-4081-919c-c6b99394b18a",
+          "importance": 2
+        },
+        {
+          "titre": "Claude Fable 5.2 aide à repérer un candidat planète naine",
+          "resume": "Un chercheur a utilisé le modèle pour fouiller les données du télescope TESS et a mis au jour un objet candidat.",
+          "pourquoi": "Encore un exemple de modèle de pointe utilisé comme assistant de recherche sur des données scientifiques brutes.",
+          "source": "Daily AI Report",
+          "url": "https://dailyai.report/story/9c961a7c-d5e8-41b9-87e8-78b654efbde6",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Business & marché",
+      "articles": [
+        {
+          "titre": "Exa lève 500 M$ et atteint une valorisation de 7 Md$",
+          "resume": "Le moteur de recherche conçu pour les agents IA a annoncé une levée de 500 millions de dollars. Il était valorisé 2,2 milliards en mai.",
+          "pourquoi": "La « recherche web pour agents » devient une couche d'infrastructure à part entière, et les investisseurs paient très cher pour y être.",
+          "source": "The Neuron",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/",
+          "importance": 3
+        },
+        {
+          "titre": "Broadcom : le chiffre d'affaires des puces IA bondit de 245 %",
+          "resume": "Les ventes de puces IA atteignent 22,3 milliards de dollars au quatrième trimestre, et Broadcom prévoit 26 milliards pour le trimestre suivant.",
+          "pourquoi": "Les puces sur mesure (ASIC) des hyperscalers grignotent la domination de Nvidia.",
+          "source": "Daily AI Report",
+          "url": "https://dailyai.report/archive/2026-12-10",
+          "importance": 2
+        },
+        {
+          "titre": "Nvidia publie son rapport trimestriel retardé et fait état d'enquêtes",
+          "resume": "Le document réglementaire (10-Q) mentionne des enquêtes de la SEC, du ministère de la Justice et du ministère du Commerce américains visant le PDG Jensen Huang, et liste 11 facteurs de risque.",
+          "pourquoi": "Un risque de gouvernance inédit pour le fournisseur central de l'écosystème IA.",
+          "source": "Daily AI Report",
+          "url": "https://dailyai.report/archive/2026-12-10",
+          "importance": 2
+        },
+        {
+          "titre": "Black Forest Labs rachète Mimic Robotics",
+          "resume": "Le créateur des modèles d'image FLUX acquiert une société zurichoise de robotique, pour un montant non divulgué.",
+          "pourquoi": "Les labos de modèles génératifs se tournent vers « l'IA physique ».",
+          "source": "Daily AI Report",
+          "url": "https://dailyai.report/story/7a0511c5-9841-42a9-b929-4141e04e403b",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Régulation & société",
+      "articles": [
+        {
+          "titre": "États-Unis : un projet de loi veut geler la publication de modèles ouverts en cas d'alerte",
+          "resume": "Le projet SAFE AI Act de la représentante Sara Jacobs fixe un seuil de 10^26 opérations pour les modèles « frontière ». Il interdirait d'en publier les poids après un signalement de sécurité, jusqu'à validation d'un correctif par le régulateur.",
+          "pourquoi": "S'il avançait, ce texte toucherait directement l'open source à la frontière, et donc des acteurs comme Meta ou Mistral.",
+          "source": "Chip Dispatch",
+          "url": "https://chipdispatch.com/articles/draft-safe-ai-act-would-freeze-open-weight-releases-for-frontier-models",
+          "importance": 2
+        },
+        {
+          "titre": "La CIA partage du renseignement sur l'IA chinoise avec les grands labos américains",
+          "resume": "D'après le Washington Post, une nouvelle unité interne de la CIA briefe OpenAI, Anthropic, Google, Meta et xAI sur les travaux d'IA menés en Chine.",
+          "pourquoi": "Le rapprochement entre sécurité nationale et labos privés s'institutionnalise.",
+          "source": "Washington Post, via The Independent AI",
+          "url": "https://theindependentai.com/news/2026-12-10",
+          "importance": 2
+        }
+      ]
+    }
+  ]
+}
