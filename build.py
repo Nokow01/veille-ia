@@ -25,21 +25,18 @@ MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet",
 
 CSS = """
 :root{
-  --bg:#0d1117; --bg2:#121923; --card:#161f2b; --card2:#1b2633; --ink:#eef2f7; --muted:#93a1b3;
-  --line:#253244; --accent:#38bdf8; --accent-ink:#04121c;
+  --bg:#f6f7fb; --bg2:#eef0f6; --card:#ffffff; --card2:#f4f5fa; --ink:#141a2e; --muted:#5d6680;
+  --line:#e2e5ef; --accent:#4f46e5; --accent-ink:#ffffff;
   --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
   --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --head:"Space Grotesk","Inter",system-ui,sans-serif;
-}
-@media (prefers-color-scheme:light){
-  :root{ --bg:#f3f5f8; --bg2:#e9edf2; --card:#ffffff; --card2:#f7f9fb; --ink:#0f1722; --muted:#5b6878;
-         --line:#dbe2ea; --accent:#0284c7; --accent-ink:#ffffff; }
+  color-scheme:light;
 }
 /* Couleur par thème */
-.t-modeles-produits{--c:#38bdf8;--g1:#0c4a6e;--g2:#0e7490}
-.t-recherche-science{--c:#a78bfa;--g1:#3b0764;--g2:#6d28d9}
-.t-business-marche{--c:#34d399;--g1:#064e3b;--g2:#0f766e}
-.t-regulation-societe{--c:#fb7185;--g1:#881337;--g2:#e11d48}
+.t-modeles-produits{--c:#4f46e5;--g1:#4338ca;--g2:#7c3aed}
+.t-recherche-science{--c:#0d9488;--g1:#0f766e;--g2:#0891b2}
+.t-business-marche{--c:#d97706;--g1:#c2410c;--g2:#f59e0b}
+.t-regulation-societe{--c:#e11d48;--g1:#be123c;--g2:#f43f5e}
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -78,13 +75,13 @@ a{color:inherit}
 /* L'essentiel : liste à filets */
 .ess{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .ess li{display:flex;gap:14px;align-items:baseline;padding:12px 14px;border-bottom:1px solid var(--line);
-  border-left:3px solid var(--accent);background:linear-gradient(90deg,var(--card),transparent)}
+  border-left:3px solid var(--accent);background:var(--card)}
 .ess li b{font-family:var(--mono);color:var(--accent);font-size:13px}
 
 /* À la une : grands encadrés colorés */
 .une-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 @media (max-width:720px){ .une-grid{grid-template-columns:1fr} }
-.une{position:relative;border-radius:18px;padding:26px 26px 22px;color:#fff;overflow:hidden;
+.une{box-shadow:0 12px 30px -12px var(--g1);position:relative;border-radius:18px;padding:26px 26px 22px;color:#fff;overflow:hidden;
   background:linear-gradient(135deg,var(--g1),var(--g2));display:flex;flex-direction:column;min-height:240px}
 .une::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;
   background:rgba(255,255,255,.08)}
@@ -101,9 +98,9 @@ a{color:inherit}
 
 /* Sections : grille de cartes */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}
-.card{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--c);border-radius:12px;
+.card{box-shadow:0 1px 2px rgba(20,26,46,.04);background:var(--card);border:1px solid var(--line);border-left:3px solid var(--c);border-radius:12px;
   padding:18px 20px;display:flex;flex-direction:column;transition:transform .15s ease,border-color .15s ease}
-.card:hover{transform:translateY(-2px);border-color:var(--c)}
+.card:hover{transform:translateY(-2px);border-color:var(--c);box-shadow:0 10px 24px rgba(20,26,46,.08)}
 .card .kick{color:var(--c)}
 .card h3{font-family:var(--head);font-size:19px;line-height:1.25;margin:8px 0 8px}
 .card h3 a{text-decoration:none}
