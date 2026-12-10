@@ -5,108 +5,122 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Le Brief IA · Archives</title>
 <meta name="description" content="Toutes les éditions du Brief IA">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#f7f4ee; --card:#fffdf9; --ink:#1b1a17; --muted:#6b665c; --line:#e4ded2;
-  --accent:#d9480f; --accent-soft:#fff0e6; --chip:#efe9dd;
+  --bg:#0d1117; --bg2:#121923; --card:#161f2b; --card2:#1b2633; --ink:#eef2f7; --muted:#93a1b3;
+  --line:#253244; --accent:#38bdf8; --accent-ink:#04121c;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --head:"Space Grotesk","Inter",system-ui,sans-serif;
 }
-@media (prefers-color-scheme:dark){
-  :root{ --paper:#14130f; --card:#1d1b17; --ink:#f1ece2; --muted:#a39d90; --line:#34302a;
-         --accent:#ff8a4c; --accent-soft:#2c1e15; --chip:#2a2722; }
+@media (prefers-color-scheme:light){
+  :root{ --bg:#f3f5f8; --bg2:#e9edf2; --card:#ffffff; --card2:#f7f9fb; --ink:#0f1722; --muted:#5b6878;
+         --line:#dbe2ea; --accent:#0284c7; --accent-ink:#ffffff; }
 }
+/* Couleur par thème */
+.t-modeles-produits{--c:#38bdf8;--g1:#0c4a6e;--g2:#0e7490}
+.t-recherche-science{--c:#a78bfa;--g1:#3b0764;--g2:#6d28d9}
+.t-business-marche{--c:#34d399;--g1:#064e3b;--g2:#0f766e}
+.t-regulation-societe{--c:#fb7185;--g1:#881337;--g2:#e11d48}
+
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);
-  font:17px/1.6 "Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  -webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
 a{color:inherit}
-.wrap{max-width:880px;margin:0 auto;padding:0 22px}
-.serif{font-family:"Fraunces",Georgia,"Times New Roman",serif}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.kick{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.dot{display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--c,var(--accent));margin-right:8px;vertical-align:1px}
 
-/* En-tête */
-.mast{border-bottom:3px double var(--ink);padding:34px 0 18px;text-align:center}
-.mast .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
-.mast h1{font-family:"Fraunces",Georgia,serif;font-weight:800;font-size:clamp(40px,8vw,72px);
-  line-height:1;margin:8px 0 10px;letter-spacing:-.02em}
-.mast h1 a{text-decoration:none}
-.mast h1 span{color:var(--accent)}
-.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;
-  font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px;margin-top:14px}
-.meta a{text-decoration:none;border-bottom:1px solid var(--line)}
-.meta a:hover{color:var(--accent);border-color:var(--accent)}
+/* Barre du haut */
+.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:18px;min-height:62px;flex-wrap:wrap}
+.logo{font-family:var(--head);font-weight:700;font-size:24px;text-decoration:none;letter-spacing:-.02em;white-space:nowrap}
+.logo span{background:var(--accent);color:var(--accent-ink);padding:0 6px;border-radius:5px;margin-left:2px}
+.tagline{font-size:12px;line-height:1.3;color:var(--muted)}
+.top nav{margin-left:auto;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.top nav a{flex:none;text-decoration:none;font-size:13px;font-weight:500;padding:6px 10px;border-radius:8px;color:var(--muted)}
+.top nav a:hover{background:var(--card);color:var(--ink)}
+.top nav a.btn{background:var(--ink);color:var(--bg);font-weight:600}
 
 /* Titre du jour */
-.headline{padding:34px 0 8px}
-.headline h2{font-family:"Fraunces",Georgia,serif;font-weight:700;font-size:clamp(26px,4.4vw,38px);
-  line-height:1.15;margin:0;letter-spacing:-.01em}
+.hero{padding:34px 0 10px}
+.hero .kick{color:var(--accent)}
+.hero h1{font-family:var(--head);font-weight:700;font-size:clamp(26px,4vw,40px);line-height:1.15;
+  letter-spacing:-.02em;margin:10px 0 0;max-width:900px}
+.hero .meta{margin-top:12px;color:var(--muted);font-size:14px}
+.hero .meta a{color:var(--accent);text-decoration:none}
 
-/* L'essentiel */
-.essentiel{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--accent);
-  border-radius:10px;padding:20px 24px;margin:22px 0 10px}
-.essentiel h3{margin:0 0 10px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
-.essentiel ol{margin:0;padding:0;list-style:none;counter-reset:e}
-.essentiel li{counter-increment:e;position:relative;padding:8px 0 8px 40px;border-top:1px solid var(--line)}
-.essentiel li:first-child{border-top:0}
-.essentiel li::before{content:counter(e);position:absolute;left:0;top:7px;width:26px;height:26px;
-  border-radius:50%;background:var(--accent);color:#fff;font-weight:700;font-size:14px;
-  display:flex;align-items:center;justify-content:center}
+/* En-têtes de bloc */
+.blk{margin-top:38px}
+.blk-h{display:flex;align-items:center;justify-content:space-between;margin:0 0 14px}
+.blk-h h2{font-family:var(--head);font-size:24px;margin:0;letter-spacing:-.01em;display:flex;align-items:center}
+.blk-h .kick{color:var(--muted)}
 
-/* Navigation */
-nav.themes{position:sticky;top:0;z-index:5;background:var(--paper);padding:12px 0;
-  border-bottom:1px solid var(--line);display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
-nav.themes a{flex:none;text-decoration:none;font-size:14px;padding:6px 12px;border-radius:999px;
-  background:var(--chip)}
-nav.themes a:hover{background:var(--accent);color:#fff}
+/* L'essentiel : liste à filets */
+.ess{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.ess li{display:flex;gap:14px;align-items:baseline;padding:12px 14px;border-bottom:1px solid var(--line);
+  border-left:3px solid var(--accent);background:linear-gradient(90deg,var(--card),transparent)}
+.ess li b{font-family:var(--mono);color:var(--accent);font-size:13px}
 
-/* Sections & articles */
-section{padding-top:26px;scroll-margin-top:60px}
-section>h3{font-family:"Fraunces",Georgia,serif;font-size:24px;margin:0 0 14px;
-  display:flex;align-items:baseline;gap:10px}
-section>h3 small{font-family:"Inter",system-ui,sans-serif;font-size:13px;color:var(--muted);font-weight:500}
-.grid{display:grid;gap:14px}
-article{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;
-  transition:transform .15s ease, box-shadow .15s ease}
-article:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,0,0,.06)}
-article.une{border-color:var(--accent);box-shadow:inset 4px 0 0 var(--accent)}
-.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
-  color:var(--accent);background:var(--accent-soft);padding:3px 8px;border-radius:4px;margin-bottom:8px}
-article h4{font-family:"Fraunces",Georgia,serif;font-size:21px;line-height:1.25;margin:0 0 8px}
-article h4 a{text-decoration:none}
-article h4 a:hover{color:var(--accent)}
-article p{margin:0 0 10px}
-.why{font-size:15px;color:var(--muted);border-left:2px solid var(--line);padding-left:12px}
-.why b{color:var(--ink)}
-.src{font-size:13px;color:var(--muted);margin-top:8px}
-.src a{color:var(--accent);text-decoration:none;font-weight:600}
-.src a:hover{text-decoration:underline}
+/* À la une : grands encadrés colorés */
+.une-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:720px){ .une-grid{grid-template-columns:1fr} }
+.une{position:relative;border-radius:18px;padding:26px 26px 22px;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,var(--g1),var(--g2));display:flex;flex-direction:column;min-height:240px}
+.une::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;
+  background:rgba(255,255,255,.08)}
+.une .kick{color:rgba(255,255,255,.85)}
+.une h3{font-family:var(--head);font-size:clamp(20px,2.4vw,26px);line-height:1.2;margin:12px 0 10px;letter-spacing:-.01em}
+.une h3 a{text-decoration:none}
+.une h3 a:hover{text-decoration:underline}
+.une p{margin:0 0 12px;color:rgba(255,255,255,.88);font-size:15px}
+.une .why{font-size:14px;background:rgba(0,0,0,.2);border-radius:10px;padding:10px 12px}
+.une .src{margin-top:auto;padding-top:12px;font-family:var(--mono);font-size:12px}
+.une .src a{color:#fff;text-decoration:none;font-weight:600}
+.une-grid .une:first-child:nth-last-child(odd){grid-column:1/-1}
+.une-grid .une:first-child:nth-last-child(odd) h3{font-size:clamp(22px,3vw,30px)}
+
+/* Sections : grille de cartes */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--c);border-radius:12px;
+  padding:18px 20px;display:flex;flex-direction:column;transition:transform .15s ease,border-color .15s ease}
+.card:hover{transform:translateY(-2px);border-color:var(--c)}
+.card .kick{color:var(--c)}
+.card h3{font-family:var(--head);font-size:19px;line-height:1.25;margin:8px 0 8px}
+.card h3 a{text-decoration:none}
+.card h3 a:hover{color:var(--c)}
+.card p{margin:0 0 10px;font-size:15px}
+.card .why{font-size:14px;color:var(--muted);background:var(--card2);border-radius:8px;padding:9px 11px}
+.card .why b,.une .why b{color:inherit;font-weight:700}
+.card .src{margin-top:auto;padding-top:8px;font-family:var(--mono);font-size:11.5px;color:var(--muted)}
+.card .src a{color:var(--c);text-decoration:none}
+.lvl{float:right;font-family:var(--mono);font-size:11px;color:var(--muted)}
 
 /* Archives */
-.arch{list-style:none;padding:0;margin:26px 0}
-.arch li{border-bottom:1px solid var(--line)}
-.arch a{display:grid;grid-template-columns:170px 1fr auto;gap:14px;padding:16px 4px;text-decoration:none;align-items:baseline}
-.arch a:hover{background:var(--card)}
-.arch .d{color:var(--accent);font-weight:600;font-size:14px}
-.arch .t{font-family:"Fraunces",Georgia,serif;font-size:19px;line-height:1.3}
-.arch .n{font-size:13px;color:var(--muted);white-space:nowrap}
-@media (max-width:640px){ .arch a{grid-template-columns:1fr} }
+.arch{list-style:none;padding:0;margin:26px 0;display:grid;gap:12px}
+.arch a{display:grid;grid-template-columns:200px 1fr auto;gap:16px;padding:18px 20px;text-decoration:none;
+  align-items:baseline;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px}
+.arch a:hover{border-color:var(--accent)}
+.arch .d{font-family:var(--mono);color:var(--accent);font-size:12px;text-transform:uppercase}
+.arch .t{font-family:var(--head);font-size:19px;line-height:1.3}
+.arch .n{font-family:var(--mono);font-size:12px;color:var(--muted);white-space:nowrap}
+@media (max-width:640px){ .arch a{grid-template-columns:1fr} .tagline{display:none} }
 
-footer{margin:48px 0 0;padding:22px 0 40px;border-top:3px double var(--ink);
-  font-size:13px;color:var(--muted);text-align:center}
+footer{margin:56px 0 0;padding:24px 0 44px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
 footer a{color:var(--accent)}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header class="mast">
-  <div class="kicker">Veille quotidienne · Intelligence artificielle</div>
-  <h1><a href="../index.html">Le Brief <span>IA</span></a></h1>
-  <div class="meta"><span>Toutes les éditions</span><span><a href="../index.html">Dernière édition</a></span></div>
-</header><ul class="arch"><li><a href="2026-12-11.html"><span class="d">N°2 · Vendredi 11 décembre 2026</span><span class="t">Les agents s&#x27;installent partout : Claude Duet ouvert à tous, Claude chez Google et Microsoft, OpenAI chiffre l&#x27;énergie d&#x27;une requête</span><span class="n">16 sujets</span></a></li><li><a href="2026-12-10.html"><span class="d">N°1 · Jeudi 10 décembre 2026</span><span class="t">Les agents passent à l&#x27;action : Google ouvre Gemini à toutes les entreprises, OpenAI fait téléphoner ses agents</span><span class="n">18 sujets</span></a></li></ul><footer>
+<header class="top"><div class="wrap">
+  <a class="logo" href="../index.html">Le Brief<span>IA</span></a>
+  <div class="tagline">La veille IA quotidienne<br>en 5 minutes, en français</div>
+  <nav><a class="btn" href="../archives/index.html">Archives</a></nav>
+</div></header><main class="wrap"><div class="hero"><div class="kick"><span class="dot"></span>Archives</div><h1>Toutes les éditions</h1></div><ul class="arch"><li><a href="2026-12-11.html"><span class="d">N°2 · Vendredi 11 décembre 2026</span><span class="t">Les agents s&#x27;installent partout : Claude Duet ouvert à tous, Claude chez Google et Microsoft, OpenAI chiffre l&#x27;énergie d&#x27;une requête</span><span class="n">16 sujets</span></a></li><li><a href="2026-12-10.html"><span class="d">N°1 · Jeudi 10 décembre 2026</span><span class="t">Les agents passent à l&#x27;action : Google ouvre Gemini à toutes les entreprises, OpenAI fait téléphoner ses agents</span><span class="n">18 sujets</span></a></li></ul><footer>
   Revue générée automatiquement chaque matin par un agent Claude Code.
   Les résumés sont des reformulations ; lisez les sources pour le détail.<br>
   <a href="../archives/index.html">Toutes les éditions</a>
-</footer>
-</div>
+</footer></main>
 </body>
 </html>

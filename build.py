@@ -25,98 +25,114 @@ MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet",
 
 CSS = """
 :root{
-  --paper:#f7f4ee; --card:#fffdf9; --ink:#1b1a17; --muted:#6b665c; --line:#e4ded2;
-  --accent:#d9480f; --accent-soft:#fff0e6; --chip:#efe9dd;
+  --bg:#0d1117; --bg2:#121923; --card:#161f2b; --card2:#1b2633; --ink:#eef2f7; --muted:#93a1b3;
+  --line:#253244; --accent:#38bdf8; --accent-ink:#04121c;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --head:"Space Grotesk","Inter",system-ui,sans-serif;
 }
-@media (prefers-color-scheme:dark){
-  :root{ --paper:#14130f; --card:#1d1b17; --ink:#f1ece2; --muted:#a39d90; --line:#34302a;
-         --accent:#ff8a4c; --accent-soft:#2c1e15; --chip:#2a2722; }
+@media (prefers-color-scheme:light){
+  :root{ --bg:#f3f5f8; --bg2:#e9edf2; --card:#ffffff; --card2:#f7f9fb; --ink:#0f1722; --muted:#5b6878;
+         --line:#dbe2ea; --accent:#0284c7; --accent-ink:#ffffff; }
 }
+/* Couleur par thème */
+.t-modeles-produits{--c:#38bdf8;--g1:#0c4a6e;--g2:#0e7490}
+.t-recherche-science{--c:#a78bfa;--g1:#3b0764;--g2:#6d28d9}
+.t-business-marche{--c:#34d399;--g1:#064e3b;--g2:#0f766e}
+.t-regulation-societe{--c:#fb7185;--g1:#881337;--g2:#e11d48}
+
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);
-  font:17px/1.6 "Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  -webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
 a{color:inherit}
-.wrap{max-width:880px;margin:0 auto;padding:0 22px}
-.serif{font-family:"Fraunces",Georgia,"Times New Roman",serif}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.kick{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.dot{display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--c,var(--accent));margin-right:8px;vertical-align:1px}
 
-/* En-tête */
-.mast{border-bottom:3px double var(--ink);padding:34px 0 18px;text-align:center}
-.mast .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
-.mast h1{font-family:"Fraunces",Georgia,serif;font-weight:800;font-size:clamp(40px,8vw,72px);
-  line-height:1;margin:8px 0 10px;letter-spacing:-.02em}
-.mast h1 a{text-decoration:none}
-.mast h1 span{color:var(--accent)}
-.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;
-  font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px;margin-top:14px}
-.meta a{text-decoration:none;border-bottom:1px solid var(--line)}
-.meta a:hover{color:var(--accent);border-color:var(--accent)}
+/* Barre du haut */
+.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:18px;min-height:62px;flex-wrap:wrap}
+.logo{font-family:var(--head);font-weight:700;font-size:24px;text-decoration:none;letter-spacing:-.02em;white-space:nowrap}
+.logo span{background:var(--accent);color:var(--accent-ink);padding:0 6px;border-radius:5px;margin-left:2px}
+.tagline{font-size:12px;line-height:1.3;color:var(--muted)}
+.top nav{margin-left:auto;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.top nav a{flex:none;text-decoration:none;font-size:13px;font-weight:500;padding:6px 10px;border-radius:8px;color:var(--muted)}
+.top nav a:hover{background:var(--card);color:var(--ink)}
+.top nav a.btn{background:var(--ink);color:var(--bg);font-weight:600}
 
 /* Titre du jour */
-.headline{padding:34px 0 8px}
-.headline h2{font-family:"Fraunces",Georgia,serif;font-weight:700;font-size:clamp(26px,4.4vw,38px);
-  line-height:1.15;margin:0;letter-spacing:-.01em}
+.hero{padding:34px 0 10px}
+.hero .kick{color:var(--accent)}
+.hero h1{font-family:var(--head);font-weight:700;font-size:clamp(26px,4vw,40px);line-height:1.15;
+  letter-spacing:-.02em;margin:10px 0 0;max-width:900px}
+.hero .meta{margin-top:12px;color:var(--muted);font-size:14px}
+.hero .meta a{color:var(--accent);text-decoration:none}
 
-/* L'essentiel */
-.essentiel{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--accent);
-  border-radius:10px;padding:20px 24px;margin:22px 0 10px}
-.essentiel h3{margin:0 0 10px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
-.essentiel ol{margin:0;padding:0;list-style:none;counter-reset:e}
-.essentiel li{counter-increment:e;position:relative;padding:8px 0 8px 40px;border-top:1px solid var(--line)}
-.essentiel li:first-child{border-top:0}
-.essentiel li::before{content:counter(e);position:absolute;left:0;top:7px;width:26px;height:26px;
-  border-radius:50%;background:var(--accent);color:#fff;font-weight:700;font-size:14px;
-  display:flex;align-items:center;justify-content:center}
+/* En-têtes de bloc */
+.blk{margin-top:38px}
+.blk-h{display:flex;align-items:center;justify-content:space-between;margin:0 0 14px}
+.blk-h h2{font-family:var(--head);font-size:24px;margin:0;letter-spacing:-.01em;display:flex;align-items:center}
+.blk-h .kick{color:var(--muted)}
 
-/* Navigation */
-nav.themes{position:sticky;top:0;z-index:5;background:var(--paper);padding:12px 0;
-  border-bottom:1px solid var(--line);display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
-nav.themes a{flex:none;text-decoration:none;font-size:14px;padding:6px 12px;border-radius:999px;
-  background:var(--chip)}
-nav.themes a:hover{background:var(--accent);color:#fff}
+/* L'essentiel : liste à filets */
+.ess{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.ess li{display:flex;gap:14px;align-items:baseline;padding:12px 14px;border-bottom:1px solid var(--line);
+  border-left:3px solid var(--accent);background:linear-gradient(90deg,var(--card),transparent)}
+.ess li b{font-family:var(--mono);color:var(--accent);font-size:13px}
 
-/* Sections & articles */
-section{padding-top:26px;scroll-margin-top:60px}
-section>h3{font-family:"Fraunces",Georgia,serif;font-size:24px;margin:0 0 14px;
-  display:flex;align-items:baseline;gap:10px}
-section>h3 small{font-family:"Inter",system-ui,sans-serif;font-size:13px;color:var(--muted);font-weight:500}
-.grid{display:grid;gap:14px}
-article{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;
-  transition:transform .15s ease, box-shadow .15s ease}
-article:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,0,0,.06)}
-article.une{border-color:var(--accent);box-shadow:inset 4px 0 0 var(--accent)}
-.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
-  color:var(--accent);background:var(--accent-soft);padding:3px 8px;border-radius:4px;margin-bottom:8px}
-article h4{font-family:"Fraunces",Georgia,serif;font-size:21px;line-height:1.25;margin:0 0 8px}
-article h4 a{text-decoration:none}
-article h4 a:hover{color:var(--accent)}
-article p{margin:0 0 10px}
-.why{font-size:15px;color:var(--muted);border-left:2px solid var(--line);padding-left:12px}
-.why b{color:var(--ink)}
-.src{font-size:13px;color:var(--muted);margin-top:8px}
-.src a{color:var(--accent);text-decoration:none;font-weight:600}
-.src a:hover{text-decoration:underline}
+/* À la une : grands encadrés colorés */
+.une-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:720px){ .une-grid{grid-template-columns:1fr} }
+.une{position:relative;border-radius:18px;padding:26px 26px 22px;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,var(--g1),var(--g2));display:flex;flex-direction:column;min-height:240px}
+.une::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;
+  background:rgba(255,255,255,.08)}
+.une .kick{color:rgba(255,255,255,.85)}
+.une h3{font-family:var(--head);font-size:clamp(20px,2.4vw,26px);line-height:1.2;margin:12px 0 10px;letter-spacing:-.01em}
+.une h3 a{text-decoration:none}
+.une h3 a:hover{text-decoration:underline}
+.une p{margin:0 0 12px;color:rgba(255,255,255,.88);font-size:15px}
+.une .why{font-size:14px;background:rgba(0,0,0,.2);border-radius:10px;padding:10px 12px}
+.une .src{margin-top:auto;padding-top:12px;font-family:var(--mono);font-size:12px}
+.une .src a{color:#fff;text-decoration:none;font-weight:600}
+.une-grid .une:first-child:nth-last-child(odd){grid-column:1/-1}
+.une-grid .une:first-child:nth-last-child(odd) h3{font-size:clamp(22px,3vw,30px)}
+
+/* Sections : grille de cartes */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--c);border-radius:12px;
+  padding:18px 20px;display:flex;flex-direction:column;transition:transform .15s ease,border-color .15s ease}
+.card:hover{transform:translateY(-2px);border-color:var(--c)}
+.card .kick{color:var(--c)}
+.card h3{font-family:var(--head);font-size:19px;line-height:1.25;margin:8px 0 8px}
+.card h3 a{text-decoration:none}
+.card h3 a:hover{color:var(--c)}
+.card p{margin:0 0 10px;font-size:15px}
+.card .why{font-size:14px;color:var(--muted);background:var(--card2);border-radius:8px;padding:9px 11px}
+.card .why b,.une .why b{color:inherit;font-weight:700}
+.card .src{margin-top:auto;padding-top:8px;font-family:var(--mono);font-size:11.5px;color:var(--muted)}
+.card .src a{color:var(--c);text-decoration:none}
+.lvl{float:right;font-family:var(--mono);font-size:11px;color:var(--muted)}
 
 /* Archives */
-.arch{list-style:none;padding:0;margin:26px 0}
-.arch li{border-bottom:1px solid var(--line)}
-.arch a{display:grid;grid-template-columns:170px 1fr auto;gap:14px;padding:16px 4px;text-decoration:none;align-items:baseline}
-.arch a:hover{background:var(--card)}
-.arch .d{color:var(--accent);font-weight:600;font-size:14px}
-.arch .t{font-family:"Fraunces",Georgia,serif;font-size:19px;line-height:1.3}
-.arch .n{font-size:13px;color:var(--muted);white-space:nowrap}
-@media (max-width:640px){ .arch a{grid-template-columns:1fr} }
+.arch{list-style:none;padding:0;margin:26px 0;display:grid;gap:12px}
+.arch a{display:grid;grid-template-columns:200px 1fr auto;gap:16px;padding:18px 20px;text-decoration:none;
+  align-items:baseline;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px}
+.arch a:hover{border-color:var(--accent)}
+.arch .d{font-family:var(--mono);color:var(--accent);font-size:12px;text-transform:uppercase}
+.arch .t{font-family:var(--head);font-size:19px;line-height:1.3}
+.arch .n{font-family:var(--mono);font-size:12px;color:var(--muted);white-space:nowrap}
+@media (max-width:640px){ .arch a{grid-template-columns:1fr} .tagline{display:none} }
 
-footer{margin:48px 0 0;padding:22px 0 40px;border-top:3px double var(--ink);
-  font-size:13px;color:var(--muted);text-align:center}
+footer{margin:56px 0 0;padding:24px 0 44px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
 footer a{color:var(--accent)}
 """
 
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
          '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-         '<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800'
-         '&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">')
+         '<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700'
+         '&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">')
 
 
 def e(text):
@@ -146,23 +162,19 @@ def page(title, body, desc=""):
 <style>{CSS}</style>
 </head>
 <body>
-<div class="wrap">
 {body}
-</div>
 </body>
 </html>
 """
 
 
-def masthead(prefix, numero=None, iso=None, nb=None):
-    left = f"Édition n°{numero} · {date_longue(iso)}" if iso else "Toutes les éditions"
-    right = f"{nb} sujets · <a href=\"{prefix}archives/index.html\">Archives</a>" if iso else \
-        f"<a href=\"{prefix}index.html\">Dernière édition</a>"
-    return f"""<header class="mast">
-  <div class="kicker">Veille quotidienne · Intelligence artificielle</div>
-  <h1><a href="{prefix}index.html">Le Brief <span>IA</span></a></h1>
-  <div class="meta"><span>{left}</span><span>{right}</span></div>
-</header>"""
+def topbar(prefix, sections=None):
+    links = "".join(f'<a href="#{slug(s["theme"])}">{e(s["theme"])}</a>' for s in (sections or []))
+    return f"""<header class="top"><div class="wrap">
+  <a class="logo" href="{prefix}index.html">Le Brief<span>IA</span></a>
+  <div class="tagline">La veille IA quotidienne<br>en 5 minutes, en français</div>
+  <nav>{links}<a class="btn" href="{prefix}archives/index.html">Archives</a></nav>
+</div></header>"""
 
 
 def footer(prefix):
@@ -173,31 +185,52 @@ def footer(prefix):
 </footer>"""
 
 
+def kicker(a, theme):
+    return f'<div class="kick">{e(theme)} / {e(a["source"])}</div>'
+
+
 def render_edition(ed, numero, prefix):
     sections = ed["sections"]
     nb = sum(len(s["articles"]) for s in sections)
-    out = [masthead(prefix, numero, ed["date"], nb)]
-    out.append(f'<div class="headline"><h2>{e(ed["titre"])}</h2></div>')
+    out = [topbar(prefix, sections), '<main class="wrap">']
+    out.append(f"""<div class="hero">
+  <div class="kick"><span class="dot"></span>Édition n°{numero} · {e(date_longue(ed["date"]))}</div>
+  <h1>{e(ed["titre"])}</h1>
+  <div class="meta">{nb} sujets · <a href="{prefix}archives/index.html">toutes les éditions →</a></div>
+</div>""")
     if ed.get("essentiel"):
-        items = "".join(f"<li>{e(x)}</li>" for x in ed["essentiel"])
-        out.append(f'<div class="essentiel"><h3>L\'essentiel en {len(ed["essentiel"])} points</h3><ol>{items}</ol></div>')
-    out.append('<nav class="themes">' + "".join(
-        f'<a href="#{slug(s["theme"])}">{e(s["theme"])}</a>' for s in sections) + "</nav>")
-    for s in sections:
-        arts = sorted(s["articles"], key=lambda a: -int(a.get("importance", 1)))
-        cards = []
-        for a in arts:
-            une = int(a.get("importance", 1)) >= 3
-            cards.append(f"""<article class="{'une' if une else ''}">
-  {'<div class="tag">À la une</div>' if une else ''}
-  <h4><a href="{e(a['url'])}" target="_blank" rel="noopener">{e(a['titre'])}</a></h4>
+        items = "".join(f"<li><b>0{i}</b><span>{e(x)}</span></li>" for i, x in enumerate(ed["essentiel"], 1))
+        out.append(f'<section class="blk"><div class="blk-h"><h2><span class="dot"></span>L\'essentiel</h2>'
+                   f'<span class="kick">{len(ed["essentiel"])} points</span></div><ol class="ess">{items}</ol></section>')
+    unes = [(s["theme"], a) for s in sections for a in s["articles"] if int(a.get("importance", 1)) >= 3]
+    if unes:
+        cards = "".join(f"""<article class="une t-{slug(t)}">
+  {kicker(a, t)}
+  <h3><a href="{e(a['url'])}" target="_blank" rel="noopener">{e(a['titre'])}</a></h3>
   <p>{e(a['resume'])}</p>
   <p class="why"><b>Pourquoi ça compte.</b> {e(a['pourquoi'])}</p>
-  <div class="src">Source : <a href="{e(a['url'])}" target="_blank" rel="noopener">{e(a['source'])} ↗</a></div>
-</article>""")
-        out.append(f'<section id="{slug(s["theme"])}"><h3>{e(s["theme"])} <small>{len(arts)} sujet{"s" if len(arts) > 1 else ""}</small></h3>'
-                   f'<div class="grid">{"".join(cards)}</div></section>')
+  <div class="src"><a href="{e(a['url'])}" target="_blank" rel="noopener">Lire la source →</a></div>
+</article>""" for t, a in unes)
+        out.append(f'<section class="blk"><div class="blk-h"><h2><span class="dot"></span>À la une</h2>'
+                   f'<span class="kick">{len(unes)} sujets</span></div><div class="une-grid">{cards}</div></section>')
+    for s in sections:
+        arts = sorted((a for a in s["articles"] if int(a.get("importance", 1)) < 3),
+                      key=lambda a: -int(a.get("importance", 1)))
+        if not arts:
+            continue
+        t = s["theme"]
+        cards = "".join(f"""<article class="card">
+  <div class="kick">{'<span class="lvl">● important</span>' if int(a.get('importance', 1)) == 2 else ''}{e(a['source'])}</div>
+  <h3><a href="{e(a['url'])}" target="_blank" rel="noopener">{e(a['titre'])}</a></h3>
+  <p>{e(a['resume'])}</p>
+  <p class="why"><b>Pourquoi ça compte.</b> {e(a['pourquoi'])}</p>
+  <div class="src"><a href="{e(a['url'])}" target="_blank" rel="noopener">Lire la source →</a></div>
+</article>""" for a in arts)
+        out.append(f'<section class="blk t-{slug(t)}" id="{slug(t)}"><div class="blk-h"><h2><span class="dot"></span>{e(t)}</h2>'
+                   f'<span class="kick">{len(s["articles"])} sujet{"s" if len(s["articles"]) > 1 else ""}</span></div>'
+                   f'<div class="grid">{cards}</div></section>')
     out.append(footer(prefix))
+    out.append("</main>")
     return page(f"{SITE_NAME} · {date_longue(ed['date'])}", "\n".join(out), ed["titre"])
 
 
@@ -207,7 +240,8 @@ def render_archives(eds):
         nb = sum(len(s["articles"]) for s in ed["sections"])
         rows.append(f'<li><a href="{ed["date"]}.html"><span class="d">N°{numero} · {e(date_longue(ed["date"]))}</span>'
                     f'<span class="t">{e(ed["titre"])}</span><span class="n">{nb} sujets</span></a></li>')
-    body = masthead("../") + f'<ul class="arch">{"".join(rows)}</ul>' + footer("../")
+    body = (topbar("../") + '<main class="wrap"><div class="hero"><div class="kick"><span class="dot"></span>Archives</div>'
+            '<h1>Toutes les éditions</h1></div>' + f'<ul class="arch">{"".join(rows)}</ul>' + footer("../") + "</main>")
     return page(f"{SITE_NAME} · Archives", body, "Toutes les éditions du Brief IA")
 
 
