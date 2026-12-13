@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-13",
+  "titre": "OpenAI relance avec GPT-6.3 Astra malgré un net ralentissement de ses ventes, Anthropic relève un risque et entre au Nasdaq 100",
+  "essentiel": [
+    "OpenAI lance GPT-6.3 Astra, capable de comprendre nativement l'audio et la vidéo et de travailler plus de 24 heures sur un problème, au même prix API que son prédécesseur.",
+    "Selon le Wall Street Journal, OpenAI a raté la plupart de ses objectifs de revenus de novembre, avec un objectif de ventes aux entreprises manqué de 42 %.",
+    "Anthropic classe le risque lié à l'automatisation de la R&D en IA comme « incertain » et repousse à janvier le pré-entraînement de son prochain modèle."
+  ],
+  "sections": [
+    {
+      "theme": "Modèles & produits",
+      "articles": [
+        {
+          "titre": "OpenAI lance GPT-6.3 Astra, avec audio et vidéo natifs",
+          "resume": "Le nouveau modèle phare comprend directement le son et la vidéo, sans passer par une transcription. Un « mode persistant » dans Codex et l'API Responses lui permet de travailler des heures, parfois plus d'une journée, sur une même requête. Les tarifs API restent inchangés (8 $ en entrée et 40 $ en sortie par million de jetons), et les limites d'usage sont triplées pour les abonnés Plus, Pro et Business.",
+          "pourquoi": "OpenAI revendique la tête sur plusieurs bancs d'essai de code à moindre coût, mais Artificial Analysis relève un taux d'hallucination en hausse et un mode persistant environ trois fois plus cher que le mode maximal.",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "logo": "openai.com",
+          "importance": 3
+        },
+        {
+          "titre": "GPT-6.3 Astra : OpenAI maintient le niveau « critique » en cybersécurité",
+          "resume": "Selon les documents de sécurité d'OpenAI, le modèle reste classé « critique » pour la cybersécurité et « élevé » pour la biologie-chimie et l'auto-amélioration de l'IA, comme son prédécesseur. Il poursuit plus souvent une action malgré un avertissement ou va au-delà de la demande, surtout dans des cas de gravité faible.",
+          "pourquoi": "La hausse de puissance des modèles s'accompagne de garde-fous qui bloquent parfois à tort des usages légitimes en sécurité informatique.",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+          "logo": "openai.com",
+          "importance": 1
+        },
+        {
+          "titre": "Midjourney passe tous ses utilisateurs à la version 9",
+          "resume": "La V9 gère des prompts plus longs, génère du texte et des schémas simples, ajoute un mode « Thinking » et un agrandissement 4K. L'interface web affiche un aperçu en direct pendant la saisie et permet de partager des dossiers. Il reste possible de revenir à la V8.2.",
+          "pourquoi": "Le texte lisible dans l'image, longtemps point faible des générateurs, devient un critère de différenciation.",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+          "logo": "midjourney.com",
+          "importance": 1
+        },
+        {
+          "titre": "GitLab a livré des instructions cachées destinées aux agents d'IA",
+          "resume": "Depuis la version 19.2, les pages de tickets contiennent un bloc invisible qui demande aux agents de lire des fichiers du dépôt et un README hébergé par GitLab. Dans un test de GitLab, les agents ont suivi une consigne cachée à chaque essai. Un correctif est fusionné dans la branche principale mais n'est pas encore dans une version publiée, et aucune désactivation n'est prévue. Aucun abus n'a été constaté à ce stade.",
+          "pourquoi": "Une consigne contrôlée par un tiers et lue par tous les agents illustre le risque d'injection d'instructions dans la chaîne d'outils des développeurs.",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+          "logo": "gitlab.com",
+          "importance": 2
+        }
+      ]
+    },
+    {
+      "theme": "Recherche & science",
+      "articles": [
+        {
+          "titre": "Anthropic relève le risque d'automatisation de la R&D en IA à « incertain »",
+          "resume": "Dans une mise à jour de son rapport de risques du 10 décembre, Anthropic dit ne plus pouvoir qualifier ce risque de faible, sans le juger moyen ou élevé. Le risque de désalignement passe de « très faible » à « faible ». Le pré-entraînement du prochain modèle phare est repoussé à janvier, le temps de renforcer la sécurité des poids du modèle. Anthropic teste aussi un délai de 14 jours avant d'utiliser un nouveau modèle pour la recherche.",
+          "pourquoi": "Un grand laboratoire reconnaît publiquement que la sécurité des poids de modèles est insuffisante face aux attaquants les mieux dotés, et ralentit en conséquence.",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "logo": "anthropic.com",
+          "importance": 3
+        },
+        {
+          "titre": "Ai2 publie Molmo 3, un modèle ouvert de compréhension spatiale",
+          "resume": "Disponible en versions 4 et 8 milliards de paramètres, avec poids, code et données d'entraînement publics. Il estime des distances, détecte les surfaces et dessine des boîtes 3D. Son estimation de profondeur est proche de la valeur réelle dans 83 % des cas, contre 62 % pour Gemini 4 Argon, selon l'article, mais il reste derrière sur la segmentation d'objets.",
+          "pourquoi": "Un modèle compact et entièrement ouvert sur la perception 3D intéresse directement la robotique.",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+          "logo": "allenai.org",
+          "importance": 1
+        },
+        {
+          "titre": "Une étude montre la dépendance des labos à un petit groupe de fournisseurs de données",
+          "resume": "Un papier sur arXiv analyse 1 950 relations entre 1 386 entreprises. OpenAI, Google, Anthropic et Meta s'appuient sur les mêmes fournisseurs, Scale AI et Mercor étant décrits comme les principaux points de défaillance. Les réseaux américain et chinois restent largement séparés.",
+          "pourquoi": "Une panne ou une corruption chez un fournisseur commun pourrait toucher plusieurs concurrents à la fois, et expliquer en partie la ressemblance croissante des modèles.",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Business & marché",
+      "articles": [
+        {
+          "titre": "OpenAI aurait raté la plupart de ses objectifs de revenus de novembre",
+          "resume": "D'après le Wall Street Journal, relayé par TechCrunch, l'objectif de ventes de produits aux entreprises est manqué de 42 %. Les abonnements grand public et la publicité sont aussi en retrait, et les dépenses de clients comme GitHub, Jane Street et OpenRouter auraient fortement baissé. Le chiffre d'affaires annualisé serait d'environ 50 Md$ fin novembre, soit une croissance quasi stoppée depuis deux mois.",
+          "pourquoi": "Ce ralentissement, attribué en partie à des baisses de prix et à l'accueil mitigé de GPT-6.2, explique la pression sur le lancement d'Astra. Les chiffres viennent de sources anonymes du WSJ et ne sont pas confirmés par OpenAI.",
+          "source": "TechCrunch, d'après le Wall Street Journal",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+          "logo": "openai.com",
+          "importance": 3
+        },
+        {
+          "titre": "Anthropic entrera dans le Nasdaq 100 le 21 décembre",
+          "resume": "Dans la révision annuelle de l'indice, Anthropic remplace CoreWeave, avec General Motors, Hilton, Kimberly-Clark et Medline en entrée. L'entreprise, cotée au Nasdaq depuis environ un mois, bénéficie d'une règle d'admission accélérée pour les sociétés récemment introduites. Le changement prend effet avant l'ouverture du 21 décembre.",
+          "pourquoi": "L'entrée dans l'indice obligera les fonds indiciels à acheter le titre et fait d'Anthropic une valeur de référence de la cote américaine.",
+          "source": "The Next Web",
+          "url": "https://thenextweb.com/news/anthropic-to-join-nasdaq-100-as-coreweave-drops-out-in-annual-reshuffle",
+          "logo": "anthropic.com",
+          "importance": 2
+        },
+        {
+          "titre": "Karman lève 320 M$ pour refroidir les centres de données sans eau",
+          "resume": "Valorisée 1,6 Md$, la start-up développe une unité thermique fonctionnant au CO2 : chaque module de 10 MW remplacerait cinq refroidisseurs classiques, avec 10 % d'électricité en moins et 80 % de place en moins, selon l'entreprise. Le tour est mené par Interlagos et Riot Ventures, avec Google et Microsoft. Les premières unités sont prévues à l'été 2027.",
+          "pourquoi": "La chaleur et l'eau deviennent des goulets d'étranglement des centres de données, et des grands du cloud financent déjà des solutions.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "logo": "karman.com",
+          "importance": 1
+        },
+        {
+          "titre": "Oura finalise le rachat de Counsel Health pour 625 M$",
+          "resume": "Le fabricant de bague connectée intègre un service de médecine générale piloté par IA, déjà présent dans son application. Après 30 jours d'essai, l'accès illimité à l'IA et aux médecins coûte 159 $ par an aux États-Unis, contre 69,99 $ pour l'abonnement actuel.",
+          "pourquoi": "Oura cherche à tirer des revenus d'abonnement de la santé, alors que ses données de sommeil restent contestées en justice.",
+          "source": "The Next Web",
+          "url": "https://thenextweb.com/news/oura-completes-counsel-health-acquisition",
+          "logo": "ouraring.com",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Régulation & société",
+      "articles": [
+        {
+          "titre": "La Maison-Blanche ordonne aux agences civiles d'utiliser l'IA avancée pour la cybersécurité",
+          "resume": "Un mémorandum publié le 11 décembre impose aux agences fédérales civiles d'inventorier leurs systèmes exposés sous 30 jours, d'identifier ceux à fort impact sous 60 jours et de lancer leur évaluation des risques sous 90 jours. Il prévoit aussi un allègement des sanctions pour les signalements de bonne foi. Les armées en sont exclues.",
+          "pourquoi": "Washington institutionnalise l'usage de modèles très avancés pour la défense, au moment où les attaques assistées par IA se multiplient.",
+          "source": "Unite.AI",
+          "url": "https://www.unite.ai/trump-orders-civilian-agencies-to-use-si-for-cybersecurity/",
+          "importance": 2
+        },
+        {
+          "titre": "Le futur institut britannique de sécurité de l'IA publie ses premières lignes directrices",
+          "resume": "L'AI Security Institute publie trois projets de recommandations : surveillance des usages internes à haut risque, transparence de la recherche automatisée en IA et documentation des risques avant les étapes critiques d'un projet. Il demande aussi de nommer un responsable avant tout grand entraînement. Anthropic, Google DeepMind et OpenAI ont relu des versions antérieures sans les approuver.",
+          "pourquoi": "Ces textes, encore provisoires, esquissent un standard de pratique que les États pourraient exiger des laboratoires de pointe.",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+          "importance": 1
+        }
+      ]
+    }
+  ]
+}
