@@ -17,7 +17,9 @@ JSON par jour. **Tu n'écris jamais de HTML à la main** : tu écris le JSON, pu
    sauf s'il y a un vrai fait nouveau (dans ce cas, dis ce qui a changé).
 
 ## Étape 1 — Collecter (dernières 24 h uniquement)
-Fais **une recherche web distincte par angle**, en anglais et en français. Au minimum :
+Fais **une recherche web distincte par angle**, en anglais et en français. Utilise WebSearch avec
+`mode: "extended"` (le mode standard remonte trop de résultats anciens) et mets la date précise du
+jour ou de la veille dans la requête. Au minimum :
 - Nouveaux modèles et versions : OpenAI, Anthropic, Google/DeepMind, Meta, Mistral, xAI,
   DeepSeek, Alibaba/Qwen, open source (Hugging Face)
 - Produits, agents et fonctionnalités lancés
