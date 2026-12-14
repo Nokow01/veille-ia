@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le Brief IA · Lundi 14 décembre 2026</title>
+<meta name="description" content="Anthropic publie un sondage géant sur l&#x27;IA et un modèle de scénarios d&#x27;accélération, tandis qu&#x27;OpenAI vise une introduction en Bourse et que la Californie propose de plafonner le calcul">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,800;1,9..144,400&family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f7fb; --bg2:#eef0f6; --card:#ffffff; --card2:#f4f5fa; --ink:#141a2e; --muted:#5d6680;
+  --line:#e2e5ef; --accent:#4f46e5; --accent-ink:#ffffff;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --head:"Space Grotesk","Inter",system-ui,sans-serif;
+  --title:"Fraunces",Georgia,"Times New Roman",serif;
+  color-scheme:light;
+}
+/* Couleur par thème */
+.t-modeles-produits{--c:#4f46e5;--g1:#4338ca;--g2:#7c3aed}
+.t-recherche-science{--c:#0d9488;--g1:#0f766e;--g2:#0891b2}
+.t-business-marche{--c:#d97706;--g1:#c2410c;--g2:#f59e0b}
+.t-regulation-societe{--c:#e11d48;--g1:#be123c;--g2:#f43f5e}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.kick{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.dot{display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--c,var(--accent));margin-right:8px;vertical-align:1px}
+
+/* En-tête centré */
+.mast{text-align:center;padding:30px 0 22px;background:var(--card);border-bottom:1px solid var(--line)}
+.mast .kick{color:var(--muted);letter-spacing:.24em}
+.logo{display:inline-block;margin:4px 0 8px;font-family:var(--title);font-weight:800;font-size:clamp(46px,8vw,78px);
+  line-height:1;letter-spacing:-.025em;text-decoration:none;font-variation-settings:"opsz" 144}
+.logo span{font-family:var(--head);font-weight:700;font-size:.42em;vertical-align:.62em;margin-left:.18em;
+  background:var(--accent);color:var(--accent-ink);padding:.1em .32em;border-radius:.28em;letter-spacing:0}
+.tagline{font-family:var(--title);font-style:italic;font-size:17px;color:var(--muted)}
+.rule{width:64px;height:3px;background:var(--accent);border-radius:3px;margin:16px auto 0}
+/* Menu des thèmes */
+.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 90%,transparent);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top nav{display:flex;justify-content:center;gap:4px;padding:10px 0;overflow-x:auto;scrollbar-width:none}
+@media (max-width:820px){ .top nav{justify-content:flex-start} }
+.top nav a{flex:none;text-decoration:none;font-size:13px;font-weight:500;padding:6px 11px;border-radius:8px;color:var(--muted)}
+.top nav a:hover{background:var(--card);color:var(--ink)}
+.top nav a.btn{background:var(--ink);color:var(--bg);font-weight:600}
+
+/* Titre du jour */
+.hero{padding:34px 0 10px;text-align:center}
+.hero .kick{color:var(--accent)}
+.hero h1{font-family:var(--head);font-weight:700;font-size:clamp(26px,4vw,40px);line-height:1.15;
+  letter-spacing:-.02em;margin:10px auto 0;max-width:900px}
+.hero .meta{margin-top:12px;color:var(--muted);font-size:14px}
+.hero .meta a{color:var(--accent);text-decoration:none}
+
+/* En-têtes de bloc */
+.blk{margin-top:38px}
+.blk-h{display:flex;align-items:center;justify-content:space-between;margin:0 0 14px}
+.blk-h h2{font-family:var(--head);font-size:24px;margin:0;letter-spacing:-.01em;display:flex;align-items:center}
+.blk-h .kick{color:var(--muted)}
+
+/* L'essentiel : liste à filets */
+.ess{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.ess li{display:flex;gap:14px;align-items:baseline;padding:12px 14px;border-bottom:1px solid var(--line);
+  border-left:3px solid var(--accent);background:var(--card)}
+.ess li b{font-family:var(--mono);color:var(--accent);font-size:13px}
+
+/* À la une : grands encadrés colorés */
+.une-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:720px){ .une-grid{grid-template-columns:1fr} }
+.une{box-shadow:0 12px 30px -12px var(--g1);position:relative;border-radius:18px;padding:26px 26px 22px;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,var(--g1),var(--g2));display:flex;flex-direction:column;min-height:240px}
+.une::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;
+  background:rgba(255,255,255,.08)}
+.une .kick{color:rgba(255,255,255,.85)}
+.une h3{font-family:var(--head);font-size:clamp(20px,2.4vw,26px);line-height:1.2;margin:12px 0 10px;letter-spacing:-.01em}
+.une h3 a{text-decoration:none}
+.une h3 a:hover{text-decoration:underline}
+.une p{margin:0 0 12px;color:rgba(255,255,255,.88);font-size:15px}
+.une .why{font-size:14px;background:rgba(0,0,0,.2);border-radius:10px;padding:10px 12px}
+.une .src{margin-top:auto;padding-top:12px;font-family:var(--mono);font-size:12px}
+.une .src a{color:#fff;text-decoration:none;font-weight:600}
+.une-grid .une:first-child:nth-last-child(odd){grid-column:1/-1}
+.une-grid .une:first-child:nth-last-child(odd) h3{font-size:clamp(22px,3vw,30px)}
+
+/* Sections : grille de cartes */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}
+.card{box-shadow:0 1px 2px rgba(20,26,46,.04);background:var(--card);border:1px solid var(--line);border-left:3px solid var(--c);border-radius:12px;
+  padding:18px 20px;display:flex;flex-direction:column;transition:transform .15s ease,border-color .15s ease}
+.card:hover{transform:translateY(-2px);border-color:var(--c);box-shadow:0 10px 24px rgba(20,26,46,.08)}
+.card .kick{color:var(--c)}
+.card h3{font-family:var(--head);font-size:19px;line-height:1.25;margin:8px 0 8px}
+.card h3 a{text-decoration:none}
+.card h3 a:hover{color:var(--c)}
+.card p{margin:0 0 10px;font-size:15px}
+.card .why{font-size:14px;color:var(--muted);background:var(--card2);border-radius:8px;padding:9px 11px}
+.card .why b,.une .why b{color:inherit;font-weight:700}
+.card .src{margin-top:auto;padding-top:8px;font-family:var(--mono);font-size:11.5px;color:var(--muted)}
+.card .src a{color:var(--c);text-decoration:none}
+.card .lvl{margin-left:auto;color:var(--c);font-size:15px;line-height:1}
+
+/* Archives */
+.arch{list-style:none;padding:0;margin:26px 0;display:grid;gap:12px}
+.arch a{display:grid;grid-template-columns:200px 1fr auto;gap:16px;padding:18px 20px;text-decoration:none;
+  align-items:baseline;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px}
+.arch a:hover{border-color:var(--accent)}
+.arch .d{font-family:var(--mono);color:var(--accent);font-size:12px;text-transform:uppercase}
+.arch .t{font-family:var(--head);font-size:19px;line-height:1.3}
+.arch .n{font-family:var(--mono);font-size:12px;color:var(--muted);white-space:nowrap}
+@media (max-width:640px){ .arch a{grid-template-columns:1fr} }
+
+
+/* Icônes & logos */
+.ico{width:20px;height:20px;flex:none}
+.blk-h h2 .ico{width:26px;height:26px;color:var(--c,var(--accent));margin-right:10px;padding:4px;
+  background:color-mix(in srgb,var(--c,var(--accent)) 12%,transparent);border-radius:8px;box-sizing:content-box}
+.top nav a .ico{width:15px;height:15px;vertical-align:-3px;margin-right:5px}
+.une .big{position:absolute;right:18px;top:18px;width:84px;height:84px;color:rgba(255,255,255,.22);stroke-width:1.5}
+.une h3{padding-right:90px}
+.who{display:flex;align-items:center;gap:10px;min-width:0}
+.logo-src{width:28px;height:28px;border-radius:8px;background:#fff;padding:3px;flex:none;
+  box-shadow:0 0 0 1px var(--line)}
+.une .logo-src{box-shadow:none}
+.who .kick{overflow:hidden;text-overflow:ellipsis}
+footer{margin:56px 0 0;padding:24px 0 44px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+footer a{color:var(--accent)}
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap">
+  <a class="logo" href="../index.html">Le Brief<span>IA</span></a>
+  <div class="tagline">L'actualité de l'IA en 5 minutes, chaque matin</div>
+  <div class="rule"></div>
+</div></header>
+<div class="top"><div class="wrap"><nav><a href="#modeles-produits"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v2M15 3v2M9 19v2M15 19v2M3 9h2M3 15h2M19 9h2M19 15h2"/><rect x="5" y="5" width="14" height="14" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg>Modèles &amp; produits</a><a href="#recherche-science"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7 15h10"/></svg>Recherche &amp; science</a><a href="#business-marche"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/><path d="M15 7h5v5"/></svg>Business &amp; marché</a><a href="#regulation-societe"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14"/><path d="M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/></svg>Régulation &amp; société</a><a class="btn" href="../archives/index.html">Archives</a></nav></div></div>
+<main class="wrap">
+<div class="hero">
+  <div class="kick"><span class="dot"></span>Édition n°4 · Lundi 14 décembre 2026</div>
+  <h1>Anthropic publie un sondage géant sur l&#x27;IA et un modèle de scénarios d&#x27;accélération, tandis qu&#x27;OpenAI vise une introduction en Bourse et que la Californie propose de plafonner le calcul</h1>
+  <div class="meta">11 sujets · <a href="../archives/index.html">toutes les éditions →</a></div>
+</div>
+<section class="blk"><div class="blk-h"><h2><span class="dot"></span>L'essentiel</h2><span class="kick">3 points</span></div><ol class="ess"><li><b>01</b><span>Anthropic a analysé 490 074 entretiens avec des utilisateurs de Claude dans 180 pays : la peur de perdre sa capacité de réflexion revient souvent, et 76 % des expériences personnelles avec l&#x27;IA sont jugées positives.</span></li><li><b>02</b><span>Une étude d&#x27;auteurs d&#x27;Anthropic simule 219 scénarios où l&#x27;IA s&#x27;auto-améliore : la plupart atteignent l&#x27;indice de 300 points d&#x27;ici fin 2028, avec des réserves très fortes des auteurs sur la fiabilité de la mesure.</span></li><li><b>03</b><span>Deux projets de loi californiens (AB 1 et SB 27) proposent de limiter le calcul consacré à l&#x27;IA qui automatise la recherche en IA et de donner à l&#x27;État le pouvoir de suspendre un modèle.</span></li></ol></section>
+<section class="blk"><div class="blk-h"><h2><span class="dot"></span>À la une</h2><span class="kick">2 sujets</span></div><div class="une-grid"><article class="une t-recherche-science">
+  <svg class="big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7 15h10"/></svg>
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=anthropic.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Recherche &amp; science / Anthropic</div></div>
+  <h3><a href="https://institute.anthropic.com/your-thoughts-on-ai/analysis/" target="_blank" rel="noopener">Anthropic : 490 074 utilisateurs de Claude racontent ce qu&#x27;ils attendent de l&#x27;IA</a></h3>
+  <p>Publiée le 10 décembre, l&#x27;étude analyse des entretiens menés par une version de Claude dans 180 pays. Environ 76 % des anecdotes sur sa propre situation économique sont positives, mais 82 % de celles sur la situation des autres sont négatives. Parmi les enseignants, seuls 14 % jugent que l&#x27;IA aide leurs élèves, contre 74 % des étudiants pour leur propre apprentissage. Environ 6 % des répondants des pays riches demandent explicitement un ralentissement.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Le décalage entre expérience personnelle et inquiétude collective éclaire le débat public sur l&#x27;IA, même si les entretiens sont menés par l&#x27;IA d&#x27;un acteur du secteur.</p>
+  <div class="src"><a href="https://institute.anthropic.com/your-thoughts-on-ai/analysis/" target="_blank" rel="noopener">Lire la source →</a></div>
+</article><article class="une t-regulation-societe">
+  <svg class="big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14"/><path d="M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/></svg>
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=statescoop.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Régulation &amp; société / StateScoop</div></div>
+  <h3><a href="https://statescoop.com/california-lawmakers-propose-sweeping-new-safeguards-for-advanced-ai-systems/" target="_blank" rel="noopener">La Californie propose de plafonner le calcul dédié à l&#x27;IA qui s&#x27;auto-améliore</a></h3>
+  <p>Le projet SB 27, défendu par le sénateur Josh Becker et soutenu par le procureur général Rob Bonta, exigerait des grands développeurs des rapports mensuels vérifiés sur la répartition de leur calcul entre sécurité, développement et clients. Les services d&#x27;urgence de l&#x27;État (CalOES) pourraient limiter le calcul utilisé pour la R&amp;D de pointe ou retarder le déploiement interne de modèles qui automatisent la recherche en IA. Le texte vient d&#x27;être déposé et n&#x27;a pas été voté.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> C&#x27;est l&#x27;une des premières tentatives de réguler non pas les usages mais la vitesse de la recherche en IA, au moment où les labos eux-mêmes alertent sur l&#x27;auto-amélioration.</p>
+  <div class="src"><a href="https://statescoop.com/california-lawmakers-propose-sweeping-new-safeguards-for-advanced-ai-systems/" target="_blank" rel="noopener">Lire la source →</a></div>
+</article></div></section>
+<section class="blk t-modeles-produits" id="modeles-produits"><div class="blk-h"><h2><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v2M15 3v2M9 19v2M15 19v2M3 9h2M3 15h2M19 9h2M19 15h2"/><rect x="5" y="5" width="14" height="14" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg>Modèles &amp; produits</h2><span class="kick">3 sujets</span></div><div class="grid"><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=mistral.ai&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">iAfrica</div></div>
+  <h3><a href="https://iafrica.com/mistral-and-morocco-release-open-source-ai-model-that-transcribes-darija-in-real-time/" target="_blank" rel="noopener">Mistral et le Maroc publient un modèle ouvert de transcription en darija</a></h3>
+  <p>Voxtral Mini 4B Realtime Arabic, de 4,4 milliards de paramètres, transcrit en temps réel le darija marocain et d&#x27;autres dialectes arabes, y compris quand l&#x27;orateur change de langue en cours de phrase. Il est disponible sur Hugging Face sous licence Apache 2.0, fruit d&#x27;un partenariat signé en janvier avec le ministère marocain du numérique.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Les langues peu dotées en données passent par des modèles ouverts et des partenariats d&#x27;État, une voie qu&#x27;exploite Mistral pour son discours de souveraineté.</p>
+  <div class="src"><a href="https://iafrica.com/mistral-and-morocco-release-open-source-ai-model-that-transcribes-darija-in-real-time/" target="_blank" rel="noopener">Lire la source →</a></div>
+</article><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=qwen.ai&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">The Decoder</div></div>
+  <h3><a href="https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/" target="_blank" rel="noopener">Alibaba présente Qwen-SVG, un modèle qui produit images, animations et sons sous forme de code</a></h3>
+  <p>Chaque sortie est un fichier SVG unique lisible dans un navigateur : formes vectorielles, animations CSS et même audio décrit par des ondes cosinus. L&#x27;équipe Qwen montre neuf tâches, dont la conversion photo-vers-vectoriel et la calligraphie animée. Les poids ne sont pas publiés et le rapport ne contient ni comparatif chiffré, ni taille du modèle, ni données d&#x27;entraînement.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Générer des médias comme du code éditable est une piste différente des modèles d&#x27;images classiques, mais sans résultats mesurés elle reste une démonstration.</p>
+  <div class="src"><a href="https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/" target="_blank" rel="noopener">Lire la source →</a></div>
+</article><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=apple.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">TechCrunch, d&#x27;après Bloomberg</div></div>
+  <h3><a href="https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/" target="_blank" rel="noopener">Rumeur : Apple préparerait une vague de lancements en 2027, dont des lunettes connectées</a></h3>
+  <p>Selon Bloomberg (Mark Gurman), relayé par TechCrunch, Apple prévoit pour les 20 ans de l&#x27;iPhone un nombre record de modèles, de nouveaux Mac et iPad, et de premières lunettes connectées qui pourraient être présentées à la WWDC 2027. Siri serait le fil conducteur, avec des serveurs supplémentaires pour Apple Intelligence. Rien de tout cela n&#x27;est confirmé par Apple.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Si ces informations se confirment, Apple jouerait son retour dans l&#x27;IA grand public sur le matériel et l&#x27;assistant vocal plutôt que sur un modèle propre.</p>
+  <div class="src"><a href="https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/" target="_blank" rel="noopener">Lire la source →</a></div>
+</article></div></section>
+<section class="blk t-recherche-science" id="recherche-science"><div class="blk-h"><h2><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7 15h10"/></svg>Recherche &amp; science</h2><span class="kick">4 sujets</span></div><div class="grid"><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=anthropic.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">The Decoder</div><span class="lvl" title="Sujet important">★</span></div>
+  <h3><a href="https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/" target="_blank" rel="noopener">Dépendance à l&#x27;IA : 215 038 répondants en parlent sans y être invités</a></h3>
+  <p>Dans la même enquête, 62 % de ceux qui évoquent la dépendance disent l&#x27;avoir déjà constatée, chez eux (30 %), chez d&#x27;autres (22 %) ou les deux (10 %). La crainte la plus citée est de perdre la capacité de réfléchir seul. The Decoder rappelle que les entreprises d&#x27;IA ont un intérêt économique à renforcer cet usage.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> La question de l&#x27;autonomie intellectuelle des utilisateurs devient un sujet central pour les éditeurs de modèles, pas seulement pour les éducateurs.</p>
+  <div class="src"><a href="https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/" target="_blank" rel="noopener">Lire la source →</a></div>
+</article><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=anthropic.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">The Decoder</div><span class="lvl" title="Sujet important">★</span></div>
+  <h3><a href="https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/" target="_blank" rel="noopener">Un papier d&#x27;auteurs d&#x27;Anthropic simule 219 scénarios d&#x27;« explosion » de l&#x27;IA d&#x27;ici 2029</a></h3>
+  <p>Six auteurs, qui précisent s&#x27;exprimer à titre personnel, ajustent leurs modèles sur l&#x27;historique des modèles Claude de 2024 à fin 2026. Si le calcul reste aussi déterminant qu&#x27;aujourd&#x27;hui, 44 % des scénarios atteignent 300 points d&#x27;indice d&#x27;ici fin 2028 ; s&#x27;il l&#x27;est davantage, 94 % y parviennent. Les auteurs jugent eux-mêmes ce chiffre « presque dénué de sens » car les tests actuels ne le mesurent pas, et reconnaissent que tous leurs résultats sont incertains.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Ces projections nourrissent les appels à ralentir, et The Decoder note que cela peut servir l&#x27;intérêt commercial d&#x27;Anthropic ; elles dépendent entièrement des hypothèses du modèle.</p>
+  <div class="src"><a href="https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/" target="_blank" rel="noopener">Lire la source →</a></div>
+</article><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=the-decoder.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">The Decoder</div></div>
+  <h3><a href="https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/" target="_blank" rel="noopener">Andon Labs teste des agents IA qui doivent monter une entreprise avec 1 000 $</a></h3>
+  <p>Le laboratoire de sécurité Andon Labs a lancé un banc d&#x27;essai baptisé « Make Me a Million-Bench » où trois modèles de pointe démarrent chacun une activité. Selon le titre de l&#x27;article de The Decoder, les 15 entreprises créées ont toutes perdu de l&#x27;argent. L&#x27;article est réservé aux abonnés : le détail par modèle n&#x27;a pas pu être vérifié.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Les agents autonomes progressent sur les tâches de code, mais ce test suggère qu&#x27;ils restent loin de pouvoir gérer une activité commerciale en autonomie.</p>
+  <div class="src"><a href="https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/" target="_blank" rel="noopener">Lire la source →</a></div>
+</article></div></section>
+<section class="blk t-business-marche" id="business-marche"><div class="blk-h"><h2><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/><path d="M15 7h5v5"/></svg>Business &amp; marché</h2><span class="kick">2 sujets</span></div><div class="grid"><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=openai.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">The Decoder, d&#x27;après Business Insider</div><span class="lvl" title="Sujet important">★</span></div>
+  <h3><a href="https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/" target="_blank" rel="noopener">OpenAI viserait une introduction en Bourse au premier semestre 2027</a></h3>
+  <p>D&#x27;après The Decoder, qui cite Business Insider, un dirigeant d&#x27;OpenAI se dit optimiste sur une cotation au premier semestre 2027. L&#x27;entreprise aurait besoin de capitaux pour environ 750 Md$ de contrats de calcul d&#x27;ici la fin de la décennie. Le faible accueil de GPT-6.2 expliquerait en grande partie le manque à gagner de novembre, les dépenses de GitHub, Jane Street et OpenRouter ayant chuté de 95 %.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Le calendrier dépend d&#x27;un marché où Anthropic, déjà coté à 1 500 Md$ de valorisation, sert de référence : un recul des valeurs technologiques compliquerait l&#x27;opération. Informations de presse, non confirmées publiquement par OpenAI.</p>
+  <div class="src"><a href="https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/" target="_blank" rel="noopener">Lire la source →</a></div>
+</article><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=mercor.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">The Daily Star, d&#x27;après Forbes</div><span class="lvl" title="Sujet important">★</span></div>
+  <h3><a href="https://www.thedailystar.net/news/technology/news/google-reportedly-pauses-work-ai-data-labelling-startup-mercor-4359901" target="_blank" rel="noopener">Google aurait suspendu sa collaboration avec Mercor, spécialiste de l&#x27;annotation de données</a></h3>
+  <p>Forbes, relayé par la presse le 13 décembre, affirme que Google a mis en pause son travail avec Mercor, sans confirmation de Google. Cela suit des accusations d&#x27;un concurrent, Micro1, et d&#x27;un compte anonyme selon lesquels des entreprises chinoises exploiteraient des données de fournisseurs américains. Le PDG de Mercor dément, parle de moins de 1 % du chiffre d&#x27;affaires en Chine et dit en sortir. Selon Forbes, la décision de Google serait sans lien avec la Chine.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Le sujet touche à la chaîne d&#x27;approvisionnement en données d&#x27;entraînement et à la distillation de modèles américains par des acteurs chinois. Rapport non confirmé par Google.</p>
+  <div class="src"><a href="https://www.thedailystar.net/news/technology/news/google-reportedly-pauses-work-ai-data-labelling-startup-mercor-4359901" target="_blank" rel="noopener">Lire la source →</a></div>
+</article></div></section>
+<section class="blk t-regulation-societe" id="regulation-societe"><div class="blk-h"><h2><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14"/><path d="M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/></svg>Régulation &amp; société</h2><span class="kick">2 sujets</span></div><div class="grid"><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=statescoop.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">StateScoop</div><span class="lvl" title="Sujet important">★</span></div>
+  <h3><a href="https://statescoop.com/california-lawmakers-propose-sweeping-new-safeguards-for-advanced-ai-systems/" target="_blank" rel="noopener">Californie : le projet AB 1 imposerait des évaluateurs indépendants chez les grands labos</a></h3>
+  <p>Porté par l&#x27;élue Rebecca Bauer-Kahan, le texte exigerait des tests de risques catastrophiques avant tout usage interne ou public, des évaluateurs désignés par l&#x27;État au sein des grands développeurs, et un signalement des incidents graves sous 24 heures. Il abaisserait le seuil de risque catastrophique de 50 morts ou blessés graves à un seul et permettrait à CalOES de suspendre l&#x27;entraînement ou la sortie d&#x27;un modèle.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Ces dispositions iraient bien au-delà de la loi SB 53 de 2025 et se heurteraient à l&#x27;opposition des laboratoires et à d&#x27;éventuelles règles fédérales. Texte déposé le 7 décembre, pas encore adopté.</p>
+  <div class="src"><a href="https://statescoop.com/california-lawmakers-propose-sweeping-new-safeguards-for-advanced-ai-systems/" target="_blank" rel="noopener">Lire la source →</a></div>
+</article></div></section>
+<footer>
+  Revue générée automatiquement chaque matin par un agent Claude Code.
+  Les résumés sont des reformulations ; lisez les sources pour le détail.<br>
+  <a href="../archives/index.html">Toutes les éditions</a>
+</footer>
+</main>
+</body>
+</html>

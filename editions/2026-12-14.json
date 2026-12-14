@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-14",
+  "titre": "Anthropic publie un sondage géant sur l'IA et un modèle de scénarios d'accélération, tandis qu'OpenAI vise une introduction en Bourse et que la Californie propose de plafonner le calcul",
+  "essentiel": [
+    "Anthropic a analysé 490 074 entretiens avec des utilisateurs de Claude dans 180 pays : la peur de perdre sa capacité de réflexion revient souvent, et 76 % des expériences personnelles avec l'IA sont jugées positives.",
+    "Une étude d'auteurs d'Anthropic simule 219 scénarios où l'IA s'auto-améliore : la plupart atteignent l'indice de 300 points d'ici fin 2028, avec des réserves très fortes des auteurs sur la fiabilité de la mesure.",
+    "Deux projets de loi californiens (AB 1 et SB 27) proposent de limiter le calcul consacré à l'IA qui automatise la recherche en IA et de donner à l'État le pouvoir de suspendre un modèle."
+  ],
+  "sections": [
+    {
+      "theme": "Modèles & produits",
+      "articles": [
+        {
+          "titre": "Mistral et le Maroc publient un modèle ouvert de transcription en darija",
+          "resume": "Voxtral Mini 4B Realtime Arabic, de 4,4 milliards de paramètres, transcrit en temps réel le darija marocain et d'autres dialectes arabes, y compris quand l'orateur change de langue en cours de phrase. Il est disponible sur Hugging Face sous licence Apache 2.0, fruit d'un partenariat signé en janvier avec le ministère marocain du numérique.",
+          "pourquoi": "Les langues peu dotées en données passent par des modèles ouverts et des partenariats d'État, une voie qu'exploite Mistral pour son discours de souveraineté.",
+          "source": "iAfrica",
+          "url": "https://iafrica.com/mistral-and-morocco-release-open-source-ai-model-that-transcribes-darija-in-real-time/",
+          "logo": "mistral.ai",
+          "importance": 1
+        },
+        {
+          "titre": "Alibaba présente Qwen-SVG, un modèle qui produit images, animations et sons sous forme de code",
+          "resume": "Chaque sortie est un fichier SVG unique lisible dans un navigateur : formes vectorielles, animations CSS et même audio décrit par des ondes cosinus. L'équipe Qwen montre neuf tâches, dont la conversion photo-vers-vectoriel et la calligraphie animée. Les poids ne sont pas publiés et le rapport ne contient ni comparatif chiffré, ni taille du modèle, ni données d'entraînement.",
+          "pourquoi": "Générer des médias comme du code éditable est une piste différente des modèles d'images classiques, mais sans résultats mesurés elle reste une démonstration.",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+          "logo": "qwen.ai",
+          "importance": 1
+        },
+        {
+          "titre": "Rumeur : Apple préparerait une vague de lancements en 2027, dont des lunettes connectées",
+          "resume": "Selon Bloomberg (Mark Gurman), relayé par TechCrunch, Apple prévoit pour les 20 ans de l'iPhone un nombre record de modèles, de nouveaux Mac et iPad, et de premières lunettes connectées qui pourraient être présentées à la WWDC 2027. Siri serait le fil conducteur, avec des serveurs supplémentaires pour Apple Intelligence. Rien de tout cela n'est confirmé par Apple.",
+          "pourquoi": "Si ces informations se confirment, Apple jouerait son retour dans l'IA grand public sur le matériel et l'assistant vocal plutôt que sur un modèle propre.",
+          "source": "TechCrunch, d'après Bloomberg",
+          "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+          "logo": "apple.com",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Recherche & science",
+      "articles": [
+        {
+          "titre": "Anthropic : 490 074 utilisateurs de Claude racontent ce qu'ils attendent de l'IA",
+          "resume": "Publiée le 10 décembre, l'étude analyse des entretiens menés par une version de Claude dans 180 pays. Environ 76 % des anecdotes sur sa propre situation économique sont positives, mais 82 % de celles sur la situation des autres sont négatives. Parmi les enseignants, seuls 14 % jugent que l'IA aide leurs élèves, contre 74 % des étudiants pour leur propre apprentissage. Environ 6 % des répondants des pays riches demandent explicitement un ralentissement.",
+          "pourquoi": "Le décalage entre expérience personnelle et inquiétude collective éclaire le débat public sur l'IA, même si les entretiens sont menés par l'IA d'un acteur du secteur.",
+          "source": "Anthropic",
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+          "logo": "anthropic.com",
+          "importance": 3
+        },
+        {
+          "titre": "Dépendance à l'IA : 215 038 répondants en parlent sans y être invités",
+          "resume": "Dans la même enquête, 62 % de ceux qui évoquent la dépendance disent l'avoir déjà constatée, chez eux (30 %), chez d'autres (22 %) ou les deux (10 %). La crainte la plus citée est de perdre la capacité de réfléchir seul. The Decoder rappelle que les entreprises d'IA ont un intérêt économique à renforcer cet usage.",
+          "pourquoi": "La question de l'autonomie intellectuelle des utilisateurs devient un sujet central pour les éditeurs de modèles, pas seulement pour les éducateurs.",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+          "logo": "anthropic.com",
+          "importance": 2
+        },
+        {
+          "titre": "Un papier d'auteurs d'Anthropic simule 219 scénarios d'« explosion » de l'IA d'ici 2029",
+          "resume": "Six auteurs, qui précisent s'exprimer à titre personnel, ajustent leurs modèles sur l'historique des modèles Claude de 2024 à fin 2026. Si le calcul reste aussi déterminant qu'aujourd'hui, 44 % des scénarios atteignent 300 points d'indice d'ici fin 2028 ; s'il l'est davantage, 94 % y parviennent. Les auteurs jugent eux-mêmes ce chiffre « presque dénué de sens » car les tests actuels ne le mesurent pas, et reconnaissent que tous leurs résultats sont incertains.",
+          "pourquoi": "Ces projections nourrissent les appels à ralentir, et The Decoder note que cela peut servir l'intérêt commercial d'Anthropic ; elles dépendent entièrement des hypothèses du modèle.",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+          "logo": "anthropic.com",
+          "importance": 2
+        },
+        {
+          "titre": "Andon Labs teste des agents IA qui doivent monter une entreprise avec 1 000 $",
+          "resume": "Le laboratoire de sécurité Andon Labs a lancé un banc d'essai baptisé « Make Me a Million-Bench » où trois modèles de pointe démarrent chacun une activité. Selon le titre de l'article de The Decoder, les 15 entreprises créées ont toutes perdu de l'argent. L'article est réservé aux abonnés : le détail par modèle n'a pas pu être vérifié.",
+          "pourquoi": "Les agents autonomes progressent sur les tâches de code, mais ce test suggère qu'ils restent loin de pouvoir gérer une activité commerciale en autonomie.",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Business & marché",
+      "articles": [
+        {
+          "titre": "OpenAI viserait une introduction en Bourse au premier semestre 2027",
+          "resume": "D'après The Decoder, qui cite Business Insider, un dirigeant d'OpenAI se dit optimiste sur une cotation au premier semestre 2027. L'entreprise aurait besoin de capitaux pour environ 750 Md$ de contrats de calcul d'ici la fin de la décennie. Le faible accueil de GPT-6.2 expliquerait en grande partie le manque à gagner de novembre, les dépenses de GitHub, Jane Street et OpenRouter ayant chuté de 95 %.",
+          "pourquoi": "Le calendrier dépend d'un marché où Anthropic, déjà coté à 1 500 Md$ de valorisation, sert de référence : un recul des valeurs technologiques compliquerait l'opération. Informations de presse, non confirmées publiquement par OpenAI.",
+          "source": "The Decoder, d'après Business Insider",
+          "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+          "logo": "openai.com",
+          "importance": 2
+        },
+        {
+          "titre": "Google aurait suspendu sa collaboration avec Mercor, spécialiste de l'annotation de données",
+          "resume": "Forbes, relayé par la presse le 13 décembre, affirme que Google a mis en pause son travail avec Mercor, sans confirmation de Google. Cela suit des accusations d'un concurrent, Micro1, et d'un compte anonyme selon lesquels des entreprises chinoises exploiteraient des données de fournisseurs américains. Le PDG de Mercor dément, parle de moins de 1 % du chiffre d'affaires en Chine et dit en sortir. Selon Forbes, la décision de Google serait sans lien avec la Chine.",
+          "pourquoi": "Le sujet touche à la chaîne d'approvisionnement en données d'entraînement et à la distillation de modèles américains par des acteurs chinois. Rapport non confirmé par Google.",
+          "source": "The Daily Star, d'après Forbes",
+          "url": "https://www.thedailystar.net/news/technology/news/google-reportedly-pauses-work-ai-data-labelling-startup-mercor-4359901",
+          "logo": "mercor.com",
+          "importance": 2
+        }
+      ]
+    },
+    {
+      "theme": "Régulation & société",
+      "articles": [
+        {
+          "titre": "La Californie propose de plafonner le calcul dédié à l'IA qui s'auto-améliore",
+          "resume": "Le projet SB 27, défendu par le sénateur Josh Becker et soutenu par le procureur général Rob Bonta, exigerait des grands développeurs des rapports mensuels vérifiés sur la répartition de leur calcul entre sécurité, développement et clients. Les services d'urgence de l'État (CalOES) pourraient limiter le calcul utilisé pour la R&D de pointe ou retarder le déploiement interne de modèles qui automatisent la recherche en IA. Le texte vient d'être déposé et n'a pas été voté.",
+          "pourquoi": "C'est l'une des premières tentatives de réguler non pas les usages mais la vitesse de la recherche en IA, au moment où les labos eux-mêmes alertent sur l'auto-amélioration.",
+          "source": "StateScoop",
+          "url": "https://statescoop.com/california-lawmakers-propose-sweeping-new-safeguards-for-advanced-ai-systems/",
+          "importance": 3
+        },
+        {
+          "titre": "Californie : le projet AB 1 imposerait des évaluateurs indépendants chez les grands labos",
+          "resume": "Porté par l'élue Rebecca Bauer-Kahan, le texte exigerait des tests de risques catastrophiques avant tout usage interne ou public, des évaluateurs désignés par l'État au sein des grands développeurs, et un signalement des incidents graves sous 24 heures. Il abaisserait le seuil de risque catastrophique de 50 morts ou blessés graves à un seul et permettrait à CalOES de suspendre l'entraînement ou la sortie d'un modèle.",
+          "pourquoi": "Ces dispositions iraient bien au-delà de la loi SB 53 de 2025 et se heurteraient à l'opposition des laboratoires et à d'éventuelles règles fédérales. Texte déposé le 7 décembre, pas encore adopté.",
+          "source": "StateScoop",
+          "url": "https://statescoop.com/california-lawmakers-propose-sweeping-new-safeguards-for-advanced-ai-systems/",
+          "importance": 2
+        }
+      ]
+    }
+  ]
+}
