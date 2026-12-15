@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-15",
+  "titre": "OpenAI et Google lancent des agents qui prennent la main sur l'ordinateur et le téléphone, DeepSeek publie un modèle ouvert très bon marché, et le G20 s'empare du sujet IA",
+  "essentiel": [
+    "OpenAI lance Skydive, qui permet de piloter son ordinateur à la voix en temps réel, et Google refond son agent Gemini, capable d'appeler des commerces et d'acheter dans la limite d'un budget fixé.",
+    "DeepSeek publie en open weights sous licence MIT son modèle V4.1-Flash-1214, annoncé à une fraction du prix des modèles américains, avec des résultats fournis par l'éditeur lui-même.",
+    "Le G20 de Miami évoque les risques de l'IA sans cadre contraignant en vue, tandis que le régulateur britannique impose à Meta de laisser des agents rivaux sur WhatsApp."
+  ],
+  "sections": [
+    {
+      "theme": "Modèles & produits",
+      "articles": [
+        {
+          "titre": "OpenAI lance Skydive : piloter son ordinateur à la voix, en temps réel",
+          "resume": "Intégré à l'application de bureau de ChatGPT, Skydive laisse l'utilisateur dicter des actions que l'IA exécute à l'écran. OpenAI annonce une vitesse 17 fois supérieure à son mode vocal actuel et jusqu'à 300 clics par minute. L'accès est réservé aux abonnés Pro, avec environ 5 heures par semaine à 100 $/mois et 25 heures à 500 $/mois.",
+          "pourquoi": "L'usage de l'ordinateur par l'IA passe de la capture d'écran à l'interaction continue, au prix d'un calcul coûteux et de nouveaux risques, que OpenAI traite avec un double dispositif de surveillance.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "logo": "openai.com",
+          "importance": 3
+        },
+        {
+          "titre": "Google refond son agent Gemini : appels, achats et suivi de prix",
+          "resume": "Le nouvel agent, logé dans un onglet dédié de Gemini, peut téléphoner à des commerces, acheter dans la limite d'un budget défini par l'utilisateur, surveiller des prix et signaler des factures impayées. Il est gratuit aux États-Unis, au Canada, en Australie et en Corée du Sud ; paiements et appels restent limités aux États-Unis. Gemini Live reçoit les mêmes capacités dans plus de 70 langues.",
+          "pourquoi": "Google en est à sa troisième version d'agent grand public en sept mois et mise sur ce format pour conquérir de nouveaux utilisateurs.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+          "logo": "google.com",
+          "importance": 3
+        },
+        {
+          "titre": "DeepSeek publie V4.1-Flash-1214 en open weights sous licence MIT",
+          "resume": "Le modèle compte 763 Md de paramètres au total (dont environ 8 à 16 Md actifs), gère 1 million de tokens de contexte et se pilote comme un agent de bureau. Les tarifs annoncés partent de 0,15 $ le million de tokens en entrée. Les scores cités, comme 61,1 % à Terminal-Bench 4.1 contre 39,2 % pour la version précédente, viennent de l'éditeur et n'ont pas été vérifiés de façon indépendante.",
+          "pourquoi": "Un modèle ouvert et très peu cher met la pression sur les tarifs des acteurs américains, même si les modèles propriétaires gardent l'avantage en raisonnement scientifique.",
+          "source": "VentureBeat",
+          "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control",
+          "logo": "deepseek.com",
+          "importance": 2
+        },
+        {
+          "titre": "ChatGPT fusionne ses onglets Chat et Work",
+          "resume": "Les fonctions d'agent sont désormais disponibles dans la conversation classique, qui démarre en mode Instant et peut passer seule à un raisonnement plus poussé. ChatGPT et Codex partagent une même limite d'usage sur les formules Plus, Pro et Business. Le déploiement est mondial, les clients Enterprise suivront dans les semaines à venir.",
+          "pourquoi": "Simplifier l'interface masque aussi un changement de quotas : les usages avancés puisent dans une enveloppe commune.",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+          "logo": "openai.com",
+          "importance": 1
+        },
+        {
+          "titre": "Claude sait créer des widgets pour l'écran d'accueil du téléphone",
+          "resume": "À partir d'une demande en langage naturel, Claude génère un widget qui se rafraîchit toutes les 15 à 60 minutes, par exemple pour des réunions ou un compte à rebours. La fonction est en bêta sur iPhone, iPad (iOS 26.4 ou plus) et Android 12 ou plus, pour les abonnés Pro, Max et Ultra. Création et mises à jour consomment les limites d'usage du compte.",
+          "pourquoi": "Les assistants cherchent à exister hors de leur application, directement sur l'écran d'accueil.",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
+          "logo": "anthropic.com",
+          "importance": 1
+        },
+        {
+          "titre": "Apple repousse Siri Recap et Live Rewind sans donner de date",
+          "resume": "Les deux fonctions de résumé et de retranscription de conversations ne sont pas incluses dans la mise à jour 27.3, qui reste disponible en bêta. Apple dit vouloir les affiner et tenir compte des retours. Aucun nouveau calendrier n'est annoncé.",
+          "pourquoi": "Les fonctions qui écoutent l'utilisateur restent sensibles pour Apple sur le plan de la confiance et de la vie privée.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+          "logo": "apple.com",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Recherche & science",
+      "articles": [
+        {
+          "titre": "Les 41 preuves de théorie des nombres d'Anthropic vérifiées par un mathématicien du MIT",
+          "resume": "Levent Alpöge, mathématicien chez Anthropic, avait annoncé le 7 décembre 41 résultats obtenus avec une version interne de Claude. Andrew Sutherland (MIT) a contrôlé l'ensemble à partir de preuves formelles en Lean et les a mises en ligne. OpenAI a publié de son côté des résultats voisins le 12 décembre.",
+          "pourquoi": "La vérification formelle rend ces résultats plus crédibles que de simples annonces, mais leur portée reste à juger et la course entre laboratoires agace une partie des mathématiciens.",
+          "source": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/",
+          "logo": "anthropic.com",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "theme": "Business & marché",
+      "articles": [
+        {
+          "titre": "Perplexity lève des fonds à 35 Md$ de valorisation, avec Nvidia",
+          "resume": "Le PDG Aravind Srinivas a annoncé la valorisation sur LinkedIn ; le montant levé n'est pas communiqué et seul Nvidia est cité parmi les investisseurs. L'entreprise dit tirer 48 % de son chiffre d'affaires du segment entreprises et avoir traité plus de 1 000 000 Md de tokens depuis janvier, dont 74 % pour des tâches d'agents. La valorisation était de 20 Md$ lors du tour de septembre 2025.",
+          "pourquoi": "Le virage vers les entreprises et les agents justifie, selon Perplexity, une valorisation en forte hausse face aux géants du moteur de recherche.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+          "logo": "perplexity.ai",
+          "importance": 2
+        },
+        {
+          "titre": "Cloudflare signe un contrat de plus de 8,6 Md$ avec un laboratoire d'IA américain",
+          "resume": "Le contrat, d'une durée de sept ans, comprend 7,9 Md$ de capacité de calcul sur processeurs classiques et plus de 750 M$ de services cloud. Le client n'est pas nommé. C'est le premier accord où Cloudflare dédie du matériel à un seul client, et l'action a monté après la clôture.",
+          "pourquoi": "Les besoins des agents d'IA profitent aussi aux processeurs généralistes, pas seulement aux GPU.",
+          "source": "The Next Web",
+          "url": "https://thenextweb.com/news/cloudflare-8-6b-cpu-deal-unnamed-ai-company",
+          "logo": "cloudflare.com",
+          "importance": 2
+        }
+      ]
+    },
+    {
+      "theme": "Régulation & société",
+      "articles": [
+        {
+          "titre": "Le régulateur britannique impose à Meta de garder les agents IA rivaux sur WhatsApp",
+          "resume": "La CMA a émis le 14 décembre une mesure provisoire, cinq jours après l'ouverture de son enquête sur un possible abus de position dominante. Les agents concurrents doivent conserver les conditions d'accès qu'ils avaient avant l'enquête. Meta conteste et nie que l'API WhatsApp Business soit un canal de distribution clé.",
+          "pourquoi": "Le litige porte sur l'accès des assistants tiers à une messagerie utilisée par des milliards de personnes, au moment où Meta lance son propre agent Muse.",
+          "source": "The Next Web",
+          "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures",
+          "logo": "meta.com",
+          "importance": 2
+        },
+        {
+          "titre": "G20 de Miami : des alertes sur l'IA, mais une ligne américaine peu contraignante",
+          "resume": "Le président finlandais Alexander Stubb a averti d'une possible « catastrophe » liée à l'IA dans les six mois, tandis que Xi Jinping a appelé à « diffuser les risques ». Les États-Unis défendent une régulation légère et un projet de déclaration serait prudent. Le Royaume-Uni veut aboutir à un accord mondial lors du G20 de Manchester en 2027.",
+          "pourquoi": "Les cyberattaques assistées par IA font entrer le sujet au sommet, mais aucun engagement contraignant n'est attendu.",
+          "source": "The Next Web",
+          "url": "https://thenextweb.com/news/g20-leaders-ai-warnings-light-touch-rules",
+          "importance": 2
+        }
+      ]
+    }
+  ]
+}
