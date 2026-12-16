@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-16",
+  "titre": "Google met Gemini 4 au service de la science, Anthropic, OpenAI et Meta démantèlent un réseau de recrutement russe, et Trump rejette toute régulation mondiale de l'IA",
+  "essentiel": [
+    "Google DeepMind publie des études de cas où Gemini 4, via la plateforme Antigravity, aide des chercheurs en physique quantique, en protéines et en logiciels de simulation ; les résultats sont ceux de l'éditeur.",
+    "Anthropic, OpenAI et Meta ont chacun repéré et bloqué un réseau moscovite qui attirait des chômeurs de pays pauvres avec de faux emplois civils pour les envoyer combattre en Ukraine.",
+    "Au G20, Donald Trump a refusé toute instance mondiale de régulation de l'IA, la déclaration finale se limitant à une coopération volontaire."
+  ],
+  "sections": [
+    {
+      "theme": "Modèles & produits",
+      "articles": [
+        {
+          "titre": "Google lance Lyria 4, son modèle de musique qui travaille à partir de vos enregistrements",
+          "resume": "Lyria 4 planifie un plan de morceau (tempo, instruments, paroles) avant de générer l'audio, accepte une mélodie fredonnée ou un extrait en référence, et permet de retoucher une section ou de remplacer un instrument sans tout régénérer. Les titres durent de 45 secondes à 5 minutes et portent un filigrane SynthID. Le modèle est disponible dans Flow Music, l'API Gemini et AI Studio, et en préversion dans l'application Gemini pour les abonnés Ultra.",
+          "pourquoi": "La génération musicale passe de la création à partir de rien à l'édition fine d'un travail existant, ce qui répond mieux aux besoins des musiciens.",
+          "source": "Google (blog)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+          "logo": "google.com",
+          "importance": 2
+        },
+        {
+          "titre": "Gemini Decision 2 : un modèle qui renvoie des probabilités plutôt que du texte",
+          "resume": "Ce modèle spécialisé de Google reçoit du texte, des images, de l'audio, de la vidéo ou des PDF avec une question à choix fixes, et renvoie un score pour chaque option. Google annonce 120 à 170 ms de latence et 0,10 $ le million de tokens en entrée, sans frais en sortie. Il est accessible via AI Studio, et en préversion publique pour les clients professionnels.",
+          "pourquoi": "Des modèles dédiés au tri et au routage, rapides et peu chers, deviennent des briques d'agents plus économiques que les grands modèles génératifs.",
+          "source": "Google (blog)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "logo": "google.com",
+          "importance": 2
+        },
+        {
+          "titre": "Claude Code accepte les conversations vocales",
+          "resume": "Il suffit de choisir « Talk to Claude » dans une session pour parler à Claude Code et l'entendre répondre. La fonction est en bêta sur le web et sur le bureau, pour les formules Pro, Max, Ultra et Team.",
+          "pourquoi": "La voix arrive dans les outils de programmation, après le pilotage d'ordinateur à la voix lancé par OpenAI hier.",
+          "source": "Anthropic (Claude changelog)",
+          "url": "https://claude.com/changelog/voice-conversations-in-claude-code",
+          "logo": "anthropic.com",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Recherche & science",
+      "articles": [
+        {
+          "titre": "Gemini 4 et Antigravity : Google DeepMind détaille des résultats scientifiques",
+          "resume": "Les études de cas couvrent un modèle quantique 3D candidat à la mémoire passive (preuve vérifiée en Lean 4, mais préprint non relu), une précision de repliement de protéines passée de 0,66 à 0,84 sur 15 cibles de CASP17, plus de 800 enzymes testées en laboratoire et des accélérations de logiciels de simulation. Plus de 10 000 chercheurs académiques ont accès à la plateforme.",
+          "pourquoi": "Ces résultats viennent de l'éditeur et sont encore préliminaires, mais ils montrent l'agent d'IA utilisé comme outil de laboratoire plutôt que comme simple assistant.",
+          "source": "Google (blog)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+          "logo": "deepmind.google",
+          "importance": 3
+        },
+        {
+          "titre": "Anthropic : environ 43 000 agents travaillent en même temps, contre 5 300 employés",
+          "resume": "Selon une étude interne publiée par Anthropic, la plateforme d'agents la plus utilisée en faisait tourner environ 43 000 simultanément en octobre, contre 30 000 en août. Les heures de travail des agents ont été multipliées par environ 500 en un an et ils rédigent plus de 90 % des modifications fusionnées dans le code principal. Une équipe de 100 agents atteint en deux fois moins de temps le score d'une équipe de 10 sur un test de conception de médicaments.",
+          "pourquoi": "C'est une mesure chiffrée, mais auto-déclarée, de la rapidité avec laquelle une entreprise d'IA délègue son propre travail à des agents.",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/institute/scaling-agents",
+          "logo": "anthropic.com",
+          "importance": 2
+        },
+        {
+          "titre": "OpenAI affirme avoir démontré la conjecture de Beal : une revendication non validée",
+          "resume": "L'historique mathématique d'OpenAI daté du 14 décembre indique que quatre manuscrits démontrent la conjecture de Beal (un problème de 1993 doté d'un prix de 1 M$) et fournissent une nouvelle preuve du dernier théorème de Fermat. Cette page ne mentionne ni relecture par les pairs ni vérification indépendante. Des comptes rendus secondaires évoquent des contrôles informatiques positifs d'un mathématicien du MIT, que je n'ai pas pu confirmer à la source.",
+          "pourquoi": "Si la preuve tient, ce serait un jalon pour l'IA en mathématiques, mais en l'état il s'agit d'une affirmation de l'éditeur.",
+          "source": "OpenAI (dépôt GitHub)",
+          "url": "https://github.com/openai/math/blob/main/history.md",
+          "logo": "openai.com",
+          "importance": 2
+        }
+      ]
+    },
+    {
+      "theme": "Business & marché",
+      "articles": [
+        {
+          "titre": "Goodfire lève 200 M$ à 2,1 Md$ pour comprendre le fonctionnement interne des modèles",
+          "resume": "La start-up d'interprétabilité mécaniste a levé 200 M$ lors d'un tour mené par NEA, avec Juniper Ventures, Lightspeed, Salesforce et Menlo. Elle prévoit de dépenser au moins 10 M$ pour décortiquer entièrement un modèle ouvert de Qwen.",
+          "pourquoi": "Le financement d'outils pour comprendre les modèles montre que la sécurité et l'audit de l'IA attirent désormais des tours à plusieurs centaines de millions.",
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/15/2026/goodfire-raises-200-million-in-bid-to-finally-understand-ai",
+          "logo": "goodfire.ai",
+          "importance": 1
+        },
+        {
+          "titre": "Nvidia suspendrait ses livraisons de certaines puces autorisées vers la Chine (information de presse, non confirmée)",
+          "resume": "D'après Reuters, repris par Semafor, Nvidia aurait indiqué à ses clients chinois qu'elle suspend les livraisons de puces d'IA moins avancées dont la vente reste permise. Nvidia ne l'a pas confirmé dans les sources consultées. L'article l'attribue à la pression des élus et des investisseurs.",
+          "pourquoi": "Si elle se confirme, la décision marquerait un net recul dans la stratégie chinoise de Nvidia, alors que ses accords avec Pékin sont déjà sous le feu des critiques à Washington.",
+          "source": "Semafor (citant Reuters)",
+          "url": "https://www.semafor.com/article/12/15/2026/chipmaking-giant-nvidia-turns-away-from-chinese-customers",
+          "logo": "nvidia.com",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Régulation & société",
+      "articles": [
+        {
+          "titre": "G20 : Trump rejette toute autorité mondiale de régulation de l'IA",
+          "resume": "Donald Trump a déclaré que les États-Unis refusaient tout régime mondial de contrainte sur la « superintelligence » et préférait en discuter avec Xi Jinping lors d'un dîner, sous forme de garde-fous mutuels. La déclaration du G20 se limite à une coopération internationale volontaire et aux principes de Caroline, d'inspiration américaine. La Chine a de son côté lancé un organisme de coopération sur l'IA de 29 membres.",
+          "pourquoi": "Le sommet confirme l'absence de cadre mondial contraignant et la formation de deux blocs concurrents autour de l'IA.",
+          "source": "Gizmodo",
+          "url": "https://gizmodo.com/trump-rejects-global-ai-overregulation-but-joint-ai-guardrails-with-china-still-on-table-2000853115",
+          "logo": "g20.org",
+          "importance": 3
+        },
+        {
+          "titre": "Anthropic, OpenAI et Meta démantèlent un réseau russe de recrutement trompeur",
+          "resume": "Le réseau, lié à la société moscovite Skala Technologies et à au moins 52 personnes, proposait de faux emplois civils (chauffeur, plombier) à des chômeurs de pays comme le Zimbabwe, l'Équateur ou la RD Congo. Selon Anthropic, les recrues étaient en réalité destinées au front ; environ 190 personnes sont entrées dans le circuit en septembre et au moins 15 sont arrivées en Russie. Claude servait à des tâches administratives et a refusé plusieurs demandes de faux documents.",
+          "pourquoi": "Des concurrents partagent leurs indicateurs pour contrer un même acteur, un modèle de coopération rare dans le secteur.",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "logo": "anthropic.com",
+          "importance": 3
+        },
+        {
+          "titre": "La Floride assigne Meta à propos de son agent Muse",
+          "resume": "Le procureur général de Floride, James Uthmeier, a émis une assignation dans une enquête sur la collecte et l'accès aux données des utilisateurs par l'agent Muse. Il évoque des témoignages d'accès à des messages privés sans autorisation claire. Ces accusations n'ont pas été tranchées et Meta n'avait pas répondu à Gizmodo ; le Montana a lancé le mois dernier une enquête multi-États.",
+          "pourquoi": "Les agents qui lisent les messages et le contexte des utilisateurs deviennent un nouveau terrain d'enquête pour les autorités américaines.",
+          "source": "Gizmodo",
+          "url": "https://gizmodo.com/florida-ag-issues-subpoena-to-meta-over-ai-agent-muse-data-collection-2000852858",
+          "logo": "meta.com",
+          "importance": 1
+        }
+      ]
+    }
+  ]
+}
