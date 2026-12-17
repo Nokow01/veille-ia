@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-17",
+  "titre": "Quatre États américains attaquent en justice les grands labos d'IA, Google dévoile Gemini Titanium pour la cybersécurité et accepte un règlement d'1 Md$ avec la FTC",
+  "essentiel": [
+    "Quatre procureurs généraux américains (Rhode Island, Kentucky, Nouveau-Mexique, New Hampshire) ont assigné Anthropic, OpenAI, Meta, Google, SpaceX et quatre groupes chinois, pour obtenir une supervision indépendante et la suspension des modèles les plus risqués ; des anciens chercheurs d'OpenAI et d'Anthropic ont déposé des déclarations sous serment à l'appui.",
+    "Google présente Gemini Titanium, un modèle de cybersécurité à accès restreint qui aurait trouvé 140 failles inconnues dans Chrome ; les résultats viennent de Google et ne sont pas encore vérifiés de façon indépendante.",
+    "Google paiera 1 Md$ pour solder une plainte de la FTC sur la protection des enfants et laissera les écoles désactiver les fonctions d'IA de son moteur de recherche."
+  ],
+  "sections": [
+    {
+      "theme": "Modèles & produits",
+      "articles": [
+        {
+          "titre": "Gemini Titanium : Google dévoile un modèle de cybersécurité réservé à des partenaires triés",
+          "resume": "Ce modèle sert à repérer des failles, vérifier si elles sont exploitables, écrire des correctifs et analyser des logiciels malveillants. Google affirme que l'équipe sécurité de Chrome a trouvé 140 failles inconnues avec lui, et que cinq chercheurs en ont repéré plus de 100 en 48 heures. L'accès passe par le programme restreint Fairwind Beacon (infrastructures critiques, gouvernements alliés, chercheurs agréés), au tarif annoncé de 6 $ le million de tokens en entrée et 30 $ en sortie.",
+          "pourquoi": "Un modèle jugé trop sensible pour une sortie grand public illustre la tension entre défense et usage offensif ; les chiffres restent ceux de Google, sans audit indépendant.",
+          "source": "Google (blog) et VentureBeat",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "logo": "google.com",
+          "importance": 3
+        },
+        {
+          "titre": "Gemini Live Duplex 1 : un modèle vocal qui écoute, regarde et parle en même temps",
+          "resume": "Google lance deux modèles temps réel, Gemini Live 1 (agents vocaux, plus de 70 langues) et Gemini Live Duplex 1, qui gère les chevauchements de parole, peut couper la parole pour corriger et continue d'analyser la vidéo pendant qu'il parle. Duplex est surtout optimisé pour l'anglais. Les deux sont disponibles dans AI Studio et via l'API.",
+          "pourquoi": "Les assistants vocaux quittent le tour par tour rigide pour se rapprocher d'une vraie conversation, ce qui compte pour les agents d'accueil et de support.",
+          "source": "Google (blog)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "logo": "google.com",
+          "importance": 2
+        },
+        {
+          "titre": "Meta lance Muse Video 2 et Muse Image 2",
+          "resume": "Muse Video 2 génère des clips jusqu'à 30 secondes avec son synchronisé, peut prolonger une séquence ou garder des personnages cohérents à partir d'une référence, et assemble plusieurs scènes. Muse Image 2 gère création et retouche d'images. Les outils arrivent dans les applications Meta, pour les développeurs via l'API Meta et pour les annonceurs ; les contenus portent un filigrane invisible.",
+          "pourquoi": "Meta mise sur la génération vidéo intégrée à ses réseaux et à ses outils publicitaires, face à Google et OpenAI.",
+          "source": "Meta (communiqué)",
+          "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+          "logo": "meta.com",
+          "importance": 2
+        }
+      ]
+    },
+    {
+      "theme": "Recherche & science",
+      "articles": [
+        {
+          "titre": "Anthropic : l'IA ne fait pas encore monter le chômage, mais les gains de productivité sont difficiles à attribuer",
+          "resume": "Le dernier rapport de l'Economic Index relève que les secteurs les plus exposés à l'IA produisent plus de 20 % de plus par heure qu'avant novembre 2022, contre environ 3 % ailleurs, sans écart visible de chômage ou de salaires. Les auteurs estiment l'apport de l'IA à 0,3-1 point de productivité par an et disent que d'autres causes jouent. Les inscriptions en informatique ont reculé d'environ 20 % depuis leur pic de 2024.",
+          "pourquoi": "L'étude reste prudente sur l'effet de l'IA sur l'emploi, mais elle est publiée par un éditeur de modèles et repose sur des enquêtes auprès d'utilisateurs de Claude.",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+          "logo": "anthropic.com",
+          "importance": 2
+        }
+      ]
+    },
+    {
+      "theme": "Business & marché",
+      "articles": [
+        {
+          "titre": "Databricks lève 4 Md$ à 236 Md$ de valorisation",
+          "resume": "L'éditeur de données et d'IA annonce un chiffre d'affaires annualisé de 8 Md$, en hausse de plus de 70 % sur un an au troisième trimestre. Le tour est mené par TPG, avec Clearlake, JP Morgan Asset Management et T. Rowe Price comme co-chefs de file.",
+          "pourquoi": "La valorisation montre que l'infrastructure de données pour l'IA d'entreprise attire toujours des tours géants.",
+          "source": "Analytics India Magazine",
+          "url": "https://analyticsindiamag.com/ai-news/databricks-hits-8-bn-revenue-run-rate-raises-4-bn-at-236-bn-valuation",
+          "logo": "databricks.com",
+          "importance": 2
+        },
+        {
+          "titre": "Physical Intelligence lèverait plus de 1,5 Md$ à 20,6 Md$ (information de presse)",
+          "resume": "Selon Reuters, qui cite une source anonyme, la start-up de modèles de fondation pour robots lèverait plus de 1,5 Md$, menée par Avenir et Lux Capital, ce qui porterait ses financements cumulés au-delà de 3,5 Md$. Aucune confirmation officielle n'apparaît dans les sources consultées.",
+          "pourquoi": "L'argent afflue vers l'IA appliquée au monde physique, au-delà des chatbots.",
+          "source": "Unite.AI (citant Reuters)",
+          "url": "https://www.unite.ai/physical-intelligence-raises-more-than-1-5b-at-20-6b-valuation/",
+          "logo": "physicalintelligence.company",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Régulation & société",
+      "articles": [
+        {
+          "titre": "Quatre États américains poursuivent les grands labos d'IA pour obtenir une supervision indépendante",
+          "resume": "Les procureurs généraux du Rhode Island, du Kentucky, du Nouveau-Mexique et du New Hampshire (deux démocrates, deux républicains) ont déposé plainte devant le tribunal fédéral du Rhode Island contre Anthropic, OpenAI, Meta, SpaceX, Google, Alibaba, DeepSeek, Moonshot AI et Z.ai. Ils demandent une supervision de sécurité indépendante, une protection des lanceurs d'alerte et une injonction empêchant les sociétés américaines d'entraîner ou de publier des modèles de pointe tant qu'ils ne sont pas jugés sûrs ; aucune amende n'est réclamée. Anthropic conteste les accusations, OpenAI appelle le Congrès à légiférer.",
+          "pourquoi": "Faute de loi fédérale, des États tentent d'imposer par la voie judiciaire un contrôle des modèles les plus puissants ; l'issue est incertaine.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+          "logo": "cnbc.com",
+          "importance": 3
+        },
+        {
+          "titre": "D'anciens chercheurs d'OpenAI et d'Anthropic affirment que la concurrence a affaibli la sécurité",
+          "resume": "Quatre anciens chercheurs ont déposé des déclarations sous serment dans la procédure des États. Ils affirment qu'Anthropic a modifié une politique de sécurité peu avant le lancement de Claude Opus 4 et qu'OpenAI laissait des équipes valider elles-mêmes leurs dossiers de sécurité et raccourcissait les tests externes. Ce sont des allégations non tranchées ; Anthropic dit désapprouver la plainte, OpenAI n'avait pas répondu à la publication.",
+          "pourquoi": "Ces témoignages alimentent le dossier des États et posent la question de l'autorégulation des labos.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "logo": "techcrunch.com",
+          "importance": 2
+        },
+        {
+          "titre": "Google paie 1 Md$ à la FTC et laisse les écoles couper l'IA dans la recherche",
+          "resume": "La FTC reprochait à Google d'avoir déployé Gemini auprès des moins de 13 ans sans accord parental, en violation de la loi américaine sur la vie privée des enfants (COPPA). Google accepte de payer 1 Md$, le plus gros règlement de ce type d'après Reuters, et proposera aux écoles une version de la recherche sans AI Overviews ni AI Mode, avec des contrôles équivalents pour les parents. Le dépôt devant le tribunal était attendu le 16 décembre ; aucune approbation n'est rapportée.",
+          "pourquoi": "Le règlement ouvre un précédent : les plateformes devront offrir des interrupteurs d'IA, surtout pour les mineurs.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+          "logo": "google.com",
+          "importance": 2
+        },
+        {
+          "titre": "Amazon et Microsoft rejoignent l'accord volontaire de la Maison-Blanche sur l'IA de pointe",
+          "resume": "Signé le 29 septembre par Google, Anthropic, Meta, OpenAI, Nvidia et SpaceX, l'accord demande de surveiller la sécurité des modèles, de créer des équipes internes dédiées et d'accepter des audits indépendants. Amazon et Microsoft l'ont rejoint le 16 décembre. L'adhésion reste volontaire, et on ne sait pas si les deux nouveaux venus suivront le même calendrier (plans publiés d'ici le 31 décembre).",
+          "pourquoi": "La Maison-Blanche privilégie l'engagement volontaire, au moment même où des États réclament la contrainte judiciaire.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+          "logo": "whitehouse.gov",
+          "importance": 1
+        }
+      ]
+    }
+  ]
+}
