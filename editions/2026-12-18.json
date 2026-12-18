@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-18",
+  "titre": "Le scandale Nvidia-Megaspeed gagne le Sénat, OpenAI revendique une preuve de la conjecture de Beal et sa puce Jalapeño défie Nvidia",
+  "essentiel": [
+    "L'affaire Nvidia-Megaspeed (soupçons de détournement de puces vers la Chine) s'étend : le secrétaire au Commerce a été entendu par le Sénat, quatre administrateurs de Nvidia sont convoqués et le procureur général de New York enquête.",
+    "OpenAI affirme qu'un de ses modèles a démontré la conjecture de Beal ; un mathématicien du MIT a validé les fichiers de preuve formelle (Lean), mais l'argument rédigé reste à examiner et le prix d'1 M$ n'est pas attribué.",
+    "OpenAI annonce, sur un banc d'essai de SemiAnalysis, que sa puce Jalapeño offre jusqu'à 17 fois le débit par watt d'un système Nvidia Vera Rubin, avec de fortes réserves sur la portée du test."
+  ],
+  "sections": [
+    {
+      "theme": "Modèles & produits",
+      "articles": [
+        {
+          "titre": "OpenAI : sa puce maison Jalapeño annoncée jusqu'à 17 fois plus efficace que Nvidia Vera Rubin",
+          "resume": "Selon les résultats publiés sur le tableau de bord InferenceX de SemiAnalysis (préversion officielle soumise par OpenAI), Jalapeño atteint jusqu'à 17,1 fois le débit par watt d'un système Vera Rubin NVL72 pour des réponses très rapides (environ 4,4 s). L'écart tombe à 3,2 fois vers 8 s et 1,4 fois vers 13 s. Le test porte sur un seul modèle (Muse Spark Open de Meta) et une seule charge de travail ; OpenAI prévoit de déployer la puce d'ici fin 2026.",
+          "pourquoi": "Si ces chiffres tiennent à grande échelle, OpenAI réduit sa dépendance à Nvidia, mais le test mesure la vitesse de traitement, pas la qualité du travail des agents.",
+          "source": "The Neuron (citant SemiAnalysis)",
+          "url": "https://www.theneuron.ai/news/openai-jalapeno-chip-nvidia-17x-per-watt/",
+          "logo": "openai.com",
+          "importance": 3
+        },
+        {
+          "titre": "Physical Intelligence présente π1, un modèle de robotique capable de tâches de près de sept minutes",
+          "resume": "La start-up annonce un modèle entraîné sur des mouvements de robots, du langage, des images et de la vidéo. Dans ses tests internes, la durée de tâche gérée passe à près de sept minutes. Ces résultats viennent de l'entreprise, sans vérification indépendante visible.",
+          "pourquoi": "Enchaîner des tâches longues (ranger des courses, cuisiner) est le principal verrou des robots généralistes.",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
+          "logo": "physicalintelligence.company",
+          "importance": 2
+        },
+        {
+          "titre": "Adobe ajoute un interrupteur pour désactiver l'IA générative dans Photoshop et Lightroom",
+          "resume": "Un réglage « Enable generative AI features » (Photoshop 28.1, Lightroom Classic 16.1, Lightroom 10.1) grise ou masque les outils génératifs, tout en gardant des fonctions comme Select Subject. Il ne retire pas les métadonnées d'IA existantes ni ne touche aux modules tiers. Illustrator et InDesign suivront en janvier, Premiere et After Effects au printemps.",
+          "pourquoi": "Après Google dans les écoles, les éditeurs multiplient les commutateurs d'IA pour répondre à la défiance de leurs utilisateurs.",
+          "source": "Adobe (blog)",
+          "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+          "logo": "adobe.com",
+          "importance": 1
+        },
+        {
+          "titre": "JPMorgan déploie plus de 25 agents IA auprès de ses conseillers en gestion de patrimoine",
+          "resume": "Environ 11 000 conseillers accèdent à un outil unique qui répartit les demandes entre agents spécialisés (crédit, analyse de portefeuille, fiducies, fiscalité). Un coordinateur choisit modèles lourds ou légers selon la tâche et peut suggérer des actions, comme contacter un client après une annonce de taux. La banque dit vouloir amplifier les conseillers, pas les remplacer.",
+          "pourquoi": "Un exemple de déploiement d'agents à grande échelle dans un métier réglementé, avec 5 000 Md$ d'actifs clients concernés.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+          "logo": "jpmorgan.com",
+          "importance": 1
+        },
+        {
+          "titre": "Les agents ChatGPT seraient deux fois moins bloqués par les grands sites web",
+          "resume": "OpenAI affirme que le blocage de ses agents a baissé de plus de moitié sur les 1 000 sites les plus visités en quelques semaines en novembre, sans donner les taux de départ ni d'arrivée. Amazon, eBay et United Airlines interdisent toujours les agents tiers. OpenAI travaille à prouver qu'un agent agit pour un vrai utilisateur et discute avec Shopify de validations de paiement.",
+          "pourquoi": "L'accès des agents aux sites marchands conditionne le commerce par agents ; le chiffre vient uniquement d'OpenAI.",
+          "source": "The Next Web (citant Bloomberg)",
+          "url": "https://thenextweb.com/news/openai-chatgpt-agents-website-bot-blocking-halved",
+          "logo": "openai.com",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Recherche & science",
+      "articles": [
+        {
+          "titre": "OpenAI revendique la preuve de la conjecture de Beal ; les fichiers formels sont validés, le texte reste à relire",
+          "resume": "OpenAI dit qu'un modèle interne a résolu ce problème posé en 1993 et a publié quatre articles le 14 décembre. Le mathématicien Andrew Sutherland (MIT) a vérifié le 15 décembre les fichiers de preuve en Lean (plus de 176 000 lignes) : ils passent tous les tests et l'énoncé correspond à celui d'une bibliothèque reconnue. Mais la preuve formelle emploie un autre argument que l'article rédigé, qui doit encore être examiné, et le prix d'1 M$ de l'AMS n'est pas attribué (publication évaluée puis au moins deux ans d'examen).",
+          "pourquoi": "Si la preuve formelle est confirmée, c'est l'un des résultats mathématiques les plus marquants obtenus par une IA, avec une vérification par machine plutôt que sur parole.",
+          "source": "The Neuron (OpenAI, page de vérification du MIT)",
+          "url": "https://www.theneuron.ai/news/openai-beal-conjecture-million-dollar-math-problem/",
+          "logo": "openai.com",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "theme": "Business & marché",
+      "articles": [
+        {
+          "titre": "Anthropic chercherait environ 17 Md$ pour acheter des puces Nvidia (information de presse)",
+          "resume": "Selon des informations rapportées par la presse financière (Bloomberg, relayé par GuruFocus), Anthropic négocie avec des institutions financières, dont Apollo, Blackstone et Goldman Sachs, un financement d'environ 17 Md$ qui serait le premier sous l'initiative de financement de 500 Md$ de Nvidia ; la clôture est attendue en 2027. Ni Anthropic ni Nvidia ne l'ont confirmé dans les sources consultées.",
+          "pourquoi": "Le montage, où Nvidia est fournisseur, actionnaire et garant potentiel, relance le débat sur les financements circulaires de l'IA.",
+          "source": "GuruFocus (citant des informations de presse)",
+          "url": "https://www.gurufocus.com/news/9261125/nvidia-nvda-anthropic-seeks-17b-financing-to-buy-ai-chips",
+          "logo": "anthropic.com",
+          "importance": 2
+        },
+        {
+          "titre": "Palo Alto Networks va racheter Clutch Security, spécialiste de l'identité des agents IA",
+          "resume": "Clutch protège les identités non humaines (comptes de service, clés d'API, jetons) et cartographie leurs liens avec les identités humaines et agentiques. Le prix n'est pas communiqué ; la clôture est attendue au troisième trimestre de l'exercice fiscal 2027, sous conditions.",
+          "pourquoi": "La multiplication des agents fait de la gestion de leurs droits d'accès un nouveau marché de la cybersécurité.",
+          "source": "Unite.AI",
+          "url": "https://www.unite.ai/palo-alto-networks-agrees-to-buy-clutch-for-ai-identity-security/",
+          "logo": "paloaltonetworks.com",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Régulation & société",
+      "articles": [
+        {
+          "titre": "Affaire Nvidia-Megaspeed : le secrétaire au Commerce entendu par le Sénat",
+          "resume": "Howard Lutnick a été interrogé par la commission bancaire du Sénat sur le retard à placer Megaspeed sur liste noire, malgré l'appel de quatre responsables d'agences, dans un dossier de puces d'IA soupçonnées d'avoir été détournées vers la Chine. Il dit que le BIS enquête depuis fin 2024 et que Nvidia a coupé les livraisons à Megaspeed en juin 2025, et s'attend à une mise en accusation « très bientôt » d'Alice Huang et de Kang Wei ; le Commerce ne décide pas des poursuites du ministère de la Justice.",
+          "pourquoi": "Le dossier mêle contrôle des exportations, gouvernance de Nvidia et pouvoir politique, au moment où l'action Nvidia vaut environ moitié moins qu'en octobre.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+          "logo": "nvidia.com",
+          "importance": 3
+        },
+        {
+          "titre": "Nvidia : le Sénat convoque quatre administrateurs et le procureur de New York enquête",
+          "resume": "La commission bancaire du Sénat demande à la présidente du conseil Harvey Jones et à trois autres administrateurs de comparaître, et veut entendre le directeur juridique d'ici le 29 janvier. La procureure générale de New York examine ce que le conseil savait des liens de Jensen Huang avec Megaspeed et de sa vie privée ; le conseil avait accepté sa démission le 11 novembre puis l'a réintégré le 23. Aucune réponse de Nvidia n'est citée dans l'article.",
+          "pourquoi": "La pression passe de la politique d'exportation à la gouvernance de l'entreprise la plus valorisée de l'IA.",
+          "source": "The Next Web",
+          "url": "https://thenextweb.com/news/nvidia-board-senate-new-york-probe-huang",
+          "logo": "nvidia.com",
+          "importance": 2
+        },
+        {
+          "titre": "Hakeem Jeffries présente une « Déclaration des droits de l'IA » en dix piliers",
+          "resume": "Le futur président de la Chambre des représentants propose, après plus d'un an de travaux, un cadre démocrate : examen indépendant des modèles de pointe avant déploiement, audits continus, divulgation des incidents graves, refus de l'autorégulation et encadrement des centres de données. Le texte ne soutient aucune loi précise ; une résolution sera votée tôt dans la prochaine législature.",
+          "pourquoi": "Il fixe la ligne démocrate sur l'IA, proche des demandes des États qui poursuivent les labos.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+          "logo": "house.gov",
+          "importance": 2
+        }
+      ]
+    }
+  ]
+}
