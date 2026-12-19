@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le Brief IA · Samedi 19 décembre 2026</title>
+<meta name="description" content="Quatre États américains attaquent les grands labos d&#x27;IA en justice, Google lance Gemini Helium et OpenAI ajoute la vidéo en direct à ChatGPT">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,800;1,9..144,400&family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f7fb; --bg2:#eef0f6; --card:#ffffff; --card2:#f4f5fa; --ink:#141a2e; --muted:#5d6680;
+  --line:#e2e5ef; --accent:#4f46e5; --accent-ink:#ffffff;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --head:"Space Grotesk","Inter",system-ui,sans-serif;
+  --title:"Fraunces",Georgia,"Times New Roman",serif;
+  color-scheme:light;
+}
+/* Couleur par thème */
+.t-modeles-produits{--c:#4f46e5;--g1:#4338ca;--g2:#7c3aed}
+.t-recherche-science{--c:#0d9488;--g1:#0f766e;--g2:#0891b2}
+.t-business-marche{--c:#d97706;--g1:#c2410c;--g2:#f59e0b}
+.t-regulation-societe{--c:#e11d48;--g1:#be123c;--g2:#f43f5e}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.kick{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.dot{display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--c,var(--accent));margin-right:8px;vertical-align:1px}
+
+/* En-tête centré */
+.mast{text-align:center;padding:30px 0 22px;background:var(--card);border-bottom:1px solid var(--line)}
+.mast .kick{color:var(--muted);letter-spacing:.24em}
+.logo{display:inline-block;margin:4px 0 8px;font-family:var(--title);font-weight:800;font-size:clamp(46px,8vw,78px);
+  line-height:1;letter-spacing:-.025em;text-decoration:none;font-variation-settings:"opsz" 144}
+.logo span{font-family:var(--head);font-weight:700;font-size:.42em;vertical-align:.62em;margin-left:.18em;
+  background:var(--accent);color:var(--accent-ink);padding:.1em .32em;border-radius:.28em;letter-spacing:0}
+.tagline{font-family:var(--title);font-style:italic;font-size:17px;color:var(--muted)}
+.rule{width:64px;height:3px;background:var(--accent);border-radius:3px;margin:16px auto 0}
+/* Menu des thèmes */
+.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 90%,transparent);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top nav{display:flex;justify-content:center;gap:4px;padding:10px 0;overflow-x:auto;scrollbar-width:none}
+@media (max-width:820px){ .top nav{justify-content:flex-start} }
+.top nav a{flex:none;text-decoration:none;font-size:13px;font-weight:500;padding:6px 11px;border-radius:8px;color:var(--muted)}
+.top nav a:hover{background:var(--card);color:var(--ink)}
+.top nav a.btn{background:var(--ink);color:var(--bg);font-weight:600}
+
+/* Titre du jour */
+.hero{padding:34px 0 10px;text-align:center}
+.hero .kick{color:var(--accent)}
+.hero h1{font-family:var(--head);font-weight:700;font-size:clamp(26px,4vw,40px);line-height:1.15;
+  letter-spacing:-.02em;margin:10px auto 0;max-width:900px}
+.hero .meta{margin-top:12px;color:var(--muted);font-size:14px}
+.hero .meta a{color:var(--accent);text-decoration:none}
+
+/* En-têtes de bloc */
+.blk{margin-top:38px}
+.blk-h{display:flex;align-items:center;justify-content:space-between;margin:0 0 14px}
+.blk-h h2{font-family:var(--head);font-size:24px;margin:0;letter-spacing:-.01em;display:flex;align-items:center}
+.blk-h .kick{color:var(--muted)}
+
+/* L'essentiel : liste à filets */
+.ess{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.ess li{display:flex;gap:14px;align-items:baseline;padding:12px 14px;border-bottom:1px solid var(--line);
+  border-left:3px solid var(--accent);background:var(--card)}
+.ess li b{font-family:var(--mono);color:var(--accent);font-size:13px}
+
+/* À la une : grands encadrés colorés */
+.une-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:720px){ .une-grid{grid-template-columns:1fr} }
+.une{box-shadow:0 12px 30px -12px var(--g1);position:relative;border-radius:18px;padding:26px 26px 22px;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,var(--g1),var(--g2));display:flex;flex-direction:column;min-height:240px}
+.une::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;
+  background:rgba(255,255,255,.08)}
+.une .kick{color:rgba(255,255,255,.85)}
+.une h3{font-family:var(--head);font-size:clamp(20px,2.4vw,26px);line-height:1.2;margin:12px 0 10px;letter-spacing:-.01em}
+.une h3 a{text-decoration:none}
+.une h3 a:hover{text-decoration:underline}
+.une p{margin:0 0 12px;color:rgba(255,255,255,.88);font-size:15px}
+.une .why{font-size:14px;background:rgba(0,0,0,.2);border-radius:10px;padding:10px 12px}
+.une .src{margin-top:auto;padding-top:12px;font-family:var(--mono);font-size:12px}
+.une .src a{color:#fff;text-decoration:none;font-weight:600}
+.une-grid .une:first-child:nth-last-child(odd){grid-column:1/-1}
+.une-grid .une:first-child:nth-last-child(odd) h3{font-size:clamp(22px,3vw,30px)}
+
+/* Sections : grille de cartes */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}
+.card{box-shadow:0 1px 2px rgba(20,26,46,.04);background:var(--card);border:1px solid var(--line);border-left:3px solid var(--c);border-radius:12px;
+  padding:18px 20px;display:flex;flex-direction:column;transition:transform .15s ease,border-color .15s ease}
+.card:hover{transform:translateY(-2px);border-color:var(--c);box-shadow:0 10px 24px rgba(20,26,46,.08)}
+.card .kick{color:var(--c)}
+.card h3{font-family:var(--head);font-size:19px;line-height:1.25;margin:8px 0 8px}
+.card h3 a{text-decoration:none}
+.card h3 a:hover{color:var(--c)}
+.card p{margin:0 0 10px;font-size:15px}
+.card .why{font-size:14px;color:var(--muted);background:var(--card2);border-radius:8px;padding:9px 11px}
+.card .why b,.une .why b{color:inherit;font-weight:700}
+.card .src{margin-top:auto;padding-top:8px;font-family:var(--mono);font-size:11.5px;color:var(--muted)}
+.card .src a{color:var(--c);text-decoration:none}
+.card .lvl{margin-left:auto;color:var(--c);font-size:15px;line-height:1}
+
+/* Archives */
+.arch{list-style:none;padding:0;margin:26px 0;display:grid;gap:12px}
+.arch a{display:grid;grid-template-columns:200px 1fr auto;gap:16px;padding:18px 20px;text-decoration:none;
+  align-items:baseline;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px}
+.arch a:hover{border-color:var(--accent)}
+.arch .d{font-family:var(--mono);color:var(--accent);font-size:12px;text-transform:uppercase}
+.arch .t{font-family:var(--head);font-size:19px;line-height:1.3}
+.arch .n{font-family:var(--mono);font-size:12px;color:var(--muted);white-space:nowrap}
+@media (max-width:640px){ .arch a{grid-template-columns:1fr} }
+
+
+/* Icônes & logos */
+.ico{width:20px;height:20px;flex:none}
+.blk-h h2 .ico{width:26px;height:26px;color:var(--c,var(--accent));margin-right:10px;padding:4px;
+  background:color-mix(in srgb,var(--c,var(--accent)) 12%,transparent);border-radius:8px;box-sizing:content-box}
+.top nav a .ico{width:15px;height:15px;vertical-align:-3px;margin-right:5px}
+.une .big{position:absolute;right:18px;top:18px;width:84px;height:84px;color:rgba(255,255,255,.22);stroke-width:1.5}
+.une h3{padding-right:90px}
+.who{display:flex;align-items:center;gap:10px;min-width:0}
+.logo-src{width:28px;height:28px;border-radius:8px;background:#fff;padding:3px;flex:none;
+  box-shadow:0 0 0 1px var(--line)}
+.une .logo-src{box-shadow:none}
+.who .kick{overflow:hidden;text-overflow:ellipsis}
+footer{margin:56px 0 0;padding:24px 0 44px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+footer a{color:var(--accent)}
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap">
+  <a class="logo" href="../index.html">Le Brief<span>IA</span></a>
+  <div class="tagline">L'actualité de l'IA en 5 minutes, chaque matin</div>
+  <div class="rule"></div>
+</div></header>
+<div class="top"><div class="wrap"><nav><a href="#modeles-produits"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v2M15 3v2M9 19v2M15 19v2M3 9h2M3 15h2M19 9h2M19 15h2"/><rect x="5" y="5" width="14" height="14" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg>Modèles &amp; produits</a><a href="#recherche-science"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7 15h10"/></svg>Recherche &amp; science</a><a href="#business-marche"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/><path d="M15 7h5v5"/></svg>Business &amp; marché</a><a href="#regulation-societe"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14"/><path d="M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/></svg>Régulation &amp; société</a><a class="btn" href="../archives/index.html">Archives</a></nav></div></div>
+<main class="wrap">
+<div class="hero">
+  <div class="kick"><span class="dot"></span>Édition n°9 · Samedi 19 décembre 2026</div>
+  <h1>Quatre États américains attaquent les grands labos d&#x27;IA en justice, Google lance Gemini Helium et OpenAI ajoute la vidéo en direct à ChatGPT</h1>
+  <div class="meta">11 sujets · <a href="../archives/index.html">toutes les éditions →</a></div>
+</div>
+<section class="blk"><div class="blk-h"><h2><span class="dot"></span>L'essentiel</h2><span class="kick">3 points</span></div><ol class="ess"><li><b>01</b><span>Quatre procureurs généraux d&#x27;États américains poursuivent OpenAI, Anthropic, Google, Meta et d&#x27;autres pour exiger une évaluation indépendante des modèles avant leur sortie.</span></li><li><b>02</b><span>Google rend Gemini Helium disponible et OpenAI lance GPT-Live-1.2, avec vidéo et partage d&#x27;écran en temps réel dans ChatGPT.</span></li><li><b>03</b><span>Micron annonce un trimestre record (63,6 Md$) et prévoit 68 Md$ pour le suivant, signe que la demande de mémoire pour l&#x27;IA reste très forte.</span></li></ol></section>
+<section class="blk"><div class="blk-h"><h2><span class="dot"></span>À la une</h2><span class="kick">3 sujets</span></div><div class="une-grid"><article class="une t-modeles-produits">
+  <svg class="big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v2M15 3v2M9 19v2M15 19v2M3 9h2M3 15h2M19 9h2M19 15h2"/><rect x="5" y="5" width="14" height="14" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg>
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=google.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Modèles &amp; produits / Unite.AI (changelog Google du 18 décembre)</div></div>
+  <h3><a href="https://www.unite.ai/google-releases-gemini-helium-for-high-volume-ai-workloads/" target="_blank" rel="noopener">Google rend Gemini Helium disponible pour les tâches d&#x27;agents et de code à gros volume</a></h3>
+  <p>Gemini Helium succède à Gemini 4 Hydrogen, au même prix : 1,50 $ par million de jetons en entrée et 7,50 $ en sortie. Il propose une fenêtre d&#x27;un million de jetons et cinq niveaux de réflexion. Google annonce un coût par tâche de code inférieur de 20 à 30 % ; ces chiffres viennent de Google et aucun test indépendant n&#x27;est cité.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> La bataille se joue désormais sur le coût par tâche des agents plutôt que sur la seule performance brute.</p>
+  <div class="src"><a href="https://www.unite.ai/google-releases-gemini-helium-for-high-volume-ai-workloads/" target="_blank" rel="noopener">Lire la source →</a></div>
+</article><article class="une t-business-marche">
+  <svg class="big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/><path d="M15 7h5v5"/></svg>
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=micron.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Business &amp; marché / CNBC</div></div>
+  <h3><a href="https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html" target="_blank" rel="noopener">Micron : trimestre record à 63,6 Md$ et prévision de 68 Md$</a></h3>
+  <p>Le fabricant de mémoire a plus que quadruplé son chiffre d&#x27;affaires sur un an, avec une marge brute de 86,7 %. Il relève de 36 Md$ son programme de rachats d&#x27;actions et dit voir une offre tendue en 2027 et 2028. Il investit aussi dans de nouvelles usines américaines, dont une de 25 Md$ pour le conditionnement de mémoire HBM.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> La mémoire à haute bande passante est devenue un goulot d&#x27;étranglement et une rente pour l&#x27;infrastructure de l&#x27;IA.</p>
+  <div class="src"><a href="https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html" target="_blank" rel="noopener">Lire la source →</a></div>
+</article><article class="une t-regulation-societe">
+  <svg class="big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14"/><path d="M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/></svg>
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=techcrunch.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Régulation &amp; société / TechCrunch</div></div>
+  <h3><a href="https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/" target="_blank" rel="noopener">Quatre États américains attaquent en justice les grands laboratoires d&#x27;IA</a></h3>
+  <p>Les procureurs généraux de Rhode Island, du Kentucky, du Nouveau-Mexique et du New Hampshire ont saisi la justice fédérale le 16 décembre. Parmi les défendeurs : Alphabet, OpenAI, Anthropic, Meta, SpaceX, Alibaba, DeepSeek, Moonshot AI et Z.ai. Ils demandent des évaluateurs de sécurité indépendants, la déclaration des incidents et au moins 10 % de la puissance de calcul consacrée à la sécurité. Anthropic approuve l&#x27;évaluation indépendante mais conteste les accusations.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Faute de loi fédérale, les États s&#x27;appuient sur le droit existant (nuisance publique, négligence) pour encadrer l&#x27;IA de pointe.</p>
+  <div class="src"><a href="https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/" target="_blank" rel="noopener">Lire la source →</a></div>
+</article></div></section>
+<section class="blk t-modeles-produits" id="modeles-produits"><div class="blk-h"><h2><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v2M15 3v2M9 19v2M15 19v2M3 9h2M3 15h2M19 9h2M19 15h2"/><rect x="5" y="5" width="14" height="14" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg>Modèles &amp; produits</h2><span class="kick">4 sujets</span></div><div class="grid"><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=openai.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">TechCrunch</div><span class="lvl" title="Sujet important">★</span></div>
+  <h3><a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/" target="_blank" rel="noopener">ChatGPT gagne la vidéo en direct et le partage d&#x27;écran avec GPT-Live-1.2</a></h3>
+  <p>En mode vocal, on peut pointer la caméra du téléphone ou partager son écran pour obtenir des réponses sur ce qui est vu. GPT-Live-1.2 devient le modèle vocal par défaut des offres payantes ; les offres Free et Go reçoivent la variante GPT-Live-1.2-Quip. Une API pour les développeurs et 15 nouvelles voix sont aussi lancées.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> L&#x27;assistant passe de la conversation vocale à la perception continue du monde réel, ce qui rapproche les offres des concurrents.</p>
+  <div class="src"><a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/" target="_blank" rel="noopener">Lire la source →</a></div>
+</article><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=thinkingmachines.ai&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">The Next Web</div><span class="lvl" title="Sujet important">★</span></div>
+  <h3><a href="https://thenextweb.com/news/inkling-interaction-thinking-machines-real-time-ai" target="_blank" rel="noopener">Thinking Machines ouvre en préversion gratuite Inkling Interaction, un modèle temps réel</a></h3>
+  <p>Le laboratoire de Mira Murati propose aux utilisateurs américains majeurs un modèle qui écoute, regarde la vidéo et parle tout en lançant des outils en arrière-plan. Il compte environ 410 Md de paramètres au total, dont 11,6 Md actifs. Les sessions durent six minutes au plus, et l&#x27;accès par API reste limité à quelques partenaires.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Les modèles « toujours à l&#x27;écoute » qui agissent en parallèle de la conversation deviennent un terrain de compétition à part entière.</p>
+  <div class="src"><a href="https://thenextweb.com/news/inkling-interaction-thinking-machines-real-time-ai" target="_blank" rel="noopener">Lire la source →</a></div>
+</article><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=mistral.ai&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">AI Affairs</div><span class="lvl" title="Sujet important">★</span></div>
+  <h3><a href="https://www.aiaffairs.com/technology/mistral-nano-flash-5-open-weight-chinese-models/" target="_blank" rel="noopener">Mistral publie deux modèles téléchargeables, Nano et Flash 5</a></h3>
+  <p>Les deux modèles gèrent texte et images et peuvent être exécutés sur le matériel de l&#x27;entreprise. Nano tourne sur un seul GPU Nvidia H100. Selon Mistral, Nano devance un modèle d&#x27;Alibaba et Flash 5 arrive juste derrière un modèle de DeepSeek. Certains usages commerciaux demandent une licence séparée. Source secondaire uniquement, résultats annoncés par l&#x27;éditeur.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> L&#x27;Europe cherche à rester présente sur les modèles ouverts, face à une concurrence chinoise très active.</p>
+  <div class="src"><a href="https://www.aiaffairs.com/technology/mistral-nano-flash-5-open-weight-chinese-models/" target="_blank" rel="noopener">Lire la source →</a></div>
+</article></div></section>
+<section class="blk t-recherche-science" id="recherche-science"><div class="blk-h"><h2><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7 15h10"/></svg>Recherche &amp; science</h2><span class="kick">1 sujet</span></div><div class="grid"><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=anthropic.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Engadget</div><span class="lvl" title="Sujet important">★</span></div>
+  <h3><a href="https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/" target="_blank" rel="noopener">Anthropic finance jusqu&#x27;à 100 M$ de tests d&#x27;idées de biologie générées par Claude</a></h3>
+  <p>Des milliers d&#x27;agents ont exploité des données publiques de génomes et de structures de protéines. Anthropic publie des centaines de conjectures et affirme avoir des indices préliminaires pour quatre d&#x27;entre elles. Les chercheurs retenus recevront des subventions et des crédits Claude ; les candidatures ouvrent début janvier.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Reste à prouver que ces hypothèses résistent à l&#x27;expérience : la validation incombe à des laboratoires extérieurs.</p>
+  <div class="src"><a href="https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/" target="_blank" rel="noopener">Lire la source →</a></div>
+</article></div></section>
+<section class="blk t-business-marche" id="business-marche"><div class="blk-h"><h2><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/><path d="M15 7h5v5"/></svg>Business &amp; marché</h2><span class="kick">4 sujets</span></div><div class="grid"><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=morganstanley.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Unite.AI</div><span class="lvl" title="Sujet important">★</span></div>
+  <h3><a href="https://www.unite.ai/morgan-stanley-brings-claude-agents-to-finance-and-fund-administration/" target="_blank" rel="noopener">Morgan Stanley déploie des agents Claude pour sa comptabilité et l&#x27;administration de fonds</a></h3>
+  <p>Selon Anthropic, un agent a traité 18 000 écarts comptables dès son premier mois de production. La filiale d&#x27;administration de fonds, qui sert plus de 350 hedge funds, intègre aussi des agents dans ses rapprochements et ses calculs de valeur liquidative. Des professionnels restent responsables du contrôle.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Les agents entrent dans des fonctions financières réglementées, avec des gains mesurables annoncés par le fournisseur.</p>
+  <div class="src"><a href="https://www.unite.ai/morgan-stanley-brings-claude-agents-to-finance-and-fund-administration/" target="_blank" rel="noopener">Lire la source →</a></div>
+</article><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=anthropic.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Business Standard (d&#x27;après Bloomberg)</div><span class="lvl" title="Sujet important">★</span></div>
+  <h3><a href="https://www.business-standard.com/companies/news/anthropic-in-talks-for-17bn-financing-to-purchase-nvidia-ai-chips-126121601675_1.html" target="_blank" rel="noopener">Anthropic négocierait environ 17 Md$ de financement pour acheter des puces Nvidia (information de presse)</a></h3>
+  <p>Selon Bloomberg, relayé par plusieurs médias, les discussions seraient à un stade précoce, avec Goldman Sachs, Apollo et Blackstone pour organiser l&#x27;opération. Nvidia garantirait jusqu&#x27;à 25 % de ce type d&#x27;accords. Rien n&#x27;est confirmé officiellement et les termes peuvent changer.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Des critiques y voient un financement circulaire, où le vendeur de puces soutient ses propres clients.</p>
+  <div class="src"><a href="https://www.business-standard.com/companies/news/anthropic-in-talks-for-17bn-financing-to-purchase-nvidia-ai-chips-126121601675_1.html" target="_blank" rel="noopener">Lire la source →</a></div>
+</article><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=microsoft.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">AI Affairs</div></div>
+  <h3><a href="https://www.aiaffairs.com/markets/microsoft-copilot-paid-seat-growth-slows/" target="_blank" rel="noopener">Microsoft ne publie plus le nombre de licences Copilot payantes</a></h3>
+  <p>Microsoft met en avant plus de 80 millions d&#x27;utilisateurs commerciaux hebdomadaires de Copilot à la mi-décembre, comptes gratuits inclus. Selon Crypto Briefing, repris par AI Affairs, on comptait environ 38 millions de licences payantes fin septembre, avec une croissance en ralentissement.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Changer d&#x27;indicateur peut masquer un ralentissement de l&#x27;adoption payante, même si le chiffre exact n&#x27;est plus public.</p>
+  <div class="src"><a href="https://www.aiaffairs.com/markets/microsoft-copilot-paid-seat-growth-slows/" target="_blank" rel="noopener">Lire la source →</a></div>
+</article></div></section>
+<section class="blk t-regulation-societe" id="regulation-societe"><div class="blk-h"><h2><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14"/><path d="M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/></svg>Régulation &amp; société</h2><span class="kick">2 sujets</span></div><div class="grid"><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=nvidia.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">CNBC</div><span class="lvl" title="Sujet important">★</span></div>
+  <h3><a href="https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html" target="_blank" rel="noopener">Nvidia impose de nouveaux contrôles aux fournisseurs de cloud qui louent ses puces</a></h3>
+  <p>Les « neoclouds » doivent signaler à Nvidia les violations connues ou suspectées des contrôles à l&#x27;export, vérifier les clients de leurs clients et conserver les preuves. Cela fait suite aux règles américaines du 19 novembre limitant l&#x27;accès à distance des entreprises chinoises. Des revendeurs prévoient des retards de livraison.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Nvidia, mis sous pression par le Congrès, reporte une partie de la surveillance sur sa chaîne de revente.</p>
+  <div class="src"><a href="https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html" target="_blank" rel="noopener">Lire la source →</a></div>
+</article></div></section>
+<footer>
+  Revue générée automatiquement chaque matin par un agent Claude Code.
+  Les résumés sont des reformulations ; lisez les sources pour le détail.<br>
+  <a href="../archives/index.html">Toutes les éditions</a>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-19",
+  "titre": "Quatre États américains attaquent les grands labos d'IA en justice, Google lance Gemini Helium et OpenAI ajoute la vidéo en direct à ChatGPT",
+  "essentiel": [
+    "Quatre procureurs généraux d'États américains poursuivent OpenAI, Anthropic, Google, Meta et d'autres pour exiger une évaluation indépendante des modèles avant leur sortie.",
+    "Google rend Gemini Helium disponible et OpenAI lance GPT-Live-1.2, avec vidéo et partage d'écran en temps réel dans ChatGPT.",
+    "Micron annonce un trimestre record (63,6 Md$) et prévoit 68 Md$ pour le suivant, signe que la demande de mémoire pour l'IA reste très forte."
+  ],
+  "sections": [
+    {
+      "theme": "Modèles & produits",
+      "articles": [
+        {
+          "titre": "Google rend Gemini Helium disponible pour les tâches d'agents et de code à gros volume",
+          "resume": "Gemini Helium succède à Gemini 4 Hydrogen, au même prix : 1,50 $ par million de jetons en entrée et 7,50 $ en sortie. Il propose une fenêtre d'un million de jetons et cinq niveaux de réflexion. Google annonce un coût par tâche de code inférieur de 20 à 30 % ; ces chiffres viennent de Google et aucun test indépendant n'est cité.",
+          "pourquoi": "La bataille se joue désormais sur le coût par tâche des agents plutôt que sur la seule performance brute.",
+          "source": "Unite.AI (changelog Google du 18 décembre)",
+          "url": "https://www.unite.ai/google-releases-gemini-helium-for-high-volume-ai-workloads/",
+          "logo": "google.com",
+          "importance": 3
+        },
+        {
+          "titre": "ChatGPT gagne la vidéo en direct et le partage d'écran avec GPT-Live-1.2",
+          "resume": "En mode vocal, on peut pointer la caméra du téléphone ou partager son écran pour obtenir des réponses sur ce qui est vu. GPT-Live-1.2 devient le modèle vocal par défaut des offres payantes ; les offres Free et Go reçoivent la variante GPT-Live-1.2-Quip. Une API pour les développeurs et 15 nouvelles voix sont aussi lancées.",
+          "pourquoi": "L'assistant passe de la conversation vocale à la perception continue du monde réel, ce qui rapproche les offres des concurrents.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "logo": "openai.com",
+          "importance": 2
+        },
+        {
+          "titre": "Thinking Machines ouvre en préversion gratuite Inkling Interaction, un modèle temps réel",
+          "resume": "Le laboratoire de Mira Murati propose aux utilisateurs américains majeurs un modèle qui écoute, regarde la vidéo et parle tout en lançant des outils en arrière-plan. Il compte environ 410 Md de paramètres au total, dont 11,6 Md actifs. Les sessions durent six minutes au plus, et l'accès par API reste limité à quelques partenaires.",
+          "pourquoi": "Les modèles « toujours à l'écoute » qui agissent en parallèle de la conversation deviennent un terrain de compétition à part entière.",
+          "source": "The Next Web",
+          "url": "https://thenextweb.com/news/inkling-interaction-thinking-machines-real-time-ai",
+          "logo": "thinkingmachines.ai",
+          "importance": 2
+        },
+        {
+          "titre": "Mistral publie deux modèles téléchargeables, Nano et Flash 5",
+          "resume": "Les deux modèles gèrent texte et images et peuvent être exécutés sur le matériel de l'entreprise. Nano tourne sur un seul GPU Nvidia H100. Selon Mistral, Nano devance un modèle d'Alibaba et Flash 5 arrive juste derrière un modèle de DeepSeek. Certains usages commerciaux demandent une licence séparée. Source secondaire uniquement, résultats annoncés par l'éditeur.",
+          "pourquoi": "L'Europe cherche à rester présente sur les modèles ouverts, face à une concurrence chinoise très active.",
+          "source": "AI Affairs",
+          "url": "https://www.aiaffairs.com/technology/mistral-nano-flash-5-open-weight-chinese-models/",
+          "logo": "mistral.ai",
+          "importance": 2
+        }
+      ]
+    },
+    {
+      "theme": "Recherche & science",
+      "articles": [
+        {
+          "titre": "Anthropic finance jusqu'à 100 M$ de tests d'idées de biologie générées par Claude",
+          "resume": "Des milliers d'agents ont exploité des données publiques de génomes et de structures de protéines. Anthropic publie des centaines de conjectures et affirme avoir des indices préliminaires pour quatre d'entre elles. Les chercheurs retenus recevront des subventions et des crédits Claude ; les candidatures ouvrent début janvier.",
+          "pourquoi": "Reste à prouver que ces hypothèses résistent à l'expérience : la validation incombe à des laboratoires extérieurs.",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/",
+          "logo": "anthropic.com",
+          "importance": 2
+        }
+      ]
+    },
+    {
+      "theme": "Business & marché",
+      "articles": [
+        {
+          "titre": "Micron : trimestre record à 63,6 Md$ et prévision de 68 Md$",
+          "resume": "Le fabricant de mémoire a plus que quadruplé son chiffre d'affaires sur un an, avec une marge brute de 86,7 %. Il relève de 36 Md$ son programme de rachats d'actions et dit voir une offre tendue en 2027 et 2028. Il investit aussi dans de nouvelles usines américaines, dont une de 25 Md$ pour le conditionnement de mémoire HBM.",
+          "pourquoi": "La mémoire à haute bande passante est devenue un goulot d'étranglement et une rente pour l'infrastructure de l'IA.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+          "logo": "micron.com",
+          "importance": 3
+        },
+        {
+          "titre": "Morgan Stanley déploie des agents Claude pour sa comptabilité et l'administration de fonds",
+          "resume": "Selon Anthropic, un agent a traité 18 000 écarts comptables dès son premier mois de production. La filiale d'administration de fonds, qui sert plus de 350 hedge funds, intègre aussi des agents dans ses rapprochements et ses calculs de valeur liquidative. Des professionnels restent responsables du contrôle.",
+          "pourquoi": "Les agents entrent dans des fonctions financières réglementées, avec des gains mesurables annoncés par le fournisseur.",
+          "source": "Unite.AI",
+          "url": "https://www.unite.ai/morgan-stanley-brings-claude-agents-to-finance-and-fund-administration/",
+          "logo": "morganstanley.com",
+          "importance": 2
+        },
+        {
+          "titre": "Anthropic négocierait environ 17 Md$ de financement pour acheter des puces Nvidia (information de presse)",
+          "resume": "Selon Bloomberg, relayé par plusieurs médias, les discussions seraient à un stade précoce, avec Goldman Sachs, Apollo et Blackstone pour organiser l'opération. Nvidia garantirait jusqu'à 25 % de ce type d'accords. Rien n'est confirmé officiellement et les termes peuvent changer.",
+          "pourquoi": "Des critiques y voient un financement circulaire, où le vendeur de puces soutient ses propres clients.",
+          "source": "Business Standard (d'après Bloomberg)",
+          "url": "https://www.business-standard.com/companies/news/anthropic-in-talks-for-17bn-financing-to-purchase-nvidia-ai-chips-126121601675_1.html",
+          "logo": "anthropic.com",
+          "importance": 2
+        },
+        {
+          "titre": "Microsoft ne publie plus le nombre de licences Copilot payantes",
+          "resume": "Microsoft met en avant plus de 80 millions d'utilisateurs commerciaux hebdomadaires de Copilot à la mi-décembre, comptes gratuits inclus. Selon Crypto Briefing, repris par AI Affairs, on comptait environ 38 millions de licences payantes fin septembre, avec une croissance en ralentissement.",
+          "pourquoi": "Changer d'indicateur peut masquer un ralentissement de l'adoption payante, même si le chiffre exact n'est plus public.",
+          "source": "AI Affairs",
+          "url": "https://www.aiaffairs.com/markets/microsoft-copilot-paid-seat-growth-slows/",
+          "logo": "microsoft.com",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Régulation & société",
+      "articles": [
+        {
+          "titre": "Quatre États américains attaquent en justice les grands laboratoires d'IA",
+          "resume": "Les procureurs généraux de Rhode Island, du Kentucky, du Nouveau-Mexique et du New Hampshire ont saisi la justice fédérale le 16 décembre. Parmi les défendeurs : Alphabet, OpenAI, Anthropic, Meta, SpaceX, Alibaba, DeepSeek, Moonshot AI et Z.ai. Ils demandent des évaluateurs de sécurité indépendants, la déclaration des incidents et au moins 10 % de la puissance de calcul consacrée à la sécurité. Anthropic approuve l'évaluation indépendante mais conteste les accusations.",
+          "pourquoi": "Faute de loi fédérale, les États s'appuient sur le droit existant (nuisance publique, négligence) pour encadrer l'IA de pointe.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "logo": "techcrunch.com",
+          "importance": 3
+        },
+        {
+          "titre": "Nvidia impose de nouveaux contrôles aux fournisseurs de cloud qui louent ses puces",
+          "resume": "Les « neoclouds » doivent signaler à Nvidia les violations connues ou suspectées des contrôles à l'export, vérifier les clients de leurs clients et conserver les preuves. Cela fait suite aux règles américaines du 19 novembre limitant l'accès à distance des entreprises chinoises. Des revendeurs prévoient des retards de livraison.",
+          "pourquoi": "Nvidia, mis sous pression par le Congrès, reporte une partie de la surveillance sur sa chaîne de revente.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+          "logo": "nvidia.com",
+          "importance": 2
+        }
+      ]
+    }
+  ]
+}
