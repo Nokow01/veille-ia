@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-20",
+  "titre": "Meta publie un modèle ouvert de 30 Md de paramètres, Anthropic dévoile Rattle et Taïwan enquête sur la contrebande de puces",
+  "essentiel": [
+    "Meta sort Muse Glimmer 1.5, un modèle ouvert de 30 Md de paramètres pensé pour les ordinateurs grand public, et Anthropic publie Rattle, un langage qui vérifie des preuves pendant la compilation de code généré par IA.",
+    "Après l'ajout de 10 entités taïwanaises à la liste noire américaine, Taïwan ouvre une enquête sur la contrebande de puces IA vers la Chine, tandis que Wang Yi réclame des garde-fous mondiaux à Shanghai.",
+    "Alibaba franchit 30 Md de RMB de revenus récurrents sur ses modèles et le Pew Research Center mesure une défiance croissante des Américains envers l'IA."
+  ],
+  "sections": [
+    {
+      "theme": "Modèles & produits",
+      "articles": [
+        {
+          "titre": "Meta publie Muse Glimmer 1.5, un modèle ouvert de 30 milliards de paramètres",
+          "resume": "Le modèle est conçu pour tourner sur des ordinateurs grand public et existe en trois versions, dont deux compressées (quantifiées). Meta fournit aussi des outils ouverts pour l'exécuter. Selon l'éditeur, il devance quatre modèles de taille comparable sur 17 des 18 tests ; ces résultats n'ont pas été vérifiés de façon indépendante.",
+          "pourquoi": "Un modèle ouvert de cette taille, exécutable en local, durcit la concurrence sur les modèles légers face aux laboratoires chinois et à Mistral.",
+          "source": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/18/google-openai-and-meta-release-new-ai-models",
+          "logo": "meta.com",
+          "importance": 3
+        },
+        {
+          "titre": "Anthropic publie Rattle, un langage qui vérifie des preuves lors de la compilation",
+          "resume": "Rattle, un langage proche de Rust, vérifie des contrats de fonctions avant de produire l'exécutable : si une preuve échoue, la compilation s'arrête. Sur un test préliminaire, une version vérifiée de zlib décompresse environ 1,5 fois plus vite que libdeflate, mais sans plusieurs fonctions de base. Anthropic déconseille tout usage en production et ne maintient pas le projet.",
+          "pourquoi": "Vérifier formellement le code écrit par des IA est une piste pour limiter les erreurs silencieuses, même si le projet reste ici au stade de la recherche.",
+          "source": "The New Stack",
+          "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
+          "logo": "anthropic.com",
+          "importance": 2
+        },
+        {
+          "titre": "Robinhood : le plugin Grok Bot peut passer des ordres sans validation manuelle",
+          "resume": "Ajouté le 17 décembre, le plugin permet d'exécuter certaines transactions sans approbation à chaque ordre, si le client l'a choisi. Les ordres passent par un compte de trading agentique séparé. Plus de 250 000 clients en ont ouvert un depuis mai. ChatGPT et Muse exigent encore une validation humaine. Robinhood avertit que les fonds de ce compte peuvent être perdus en totalité.",
+          "pourquoi": "Les agents autonomes touchent désormais à de l'argent réel, avec un risque d'erreur d'interprétation assumé par l'entreprise.",
+          "source": "TeslaNorth",
+          "url": "https://teslanorth.com/2026/12/19/robinhood-grok-bot-trade-approvals/",
+          "logo": "robinhood.com",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Recherche & science",
+      "articles": [
+        {
+          "titre": "OpenAI : ses modèles écrivent un noyau d'inférence pour une puce Etched absente de leur entraînement",
+          "resume": "À partir de la seule documentation, les modèles ont produit en 28 heures un noyau pour Kimi-K3 qui atteint 97 % du plafond de performance estimé. Après 30 heures d'optimisation sur une implémentation existante, le débit de prefill par puce progresse de 14 %. Ces résultats sont ceux d'OpenAI, sans reproduction indépendante.",
+          "pourquoi": "Des modèles capables d'optimiser du code pour du matériel inconnu pourraient accélérer l'arrivée de puces alternatives à celles de Nvidia.",
+          "source": "AI Affairs (d'après OpenAI)",
+          "url": "https://www.aiaffairs.com/technology/openai-etched-inference-kernel-28-hours/",
+          "logo": "openai.com",
+          "importance": 2
+        },
+        {
+          "titre": "DeepSeek publie en open source 3FS vnext, son système de stockage pour l'IA",
+          "resume": "Le code est sous licence MIT et ajoute un codage par effacement et un client de cache direct. DeepSeek affirme que ses clusters servent plus de 100 000 milliards de tokens par jour. Sur un cluster de 300 nœuds, la lecture atteint en moyenne 6,3 TiB/s. Chiffres annoncés par l'éditeur, relayés par un média secondaire.",
+          "pourquoi": "Le stockage du cache est un maillon coûteux de l'inférence à grande échelle, et DeepSeek en partage ici la conception.",
+          "source": "AI Affairs (d'après Pandaily)",
+          "url": "https://www.aiaffairs.com/technology/deepseek-3fs-vnext-open-source-storage/",
+          "logo": "deepseek.com",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Business & marché",
+      "articles": [
+        {
+          "titre": "Alibaba : les revenus récurrents de ses modèles dépassent 30 Md de RMB",
+          "resume": "L'ARR du service de modèles est passé de 8 Md de RMB en mai à 16 Md en août, puis plus de 30 Md en décembre, avec trois mois d'avance sur l'objectif. Il provient surtout d'entreprises payant des appels d'API. Le modèle vidéo HappyWan, lancé récemment, a vu son revenu quotidien croître de 250 % en une semaine.",
+          "pourquoi": "La monétisation des modèles chinois s'accélère, ce qui renforce la pression sur les offres occidentales.",
+          "source": "AI Affairs (d'après WallStreetCN)",
+          "url": "https://www.aiaffairs.com/markets/alibaba-ai-model-arr-rmb-30-billion-target/",
+          "logo": "alibabacloud.com",
+          "importance": 2
+        }
+      ]
+    },
+    {
+      "theme": "Régulation & société",
+      "articles": [
+        {
+          "titre": "Taïwan enquête sur des sociétés placées sur la liste noire américaine pour contrebande de puces IA",
+          "resume": "Le ministère de l'Économie examinera des sociétés visées vendredi par Washington, qui a ajouté 10 entités et deux personnes taïwanaises à son Entity List. Flying Tiger et Long Wins sont soupçonnées ; des cadres des deux sociétés ont déjà été inculpés avec un responsable de Nvidia. Foxconn a aussi licencié des employés d'une filiale, Ingrasys, après une visite de la police.",
+          "pourquoi": "Les contrôles à l'export se déplacent vers les intermédiaires asiatiques, au cœur du dispositif de contournement.",
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-investigate-u-blacklisted-firms-112933298.html",
+          "logo": "nvidia.com",
+          "importance": 3
+        },
+        {
+          "titre": "Trump affirme que les puces taïwanaises sont « made in China »",
+          "resume": "Interrogé vendredi sur les contrôles à l'export, il a déclaré que les puces sont fabriquées à Taïwan, « à vrai dire » en Chine. Ses propos interviennent alors que le secrétaire au Commerce Howard Lutnick est critiqué par des parlementaires sur la lutte contre la contrebande de puces Nvidia.",
+          "pourquoi": "Le propos, sensible vis-à-vis de Taipei, éclaire la tension politique autour de la chaîne d'approvisionnement des puces.",
+          "source": "Hong Kong Free Press",
+          "url": "https://hongkongfp.com/2026/12/19/donald-trump-labels-taiwan-made-chips-as-made-in-china/",
+          "logo": "hongkongfp.com",
+          "importance": 1
+        },
+        {
+          "titre": "Wang Yi appelle à des garde-fous mondiaux pour l'IA lors de la réunion du WAICO à Shanghai",
+          "resume": "Le 19 décembre, le ministre chinois des Affaires étrangères a plaidé pour un cadre politique commun, des mécanismes d'alerte précoce et le maintien du contrôle humain sur la technologie. Il a dénoncé un « rideau de silicium ». Le Conseil a adopté son règlement et nommé son premier secrétaire général.",
+          "pourquoi": "Pékin cherche à installer une organisation de gouvernance de l'IA concurrente des initiatives occidentales.",
+          "source": "TAFS (d'après Anadolu et Xinhua)",
+          "url": "https://tafs.uz/en/2026/12/19/wang-yi-urges-stronger-ai-risk-controls-at-waico-council-meeting-in-shanghai",
+          "logo": "fmprc.gov.cn",
+          "importance": 2
+        },
+        {
+          "titre": "Pew : 45 % des Américains pensent que l'IA nuira à la société d'ici 20 ans",
+          "resume": "L'enquête, menée en octobre auprès de 5 273 adultes, montre une hausse de cinq points depuis février (40 %). 72 % jugent le développement trop rapide, et 62 % craignent que l'État ne régule pas assez, contre 19 % qui craignent l'inverse.",
+          "pourquoi": "La défiance du public alimente la pression politique, comme le montrent les poursuites d'États contre les grands laboratoires.",
+          "source": "Fortune (d'après Pew Research Center)",
+          "url": "https://fortune.com/2026/12/19/americans-ai-negative-pew-survey-1-trillion-investment/",
+          "logo": "pewresearch.org",
+          "importance": 2
+        },
+        {
+          "titre": "Mustafa Suleyman repousse à fin 2027 son échéance sur l'automatisation du travail de bureau",
+          "resume": "En février, le dirigeant de Microsoft AI annonçait une automatisation de l'essentiel du travail sur ordinateur sous 12 à 18 mois. Il parle maintenant de systèmes dépassant l'humain sur la plupart des tâches numériques d'ici fin 2027, « certainement » 2028, selon Business Today. Microsoft dit rester volontairement deux à trois mois derrière la frontière. Propos rapportés de seconde main.",
+          "pourquoi": "Même les promoteurs les plus pressés de l'automatisation allongent leurs calendriers, ce qui tempère les craintes sur l'emploi à court terme.",
+          "source": "L'Informatique (d'après Business Today)",
+          "url": "https://www.linformatique.org/microsoft-ai-mustafa-suleyman-parite-humaine-bureau-2027-2028",
+          "logo": "microsoft.com",
+          "importance": 1
+        }
+      ]
+    }
+  ]
+}
