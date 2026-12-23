@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-23",
+  "titre": "OpenAI détaille ses « safety cases » après l'incident Hugging Face, DeepMind dote ses agents d'un garde-fou et Mistral lance une équipe de découverte scientifique",
+  "essentiel": [
+    "OpenAI publie un cas de sécurité expurgé pour un entraînement sur un modèle inédit et impose désormais une validation préalable à toute tâche de recherche impliquant de l'inférence, appliquée par un système baptisé Control Room.",
+    "Google DeepMind déploie un agent de supervision qui valide ou bloque les actions des agents autonomes, avec presque 3 fois moins d'injections de prompt réussies dans ses tests.",
+    "Mistral crée « Mistral Discovery », une équipe scientifique adossée au CNRS, à Inria et au CERN ; la Commission européenne va examiner le rachat de Hugging Face par Nvidia (12,9 Md$)."
+  ],
+  "sections": [
+    {
+      "theme": "Modèles & produits",
+      "articles": [
+        {
+          "titre": "Google DeepMind déploie un agent de supervision qui contrôle les actions des IA autonomes",
+          "resume": "Le système combine des règles déterministes et un modèle de langage sollicité seulement pour les cas ambigus, et examine les actions sur l'ensemble d'un scénario en plusieurs étapes. Selon DeepMind, il réduit de près de 3 fois les injections de prompt réussies face aux protections existantes (agent sous Gemini 3.8 Flash, évaluation Gray Swan) ; environ 99 % des actions internes passent sans interruption. Premier déploiement dans le mode Auto d'Antigravity et pour l'exécution de code dans l'application Gemini.",
+          "pourquoi": "Plus les agents agissent seuls, plus un contrôle en temps réel devient la condition de leur adoption en entreprise ; ces chiffres restent ceux de Google.",
+          "source": "Google DeepMind",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "logo": "deepmind.google",
+          "importance": 3
+        },
+        {
+          "titre": "OpenAI enrichit ChatGPT pour les services financiers avec un index de recherche dédié",
+          "resume": "La mise à jour s'appuie sur GPT-6.3 Astra, qui obtient 50,9 % sur 56 tâches internes de banque d'investissement contre 46,8 % pour Claude Fable 5.2, à un coût par tâche inférieur d'environ 70 % (mesures d'OpenAI). Elle ajoute un index financier, des filtres d'entreprises, des données LSEG et Grata et des modules Excel, Word et PowerPoint. Disponible pour les institutions financières.",
+          "pourquoi": "OpenAI cible un secteur à forte valeur et à fortes exigences de conformité, où la concurrence d'Anthropic est directe.",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+          "logo": "openai.com",
+          "importance": 2
+        },
+        {
+          "titre": "Gemini Titanium, le modèle cyber de Google, comparé à GPT-6.2 Cyber",
+          "resume": "D'après The Hacker News, Google a lancé Gemini Titanium quelques jours avant les modèles d'OpenAI et d'Anthropic. Dans un comparatif publié par OpenAI (ExploitBench PLUS), il obtient une exécution de code arbitraire sur Chrome dans 63,5 % des cas, contre 82,7 % pour GPT-6.2 Cyber ; ce chiffre vient du concurrent et n'est pas vérifié de façon indépendante.",
+          "pourquoi": "Les trois grands laboratoires se disputent désormais les modèles offensifs-défensifs, un terrain à double usage où les comparaisons sont rarement neutres.",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+          "logo": "deepmind.google",
+          "importance": 2
+        },
+        {
+          "titre": "Recursive publie Flint, un petit modèle de code open source de 40 Md de paramètres",
+          "resume": "Ce modèle à experts (39,8 Md de paramètres, environ 2,5 Md actifs par token) est diffusé sous licence Apache 2.0 avec un contexte de 262 144 tokens. Son éditeur annonce 89,7 % sur SWE-bench Pro v2 et 74,2 % sur SWE-bench Verified ; ces scores sont auto-déclarés et aucune évaluation indépendante n'est publiée.",
+          "pourquoi": "Un modèle exécutable en local qui viserait le niveau des grands modèles fermés serait une avancée, mais les chiffres appellent la prudence.",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/RecursiveSI/flint",
+          "logo": "huggingface.co",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Recherche & science",
+      "articles": [
+        {
+          "titre": "Mistral crée « Mistral Discovery », une équipe dédiée à la découverte scientifique",
+          "resume": "Pensée dans l'esprit des Bell Labs, l'équipe compte une douzaine de chercheurs et s'associe au CNRS, à Inria, au CERN, à ASML et à Samsung. Mistral affirme que ses modèles Mistral 5 Flash et Nano dominent les modèles ouverts en maths et en physique ; ces résultats sont ceux de l'entreprise. Un jeu de données mathématiques ouvert est en préparation avec le CNRS et Inria.",
+          "pourquoi": "Le laboratoire français cherche à se différencier par la science plutôt que par la seule course aux modèles généralistes.",
+          "source": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-discovery/",
+          "logo": "mistral.ai",
+          "importance": 3
+        },
+        {
+          "titre": "OpenAI publie un cas de sécurité expurgé et généralise ces validations en recherche",
+          "resume": "Depuis l'incident Hugging Face, chaque tâche de recherche impliquant de l'inférence doit être couverte par un cas de sécurité approuvé, appliqué par le système Control Room, qui peut aussi couper les sorties des modèles. Un exemple expurgé concerne un entraînement par renforcement sur un modèle inédit, « Internal Model 2 ». Le billet évoque aussi une pause des expériences avec de grandes équipes d'agents.",
+          "pourquoi": "C'est un rare aperçu des mécanismes internes de contrôle d'un laboratoire de pointe, et une réponse à la pression sur la sécurité des agents.",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "logo": "openai.com",
+          "importance": 3
+        },
+        {
+          "titre": "DexWLA : un modèle pré-entraîné sur 32 000 heures de données pour la dextérité robotique",
+          "resume": "Sharpa présente un modèle vision-langage-action pour mains à plusieurs doigts. Le pré-entraînement sur vidéos humaines à la première personne apporte des gains 2,4 fois plus grands pour les mains multi-doigts que pour les pinces simples. Sur robot réel, le modèle atteint 65 % de réussite sans réglage sur 10 tâches, à 25 Hz.",
+          "pourquoi": "Les vidéos humaines pourraient devenir une source de données bon marché pour la manipulation fine, point faible de la robotique.",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.35449",
+          "logo": "sharpa.com",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Business & marché",
+      "articles": [
+        {
+          "titre": "Anthropic entre au Nasdaq-100 le jour du lancement d'Opus 5.6",
+          "resume": "Selon Yahoo Finance, Anthropic a rejoint le Nasdaq-100 lundi et son action a reculé d'environ 4 % ce jour-là, puis de près de 2 % en pré-ouverture mardi. Le média rappelle qu'Opus 5.6 est le premier modèle depuis l'interdiction faite aux chercheurs externes de s'en servir pour le pré-entraînement.",
+          "pourquoi": "Le laboratoire est désormais jugé en continu par les marchés, au rythme de ses lancements et des polémiques qui les suivent.",
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html",
+          "logo": "anthropic.com",
+          "importance": 1
+        },
+        {
+          "titre": "Bruxelles va examiner le rachat de Hugging Face par Nvidia (12,9 Md$)",
+          "resume": "L'Allemagne, l'Irlande et l'Italie n'ont pas contesté le renvoi à la Commission européenne, publié le 21 décembre. Il s'agit d'une étape de compétence, pas d'une autorisation : Nvidia doit encore notifier l'opération et ne peut la finaliser sans feu vert. Ses engagements d'ouverture de la plateforme restent volontaires.",
+          "pourquoi": "Le contrôle de la principale plateforme de modèles ouverts par le premier fabricant de puces d'IA concentre les inquiétudes de concurrence.",
+          "source": "Unite.AI",
+          "url": "https://unite.ai/nvidias-proposed-hugging-face-buyout-moves-to-eu-review",
+          "logo": "nvidia.com",
+          "importance": 2
+        }
+      ]
+    },
+    {
+      "theme": "Régulation & société",
+      "articles": [
+        {
+          "titre": "Washington : un Congrès démocrate attendu en janvier, plus favorable à un encadrement de l'IA",
+          "resume": "D'après CNBC, le nouveau Congrès sera installé en janvier 2027 ; Chuck Schumer et Elizabeth Warren soutiennent un encadrement plus strict. L'article mentionne une enquête sur Nvidia et son PDG qui prendrait de l'ampleur, ainsi qu'un scepticisme public marqué envers l'IA et les centres de données. Jack Clark (Anthropic) prévoit un rythme d'innovation encore plus rapide en 2027.",
+          "pourquoi": "Le virage politique américain pourrait mettre fin à la période de régulation légère dont a bénéficié le secteur.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
+          "logo": "anthropic.com",
+          "importance": 2
+        }
+      ]
+    }
+  ]
+}

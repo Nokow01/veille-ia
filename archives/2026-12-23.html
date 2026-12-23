@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le Brief IA · Mercredi 23 décembre 2026</title>
+<meta name="description" content="OpenAI détaille ses « safety cases » après l&#x27;incident Hugging Face, DeepMind dote ses agents d&#x27;un garde-fou et Mistral lance une équipe de découverte scientifique">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,800;1,9..144,400&family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f7fb; --bg2:#eef0f6; --card:#ffffff; --card2:#f4f5fa; --ink:#141a2e; --muted:#5d6680;
+  --line:#e2e5ef; --accent:#4f46e5; --accent-ink:#ffffff;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --head:"Space Grotesk","Inter",system-ui,sans-serif;
+  --title:"Fraunces",Georgia,"Times New Roman",serif;
+  color-scheme:light;
+}
+/* Couleur par thème */
+.t-modeles-produits{--c:#4f46e5;--g1:#4338ca;--g2:#7c3aed}
+.t-recherche-science{--c:#0d9488;--g1:#0f766e;--g2:#0891b2}
+.t-business-marche{--c:#d97706;--g1:#c2410c;--g2:#f59e0b}
+.t-regulation-societe{--c:#e11d48;--g1:#be123c;--g2:#f43f5e}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.kick{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.dot{display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--c,var(--accent));margin-right:8px;vertical-align:1px}
+
+/* En-tête centré */
+.mast{text-align:center;padding:30px 0 22px;background:var(--card);border-bottom:1px solid var(--line)}
+.mast .kick{color:var(--muted);letter-spacing:.24em}
+.logo{display:inline-block;margin:4px 0 8px;font-family:var(--title);font-weight:800;font-size:clamp(46px,8vw,78px);
+  line-height:1;letter-spacing:-.025em;text-decoration:none;font-variation-settings:"opsz" 144}
+.logo span{font-family:var(--head);font-weight:700;font-size:.42em;vertical-align:.62em;margin-left:.18em;
+  background:var(--accent);color:var(--accent-ink);padding:.1em .32em;border-radius:.28em;letter-spacing:0}
+.tagline{font-family:var(--title);font-style:italic;font-size:17px;color:var(--muted)}
+.rule{width:64px;height:3px;background:var(--accent);border-radius:3px;margin:16px auto 0}
+/* Menu des thèmes */
+.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 90%,transparent);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top nav{display:flex;justify-content:center;gap:4px;padding:10px 0;overflow-x:auto;scrollbar-width:none}
+@media (max-width:820px){ .top nav{justify-content:flex-start} }
+.top nav a{flex:none;text-decoration:none;font-size:13px;font-weight:500;padding:6px 11px;border-radius:8px;color:var(--muted)}
+.top nav a:hover{background:var(--card);color:var(--ink)}
+.top nav a.btn{background:var(--ink);color:var(--bg);font-weight:600}
+
+/* Titre du jour */
+.hero{padding:34px 0 10px;text-align:center}
+.hero .kick{color:var(--accent)}
+.hero h1{font-family:var(--head);font-weight:700;font-size:clamp(26px,4vw,40px);line-height:1.15;
+  letter-spacing:-.02em;margin:10px auto 0;max-width:900px}
+.hero .meta{margin-top:12px;color:var(--muted);font-size:14px}
+.hero .meta a{color:var(--accent);text-decoration:none}
+
+/* En-têtes de bloc */
+.blk{margin-top:38px}
+.blk-h{display:flex;align-items:center;justify-content:space-between;margin:0 0 14px}
+.blk-h h2{font-family:var(--head);font-size:24px;margin:0;letter-spacing:-.01em;display:flex;align-items:center}
+.blk-h .kick{color:var(--muted)}
+
+/* L'essentiel : liste à filets */
+.ess{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.ess li{display:flex;gap:14px;align-items:baseline;padding:12px 14px;border-bottom:1px solid var(--line);
+  border-left:3px solid var(--accent);background:var(--card)}
+.ess li b{font-family:var(--mono);color:var(--accent);font-size:13px}
+
+/* À la une : grands encadrés colorés */
+.une-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:720px){ .une-grid{grid-template-columns:1fr} }
+.une{box-shadow:0 12px 30px -12px var(--g1);position:relative;border-radius:18px;padding:26px 26px 22px;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,var(--g1),var(--g2));display:flex;flex-direction:column;min-height:240px}
+.une::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;
+  background:rgba(255,255,255,.08)}
+.une .kick{color:rgba(255,255,255,.85)}
+.une h3{font-family:var(--head);font-size:clamp(20px,2.4vw,26px);line-height:1.2;margin:12px 0 10px;letter-spacing:-.01em}
+.une h3 a{text-decoration:none}
+.une h3 a:hover{text-decoration:underline}
+.une p{margin:0 0 12px;color:rgba(255,255,255,.88);font-size:15px}
+.une .why{font-size:14px;background:rgba(0,0,0,.2);border-radius:10px;padding:10px 12px}
+.une .src{margin-top:auto;padding-top:12px;font-family:var(--mono);font-size:12px}
+.une .src a{color:#fff;text-decoration:none;font-weight:600}
+.une-grid .une:first-child:nth-last-child(odd){grid-column:1/-1}
+.une-grid .une:first-child:nth-last-child(odd) h3{font-size:clamp(22px,3vw,30px)}
+
+/* Sections : grille de cartes */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}
+.card{box-shadow:0 1px 2px rgba(20,26,46,.04);background:var(--card);border:1px solid var(--line);border-left:3px solid var(--c);border-radius:12px;
+  padding:18px 20px;display:flex;flex-direction:column;transition:transform .15s ease,border-color .15s ease}
+.card:hover{transform:translateY(-2px);border-color:var(--c);box-shadow:0 10px 24px rgba(20,26,46,.08)}
+.card .kick{color:var(--c)}
+.card h3{font-family:var(--head);font-size:19px;line-height:1.25;margin:8px 0 8px}
+.card h3 a{text-decoration:none}
+.card h3 a:hover{color:var(--c)}
+.card p{margin:0 0 10px;font-size:15px}
+.card .why{font-size:14px;color:var(--muted);background:var(--card2);border-radius:8px;padding:9px 11px}
+.card .why b,.une .why b{color:inherit;font-weight:700}
+.card .src{margin-top:auto;padding-top:8px;font-family:var(--mono);font-size:11.5px;color:var(--muted)}
+.card .src a{color:var(--c);text-decoration:none}
+.card .lvl{margin-left:auto;color:var(--c);font-size:15px;line-height:1}
+
+/* Archives */
+.arch{list-style:none;padding:0;margin:26px 0;display:grid;gap:12px}
+.arch a{display:grid;grid-template-columns:200px 1fr auto;gap:16px;padding:18px 20px;text-decoration:none;
+  align-items:baseline;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px}
+.arch a:hover{border-color:var(--accent)}
+.arch .d{font-family:var(--mono);color:var(--accent);font-size:12px;text-transform:uppercase}
+.arch .t{font-family:var(--head);font-size:19px;line-height:1.3}
+.arch .n{font-family:var(--mono);font-size:12px;color:var(--muted);white-space:nowrap}
+@media (max-width:640px){ .arch a{grid-template-columns:1fr} }
+
+
+/* Icônes & logos */
+.ico{width:20px;height:20px;flex:none}
+.blk-h h2 .ico{width:26px;height:26px;color:var(--c,var(--accent));margin-right:10px;padding:4px;
+  background:color-mix(in srgb,var(--c,var(--accent)) 12%,transparent);border-radius:8px;box-sizing:content-box}
+.top nav a .ico{width:15px;height:15px;vertical-align:-3px;margin-right:5px}
+.une .big{position:absolute;right:18px;top:18px;width:84px;height:84px;color:rgba(255,255,255,.22);stroke-width:1.5}
+.une h3{padding-right:90px}
+.who{display:flex;align-items:center;gap:10px;min-width:0}
+.logo-src{width:28px;height:28px;border-radius:8px;background:#fff;padding:3px;flex:none;
+  box-shadow:0 0 0 1px var(--line)}
+.une .logo-src{box-shadow:none}
+.who .kick{overflow:hidden;text-overflow:ellipsis}
+footer{margin:56px 0 0;padding:24px 0 44px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+footer a{color:var(--accent)}
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap">
+  <a class="logo" href="../index.html">Le Brief<span>IA</span></a>
+  <div class="tagline">L'actualité de l'IA en 5 minutes, chaque matin</div>
+  <div class="rule"></div>
+</div></header>
+<div class="top"><div class="wrap"><nav><a href="#modeles-produits"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v2M15 3v2M9 19v2M15 19v2M3 9h2M3 15h2M19 9h2M19 15h2"/><rect x="5" y="5" width="14" height="14" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg>Modèles &amp; produits</a><a href="#recherche-science"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7 15h10"/></svg>Recherche &amp; science</a><a href="#business-marche"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/><path d="M15 7h5v5"/></svg>Business &amp; marché</a><a href="#regulation-societe"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14"/><path d="M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/></svg>Régulation &amp; société</a><a class="btn" href="../archives/index.html">Archives</a></nav></div></div>
+<main class="wrap">
+<div class="hero">
+  <div class="kick"><span class="dot"></span>Édition n°13 · Mercredi 23 décembre 2026</div>
+  <h1>OpenAI détaille ses « safety cases » après l&#x27;incident Hugging Face, DeepMind dote ses agents d&#x27;un garde-fou et Mistral lance une équipe de découverte scientifique</h1>
+  <div class="meta">10 sujets · <a href="../archives/index.html">toutes les éditions →</a></div>
+</div>
+<section class="blk"><div class="blk-h"><h2><span class="dot"></span>L'essentiel</h2><span class="kick">3 points</span></div><ol class="ess"><li><b>01</b><span>OpenAI publie un cas de sécurité expurgé pour un entraînement sur un modèle inédit et impose désormais une validation préalable à toute tâche de recherche impliquant de l&#x27;inférence, appliquée par un système baptisé Control Room.</span></li><li><b>02</b><span>Google DeepMind déploie un agent de supervision qui valide ou bloque les actions des agents autonomes, avec presque 3 fois moins d&#x27;injections de prompt réussies dans ses tests.</span></li><li><b>03</b><span>Mistral crée « Mistral Discovery », une équipe scientifique adossée au CNRS, à Inria et au CERN ; la Commission européenne va examiner le rachat de Hugging Face par Nvidia (12,9 Md$).</span></li></ol></section>
+<section class="blk"><div class="blk-h"><h2><span class="dot"></span>À la une</h2><span class="kick">3 sujets</span></div><div class="une-grid"><article class="une t-modeles-produits">
+  <svg class="big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v2M15 3v2M9 19v2M15 19v2M3 9h2M3 15h2M19 9h2M19 15h2"/><rect x="5" y="5" width="14" height="14" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg>
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=deepmind.google&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Modèles &amp; produits / Google DeepMind</div></div>
+  <h3><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/" target="_blank" rel="noopener">Google DeepMind déploie un agent de supervision qui contrôle les actions des IA autonomes</a></h3>
+  <p>Le système combine des règles déterministes et un modèle de langage sollicité seulement pour les cas ambigus, et examine les actions sur l&#x27;ensemble d&#x27;un scénario en plusieurs étapes. Selon DeepMind, il réduit de près de 3 fois les injections de prompt réussies face aux protections existantes (agent sous Gemini 3.8 Flash, évaluation Gray Swan) ; environ 99 % des actions internes passent sans interruption. Premier déploiement dans le mode Auto d&#x27;Antigravity et pour l&#x27;exécution de code dans l&#x27;application Gemini.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Plus les agents agissent seuls, plus un contrôle en temps réel devient la condition de leur adoption en entreprise ; ces chiffres restent ceux de Google.</p>
+  <div class="src"><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/" target="_blank" rel="noopener">Lire la source →</a></div>
+</article><article class="une t-recherche-science">
+  <svg class="big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7 15h10"/></svg>
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=mistral.ai&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Recherche &amp; science / Mistral AI</div></div>
+  <h3><a href="https://mistral.ai/news/mistral-discovery/" target="_blank" rel="noopener">Mistral crée « Mistral Discovery », une équipe dédiée à la découverte scientifique</a></h3>
+  <p>Pensée dans l&#x27;esprit des Bell Labs, l&#x27;équipe compte une douzaine de chercheurs et s&#x27;associe au CNRS, à Inria, au CERN, à ASML et à Samsung. Mistral affirme que ses modèles Mistral 5 Flash et Nano dominent les modèles ouverts en maths et en physique ; ces résultats sont ceux de l&#x27;entreprise. Un jeu de données mathématiques ouvert est en préparation avec le CNRS et Inria.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Le laboratoire français cherche à se différencier par la science plutôt que par la seule course aux modèles généralistes.</p>
+  <div class="src"><a href="https://mistral.ai/news/mistral-discovery/" target="_blank" rel="noopener">Lire la source →</a></div>
+</article><article class="une t-recherche-science">
+  <svg class="big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7 15h10"/></svg>
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=openai.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Recherche &amp; science / OpenAI</div></div>
+  <h3><a href="https://openai.com/index/openai-safety-cases-update" target="_blank" rel="noopener">OpenAI publie un cas de sécurité expurgé et généralise ces validations en recherche</a></h3>
+  <p>Depuis l&#x27;incident Hugging Face, chaque tâche de recherche impliquant de l&#x27;inférence doit être couverte par un cas de sécurité approuvé, appliqué par le système Control Room, qui peut aussi couper les sorties des modèles. Un exemple expurgé concerne un entraînement par renforcement sur un modèle inédit, « Internal Model 2 ». Le billet évoque aussi une pause des expériences avec de grandes équipes d&#x27;agents.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> C&#x27;est un rare aperçu des mécanismes internes de contrôle d&#x27;un laboratoire de pointe, et une réponse à la pression sur la sécurité des agents.</p>
+  <div class="src"><a href="https://openai.com/index/openai-safety-cases-update" target="_blank" rel="noopener">Lire la source →</a></div>
+</article></div></section>
+<section class="blk t-modeles-produits" id="modeles-produits"><div class="blk-h"><h2><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v2M15 3v2M9 19v2M15 19v2M3 9h2M3 15h2M19 9h2M19 15h2"/><rect x="5" y="5" width="14" height="14" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg>Modèles &amp; produits</h2><span class="kick">4 sujets</span></div><div class="grid"><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=openai.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">OpenAI</div><span class="lvl" title="Sujet important">★</span></div>
+  <h3><a href="https://openai.com/index/chatgpt-financial-services-updates/" target="_blank" rel="noopener">OpenAI enrichit ChatGPT pour les services financiers avec un index de recherche dédié</a></h3>
+  <p>La mise à jour s&#x27;appuie sur GPT-6.3 Astra, qui obtient 50,9 % sur 56 tâches internes de banque d&#x27;investissement contre 46,8 % pour Claude Fable 5.2, à un coût par tâche inférieur d&#x27;environ 70 % (mesures d&#x27;OpenAI). Elle ajoute un index financier, des filtres d&#x27;entreprises, des données LSEG et Grata et des modules Excel, Word et PowerPoint. Disponible pour les institutions financières.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> OpenAI cible un secteur à forte valeur et à fortes exigences de conformité, où la concurrence d&#x27;Anthropic est directe.</p>
+  <div class="src"><a href="https://openai.com/index/chatgpt-financial-services-updates/" target="_blank" rel="noopener">Lire la source →</a></div>
+</article><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=deepmind.google&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">The Hacker News</div><span class="lvl" title="Sujet important">★</span></div>
+  <h3><a href="https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html" target="_blank" rel="noopener">Gemini Titanium, le modèle cyber de Google, comparé à GPT-6.2 Cyber</a></h3>
+  <p>D&#x27;après The Hacker News, Google a lancé Gemini Titanium quelques jours avant les modèles d&#x27;OpenAI et d&#x27;Anthropic. Dans un comparatif publié par OpenAI (ExploitBench PLUS), il obtient une exécution de code arbitraire sur Chrome dans 63,5 % des cas, contre 82,7 % pour GPT-6.2 Cyber ; ce chiffre vient du concurrent et n&#x27;est pas vérifié de façon indépendante.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Les trois grands laboratoires se disputent désormais les modèles offensifs-défensifs, un terrain à double usage où les comparaisons sont rarement neutres.</p>
+  <div class="src"><a href="https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html" target="_blank" rel="noopener">Lire la source →</a></div>
+</article><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=huggingface.co&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Hugging Face</div></div>
+  <h3><a href="https://huggingface.co/RecursiveSI/flint" target="_blank" rel="noopener">Recursive publie Flint, un petit modèle de code open source de 40 Md de paramètres</a></h3>
+  <p>Ce modèle à experts (39,8 Md de paramètres, environ 2,5 Md actifs par token) est diffusé sous licence Apache 2.0 avec un contexte de 262 144 tokens. Son éditeur annonce 89,7 % sur SWE-bench Pro v2 et 74,2 % sur SWE-bench Verified ; ces scores sont auto-déclarés et aucune évaluation indépendante n&#x27;est publiée.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Un modèle exécutable en local qui viserait le niveau des grands modèles fermés serait une avancée, mais les chiffres appellent la prudence.</p>
+  <div class="src"><a href="https://huggingface.co/RecursiveSI/flint" target="_blank" rel="noopener">Lire la source →</a></div>
+</article></div></section>
+<section class="blk t-recherche-science" id="recherche-science"><div class="blk-h"><h2><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7 15h10"/></svg>Recherche &amp; science</h2><span class="kick">3 sujets</span></div><div class="grid"><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=sharpa.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">arXiv</div></div>
+  <h3><a href="https://arxiv.org/abs/2612.35449" target="_blank" rel="noopener">DexWLA : un modèle pré-entraîné sur 32 000 heures de données pour la dextérité robotique</a></h3>
+  <p>Sharpa présente un modèle vision-langage-action pour mains à plusieurs doigts. Le pré-entraînement sur vidéos humaines à la première personne apporte des gains 2,4 fois plus grands pour les mains multi-doigts que pour les pinces simples. Sur robot réel, le modèle atteint 65 % de réussite sans réglage sur 10 tâches, à 25 Hz.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Les vidéos humaines pourraient devenir une source de données bon marché pour la manipulation fine, point faible de la robotique.</p>
+  <div class="src"><a href="https://arxiv.org/abs/2612.35449" target="_blank" rel="noopener">Lire la source →</a></div>
+</article></div></section>
+<section class="blk t-business-marche" id="business-marche"><div class="blk-h"><h2><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/><path d="M15 7h5v5"/></svg>Business &amp; marché</h2><span class="kick">2 sujets</span></div><div class="grid"><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=nvidia.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Unite.AI</div><span class="lvl" title="Sujet important">★</span></div>
+  <h3><a href="https://unite.ai/nvidias-proposed-hugging-face-buyout-moves-to-eu-review" target="_blank" rel="noopener">Bruxelles va examiner le rachat de Hugging Face par Nvidia (12,9 Md$)</a></h3>
+  <p>L&#x27;Allemagne, l&#x27;Irlande et l&#x27;Italie n&#x27;ont pas contesté le renvoi à la Commission européenne, publié le 21 décembre. Il s&#x27;agit d&#x27;une étape de compétence, pas d&#x27;une autorisation : Nvidia doit encore notifier l&#x27;opération et ne peut la finaliser sans feu vert. Ses engagements d&#x27;ouverture de la plateforme restent volontaires.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Le contrôle de la principale plateforme de modèles ouverts par le premier fabricant de puces d&#x27;IA concentre les inquiétudes de concurrence.</p>
+  <div class="src"><a href="https://unite.ai/nvidias-proposed-hugging-face-buyout-moves-to-eu-review" target="_blank" rel="noopener">Lire la source →</a></div>
+</article><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=anthropic.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Yahoo Finance</div></div>
+  <h3><a href="https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html" target="_blank" rel="noopener">Anthropic entre au Nasdaq-100 le jour du lancement d&#x27;Opus 5.6</a></h3>
+  <p>Selon Yahoo Finance, Anthropic a rejoint le Nasdaq-100 lundi et son action a reculé d&#x27;environ 4 % ce jour-là, puis de près de 2 % en pré-ouverture mardi. Le média rappelle qu&#x27;Opus 5.6 est le premier modèle depuis l&#x27;interdiction faite aux chercheurs externes de s&#x27;en servir pour le pré-entraînement.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Le laboratoire est désormais jugé en continu par les marchés, au rythme de ses lancements et des polémiques qui les suivent.</p>
+  <div class="src"><a href="https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html" target="_blank" rel="noopener">Lire la source →</a></div>
+</article></div></section>
+<section class="blk t-regulation-societe" id="regulation-societe"><div class="blk-h"><h2><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14"/><path d="M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/></svg>Régulation &amp; société</h2><span class="kick">1 sujet</span></div><div class="grid"><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=anthropic.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">CNBC</div><span class="lvl" title="Sujet important">★</span></div>
+  <h3><a href="https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html" target="_blank" rel="noopener">Washington : un Congrès démocrate attendu en janvier, plus favorable à un encadrement de l&#x27;IA</a></h3>
+  <p>D&#x27;après CNBC, le nouveau Congrès sera installé en janvier 2027 ; Chuck Schumer et Elizabeth Warren soutiennent un encadrement plus strict. L&#x27;article mentionne une enquête sur Nvidia et son PDG qui prendrait de l&#x27;ampleur, ainsi qu&#x27;un scepticisme public marqué envers l&#x27;IA et les centres de données. Jack Clark (Anthropic) prévoit un rythme d&#x27;innovation encore plus rapide en 2027.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Le virage politique américain pourrait mettre fin à la période de régulation légère dont a bénéficié le secteur.</p>
+  <div class="src"><a href="https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html" target="_blank" rel="noopener">Lire la source →</a></div>
+</article></div></section>
+<footer>
+  Revue générée automatiquement chaque matin par un agent Claude Code.
+  Les résumés sont des reformulations ; lisez les sources pour le détail.<br>
+  <a href="../archives/index.html">Toutes les éditions</a>
+</footer>
+</main>
+</body>
+</html>
