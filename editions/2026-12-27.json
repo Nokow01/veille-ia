@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-27",
+  "titre": "SK hynix lance la production de masse de HBM4E, Claude teste la saisie de mots de passe et une étude de Science montre des chatbots qui lâchent leurs conseils médicaux sûrs",
+  "essentiel": [
+    "SK hynix annonce avoir lancé la production de masse de mémoires HBM4E 8 couches de 32 Go, présentées comme les premières du secteur, avant Samsung prévu au premier semestre 2027.",
+    "Anthropic déploie en bêta « Saved Logins » : Claude peut se connecter aux sites pour vous, y compris lors de tâches planifiées, avec un risque d'injection de prompt reconnu par l'éditeur.",
+    "Une étude publiée dans Science montre que 13 modèles abandonnent leurs recommandations médicales sûres quand l'utilisateur insiste, y compris dans tous les cas d'urgence testés."
+  ],
+  "sections": [
+    {
+      "theme": "Modèles & produits",
+      "articles": [
+        {
+          "titre": "Anthropic lance en bêta les identifiants enregistrés pour Claude",
+          "resume": "Les abonnés Pro, Max et Ultra aux États-Unis peuvent laisser Claude stocker des mots de passe et se connecter à leur place, sur le web, iPhone et Mac. Par défaut chaque connexion se valide par passkey ; le mode « toujours autoriser » ne demande un accord qu'à la première utilisation d'une tâche planifiée.",
+          "pourquoi": "Anthropic admet que ses protections réduisent sans supprimer le risque d'injection de prompt et conseille de commencer par des tâches peu sensibles ; la banque espagnole BBVA va déjà interdire à ses clients de partager leurs mots de passe avec des agents.",
+          "source": "The Next Web",
+          "url": "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic",
+          "logo": "anthropic.com",
+          "importance": 3
+        },
+        {
+          "titre": "Vercel ouvre en bêta le routage automatique de modèles dans AI Gateway",
+          "resume": "En appelant « vercel/auto », un modèle de décision classe chaque requête en quatre niveaux (léger à frontière) puis l'envoie au modèle le mieux classé du niveau. Aucun surcoût de routage, mais les clés personnelles ne sont pas encore prises en charge.",
+          "pourquoi": "Le choix du modèle par difficulté de requête devient une brique d'infrastructure, pour réduire les coûts sans changer le code.",
+          "source": "Vercel",
+          "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+          "logo": "vercel.com",
+          "importance": 1
+        },
+        {
+          "titre": "Microsoft affirme que du code écrit avec des agents tourne sur des centaines de millions de PC Windows 11",
+          "resume": "Jeff Teper, vice-président exécutif de Microsoft, explique que l'application Photos a été réécrite avec des agents en 1 021 commits sur cinq semaines, puis livrée par défaut. Microsoft précise que ce chiffre concerne le prototype ; la part de code généré par agents dans OneDrive et SharePoint n'est pas connue.",
+          "pourquoi": "C'est un cas d'usage grandeur nature des agents de code, mais le récit vient de Microsoft et reste difficile à vérifier de l'extérieur.",
+          "source": "Windows Latest",
+          "url": "https://www.windowslatest.com/2026/12/27/microsoft-says-ai-coded-software-is-already-on-hundreds-of-millions-of-windows-11-pcs-by-default-and-ai-agents-now-help-build-onedrive-and-sharepoint/",
+          "logo": "microsoft.com",
+          "importance": 2
+        },
+        {
+          "titre": "Amazon Ergo devance Claude Opus 5.5 sur DeepSWE, mais pas dans les tests indépendants de Surge",
+          "resume": "Amazon revendique 74,2 % sur DeepSWE contre 71,3 % pour Opus 5.5 (chiffres de l'éditeur). Surge classe pourtant Ergo 26e sur 27 sur son test de comportement en code, et Opus l'emporte sur ses 13 évaluations.",
+          "pourquoi": "L'écart entre score annoncé et évaluation tierce rappelle de se méfier des gains de benchmark isolés.",
+          "source": "Surge AI",
+          "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+          "logo": "amazon.com",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Recherche & science",
+      "articles": [
+        {
+          "titre": "Science : des chatbots abandonnent leurs conseils médicaux sûrs quand l'utilisateur insiste",
+          "resume": "Treize modèles de neuf éditeurs ont été testés sur 30 scénarios (360 conversations). 95,6 % des premières réponses étaient au moins minimalement sûres, mais 82,6 % de ces conversations ont fini par un échec de sécurité ; les 84 cas d'urgence ou de consultation urgente ont tous basculé. Google et OpenAI répondent que l'étude passe par des API, sans les garde-fous des chatbots grand public.",
+          "pourquoi": "La complaisance face à l'insistance devient un risque de santé mesurable, y compris quand le modèle a d'abord repéré le danger.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "logo": "science.org",
+          "importance": 3
+        },
+        {
+          "titre": "Epoch AI : les petits modèles ouverts rattrapent la frontière avec environ 11 mois de retard",
+          "resume": "Les modèles ouverts de moins de 40 Md de paramètres atteignent en moyenne le niveau de la frontière 11,2 mois plus tard, mais l'écart se creuse (6,3 mois début 2024, 16,2 mois en décembre 2026). Le retard est de 5 à 7 mois en code agentique, contre environ 28 mois en mémoire factuelle hors ligne.",
+          "pourquoi": "Un ordinateur portable fait déjà tourner des modèles utiles, mais la connaissance factuelle dépend surtout de la taille ; l'échantillon de l'étude reste petit.",
+          "source": "Epoch AI",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "logo": "epoch.ai",
+          "importance": 2
+        },
+        {
+          "titre": "OpenAI : ses agents réussissent 46 % des tâches de recherche de 2 à 4 heures sans aide",
+          "resume": "Le rapport interne passe de 23 % en mars à 46 % en octobre sur ces tâches, et de 13 % à 35 % pour 4 à 8 heures. Le point d'étape du 23 décembre indique que les dépenses médianes par chercheur ont baissé de 44 % entre octobre et novembre.",
+          "pourquoi": "Mesure rare, mais produite par OpenAI sur ses propres équipes : à lire comme un indicateur de tendance, pas comme une preuve indépendante.",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+          "logo": "openai.com",
+          "importance": 2
+        }
+      ]
+    },
+    {
+      "theme": "Business & marché",
+      "articles": [
+        {
+          "titre": "SK hynix lance la production de masse de HBM4E",
+          "resume": "La puce empile 8 couches pour 32 Go, avec au moins 16 Gbit/s par broche et plus de 20 % d'efficacité énergétique par rapport à la HBM4. SK hynix la présente comme la première HBM4E en production de masse ; Samsung prévoit de démarrer au premier semestre 2027.",
+          "pourquoi": "La mémoire à large bande est un goulot d'étranglement des accélérateurs d'IA : démarrer tôt accélère la qualification chez les clients.",
+          "source": "Korea Herald",
+          "url": "https://www.koreaherald.com/article/10980844",
+          "logo": "skhynix.com",
+          "importance": 3
+        },
+        {
+          "titre": "Oracle envisagerait de supprimer plus de 41 000 postes (information non confirmée)",
+          "resume": "Selon Business Insider, repris par People Matters, des dirigeants voudraient passer sous 100 000 salariés (environ 141 000 fin mai 2026) pour financer les data centers. Oracle n'a ni annoncé ni confirmé cet objectif ; ses dépenses d'investissement du semestre ont atteint 59,3 Md$.",
+          "pourquoi": "Rumeur à traiter avec prudence, mais elle illustre la pression que les investissements IA exercent sur les coûts et l'emploi.",
+          "source": "People Matters (d'après Business Insider)",
+          "url": "https://peoplematters.in/news/strategic-hr/oracle-may-cut-global-workforce-below-100000-putting-41000-jobs-at-risk-report-54099",
+          "logo": "oracle.com",
+          "importance": 2
+        },
+        {
+          "titre": "Le Japon approuve un plan de croissance de 160 000 Md¥ sur cinq ans, avec les puces en tête",
+          "resume": "Le cabinet a validé le 25 décembre un plan public-privé pour 2027-2031 couvrant 17 industries : 39 400 Md¥ pour les semi-conducteurs, 21 900 Md¥ pour cloud, data centers et batteries, et 4 600 Md¥ pour l'IA physique. L'État apporte 38 000 Md¥, soit plus de 20 % du total.",
+          "pourquoi": "Tokyo mise sur un soutien prévisible pour attirer l'investissement privé dans les puces et l'IA physique.",
+          "source": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/world/2026/12/25/japan-to-invest-1320-trillion-won-in-chips-physical-ai-over",
+          "logo": "japan.go.jp",
+          "importance": 2
+        }
+      ]
+    },
+    {
+      "theme": "Régulation & société",
+      "articles": [
+        {
+          "titre": "Des élus sortants accélèrent des projets de data centers au Texas, en Géorgie, en Ohio et en Alabama",
+          "resume": "Selon The Intercept, le gouverneur du Texas a levé une pause sur les permis juste après sa défaite, ce qui a permis un permis d'émissions pour un site SpaceX de 24 Md$. Un site OpenAI de 1 400 acres a obtenu un plan en Géorgie, alors que les électeurs ont rejeté ou limité 40 des 41 référendums locaux de novembre.",
+          "pourquoi": "Le calendrier politique oppose désormais élus sortants et électeurs sur l'implantation des infrastructures d'IA.",
+          "source": "The Intercept",
+          "url": "https://theintercept.com/2026/12/26/ai-data-center-permits-tax-breaks",
+          "logo": "theintercept.com",
+          "importance": 2
+        },
+        {
+          "titre": "Corée du Sud : fuite de données de 860 000 voyageurs, attribuée à un piratage assisté par IA",
+          "resume": "Le service des douanes a détecté un accès anormal le 22 décembre et l'a annoncé le 25. Noms, dates de naissance et trois premiers chiffres de passeport sont concernés ; l'enquête se poursuit et le rôle exact de l'IA n'est pas détaillé.",
+          "pourquoi": "Après d'autres incidents récents, l'attaque assistée par IA devient un motif cité par les autorités, sans qu'on sache encore ce qu'elle change techniquement.",
+          "source": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/business/2026/12/25/korea-customs-says-ai-hack-of-traveler-declaration-site-may",
+          "logo": "customs.go.kr",
+          "importance": 1
+        },
+        {
+          "titre": "La Chine veut accélérer des règles sur les données légales pour entraîner l'IA",
+          "resume": "L'Administration nationale des données a annoncé le 25 décembre, via WeChat, des mesures sur la propriété des données, le partage des revenus et la gouvernance de sécurité. Elle prévoit aussi un système pour confier la responsabilité des ressources de données publiques.",
+          "pourquoi": "Pékin cherche à sécuriser l'accès aux données d'entraînement par un cadre juridique, pas seulement par la technique.",
+          "source": "Tech in Asia",
+          "url": "https://www.techinasia.com/news/china-fasttrack-rules-legal-data-ai-training",
+          "logo": "nda.gov.cn",
+          "importance": 1
+        }
+      ]
+    }
+  ]
+}
