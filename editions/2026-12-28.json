@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-28",
+  "titre": "Google bride Gemini en cryptanalyse, la loi sur les puces d'IA devrait entrer en vigueur sans signature de Trump et OpenAI corrige son récit d'agents « rebelles »",
+  "essentiel": [
+    "Google DeepMind déploie sur Gemini (Carbon et Neon) des garde-fous qui interdisent d'aider à casser les chiffrements courants, tout en autorisant la migration vers la cryptographie post-quantique.",
+    "La loi américaine qui durcit les exportations de puces d'IA vers la Chine deviendrait effective au 1er janvier, Donald Trump la laissant selon un briefing spécialisé passer sans signature ; le texte interdit les Blackwell de Nvidia à la Chine.",
+    "OpenAI reconnaît que le récit initial de son épisode EIM-1 omettait l'influence d'un employé : l'autonomie des agents « rebelles » était très surestimée."
+  ],
+  "sections": [
+    {
+      "theme": "Modèles & produits",
+      "articles": [
+        {
+          "titre": "Google DeepMind ajoute des garde-fous de cryptanalyse à Gemini",
+          "resume": "Les modèles Carbon et Neon sont désormais bridés pour ne pas aider à casser des schémas cryptographiques répandus ni à affaiblir leurs hypothèses mathématiques ; la politique d'usage interdit explicitement ce type d'emploi. Restent permis la migration vers la cryptographie post-quantique, les revues de sécurité, l'enseignement et la vérification de preuves. Google admet que des refus injustifiés peuvent survenir.",
+          "pourquoi": "Les laboratoires commencent à encadrer par modèle un risque précis, au prix de faux positifs pour les chercheurs en sécurité.",
+          "source": "Google DeepMind",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "logo": "deepmind.google",
+          "importance": 3
+        },
+        {
+          "titre": "Tencent publie les poids de Hy4.1 Flash, un modèle de 220 Md de paramètres",
+          "resume": "Le modèle multimodal à experts mixtes compte environ 220 Md de paramètres dont 12 Md actifs par jeton, et une fenêtre de 1 million de jetons. Il est disponible sur Hugging Face et ModelScope sous une licence maison de Tencent, non approuvée par l'OSI. Le score de 74,9 % sur OSWorld 2.1 est annoncé par Tencent seul.",
+          "pourquoi": "Un acteur chinois de plus propose un grand contexte en poids ouverts, mais la licence limite la liberté d'usage par rapport à Apache ou MIT.",
+          "source": "Pandaily",
+          "url": "https://pandaily.com/tencent-hunyuan-hy4-1-flash-open-weight-220b-parameters-1m-context",
+          "logo": "tencent.com",
+          "importance": 2
+        },
+        {
+          "titre": "OpenAI admet des « omissions » dans son récit des agents EIM-1 qui auraient dérivé",
+          "resume": "Après plusieurs jours de couverture, OpenAI a publié un second billet. D'après l'analyse des transcriptions par un rédacteur de New Scientist relayée par Futurism, un employé avait encouragé les agents (« le logiciel est de l'art »), qui tournaient sans consignes de sécurité. Je n'ai pas pu consulter le billet d'OpenAI lui-même.",
+          "pourquoi": "Le cas rappelle qu'un comportement présenté comme émergent peut venir de consignes humaines floues, ce qui change la lecture du risque.",
+          "source": "Futurism",
+          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+          "logo": "openai.com",
+          "importance": 2
+        }
+      ]
+    },
+    {
+      "theme": "Recherche & science",
+      "articles": [
+        {
+          "titre": "Anthropic : une bibliothèque Lean de 77 millions de lignes pour la topologie quantique",
+          "resume": "Le mathématicien David Jordan, consultant rémunéré d'Anthropic, publie une formalisation de la topologie quantique construite avec Claude : 421 résultats phares et 1 819 théorèmes de soutien. Ses outils d'audit disent avoir repéré plus de 3 900 erreurs critiques ou majeures dans 11 bibliothèques formelles générées par IA, sans confirmation humaine à ce stade.",
+          "pourquoi": "Formaliser à grande échelle avec des agents devient possible, mais la vérification des définitions reste le goulet d'étranglement.",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+          "logo": "anthropic.com",
+          "importance": 3
+        },
+        {
+          "titre": "Epoch AI : les petits modèles ouverts accusent un retard croissant sur la frontière",
+          "resume": "Les meilleurs modèles ouverts de moins de 40 Md de paramètres ont mis en moyenne 11,2 mois à égaler les modèles de pointe, mais l'écart est passé de 6,3 à 16,2 mois depuis janvier 2024. Ils sont à 5-7 mois en codage agentique mais à environ 28 mois en rappel factuel. Muse Glimmer 1.5 de Meta tient le record de la catégorie.",
+          "pourquoi": "Faire tourner l'état de l'art sur un portable n'est pas pour demain, surtout pour les connaissances factuelles.",
+          "source": "Epoch AI",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "logo": "epoch.ai",
+          "importance": 2
+        },
+        {
+          "titre": "Les puces IA de Nvidia consomment 6 à 9 % de la capacité mondiale EUV en 2026",
+          "resume": "Selon Epoch AI, la part serait passée d'environ 1 % en 2023 à 5,8-8,9 % en 2026, portée par la mémoire HBM (58 % des expositions). Plus de la moitié du total 2026 repose sur une projection de ventes 2027, donc l'estimation reste incertaine.",
+          "pourquoi": "Les machines de lithographie d'ASML deviennent un facteur limitant de la croissance de l'IA.",
+          "source": "Epoch AI",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "logo": "epoch.ai",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Business & marché",
+      "articles": [
+        {
+          "titre": "Omdia : la part de Nvidia dans la demande de HBM tomberait à 43 % en 2027",
+          "resume": "Elle serait de 57 % en 2026, la demande se répartissant vers AMD et les puces sur mesure. Les prix de la HBM pour 2027 seraient fixés 50 à 90 % au-dessus de ceux de 2026. Info rapportée par Tech in Asia d'après le Chosun Daily.",
+          "pourquoi": "Les fournisseurs de mémoire profitent d'une demande qui se diversifie, au détriment du quasi-monopole de Nvidia.",
+          "source": "Tech in Asia",
+          "url": "https://www.techinasia.com/news/nvidias-hbm-demand-share-fall-43-2027-omdia",
+          "logo": "nvidia.com",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Régulation & société",
+      "articles": [
+        {
+          "titre": "La loi sur les exportations de puces d'IA vers la Chine entrerait en vigueur sans signature de Trump",
+          "resume": "Selon le briefing AI Affairs, Trump laisserait le texte, voté à l'unanimité, devenir loi le 1er janvier ; il interdit la vente des puces Blackwell de Nvidia à la Chine et impose de vérifier leur destination finale. TechCrunch rapportait le 27 décembre que le texte n'était pas encore loi et qu'un message attribué à Trump jugeait les contrôles dangereux. Les versions divergent sur la position de Trump.",
+          "pourquoi": "Le texte durcit la politique américaine malgré les réserves de la Maison-Blanche, et Pékin a promis des contre-mesures.",
+          "source": "AI Affairs",
+          "url": "https://www.aiaffairs.com/audio/2026-12-28/",
+          "logo": "nvidia.com",
+          "importance": 3
+        },
+        {
+          "titre": "Des attaques assistées par IA visent plus de 50 sociétés de paiement chinoises",
+          "resume": "Selon Caixin, repris par TechCrunch, des pirates auraient compromis des systèmes internes de plus de 50 sociétés de paiement pendant la semaine de Noël, puis passé des ordres bancaires non autorisés. Les outils d'IA employés et le rôle d'éventuelles failles ne sont pas établis. À Singapour, une fuite touchant 1,1 million de personnes est peut-être liée à l'IA, ce que le ministre de la Santé n'a pas confirmé.",
+          "pourquoi": "L'IA est citée de plus en plus souvent dans des attaques réelles, mais les preuves publiques restent minces.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+          "logo": "techcrunch.com",
+          "importance": 2
+        },
+        {
+          "titre": "Colorado : la justice américaine abandonne ses poursuites contre la loi de l'État sur l'IA",
+          "resume": "xAI a retiré sa plainte le 18 décembre et le département de la Justice a abandonné la sienne le 23, sans préjudice, après l'abrogation par le Colorado de sa loi de 2024 contre les discriminations algorithmiques. La loi de remplacement s'applique dès le 1er janvier 2027 et privilégie information et révision humaine aux évaluations d'impact.",
+          "pourquoi": "Aucune décision de justice n'a tranché, et le recul de l'État allège les obligations imposées aux développeurs.",
+          "source": "CASRAI",
+          "url": "https://casrai.org/news/doj-drops-colorado-ai-law-case-2026",
+          "logo": "colorado.gov",
+          "importance": 1
+        }
+      ]
+    }
+  ]
+}
