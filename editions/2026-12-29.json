@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-29",
+  "titre": "Intrusion chez Mistral Vibe, le projet de loi chinoise sur l'IA en première lecture et OpenAI revendique une preuve mathématique encore non validée",
+  "essentiel": [
+    "Mistral AI prévient des utilisateurs de Vibe qu'un tiers a accédé à un nombre limité de bacs à sable créés les 3 et 4 novembre : code, fichiers et identifiants ont pu être exposés, et il faut renouveler les secrets.",
+    "Le projet de loi chinoise sur l'IA, qui compterait 81 articles selon des agrégateurs, est examiné par la commission permanente de l'Assemblée nationale populaire lors de sa session du 28 au 31 décembre.",
+    "OpenAI affirme qu'un modèle interne a prouvé la partie « rang » de la conjecture de Birch et Swinnerton-Dyer ; la preuve passe des vérifications logicielles mais n'est validée ni par les mathématiciens ni par le Clay Institute."
+  ],
+  "sections": [
+    {
+      "theme": "Modèles & produits",
+      "articles": [
+        {
+          "titre": "Mistral AI alerte des utilisateurs de Vibe après une intrusion dans des bacs à sable",
+          "resume": "Dans un courriel daté du 24 décembre, Mistral indique qu'un tiers non identifié a accédé à un nombre limité de bacs à sable Vibe créés les 3 et 4 novembre. Du code issu de GitHub, des fichiers, l'historique de session et des identifiants ont pu être exposés, sans que l'entreprise puisse dire ce qui a été copié. L'accès de l'intrus a été révoqué ; les clients concernés doivent changer leurs mots de passe et clés.",
+          "pourquoi": "Les environnements d'exécution d'agents de code concentrent des secrets, et l'incident rappelle qu'il faut y mettre des identifiants à droits limités.",
+          "source": "ActuIA (relayant l'avis de Mistral)",
+          "url": "https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/",
+          "logo": "mistral.ai",
+          "importance": 3
+        },
+        {
+          "titre": "Nvidia veut devenir une « entreprise de modèles de pointe » avec Nemotron 4",
+          "resume": "Selon un article du 28 décembre fondé sur un entretien de Jensen Huang, Nvidia veut proposer des modèles ouverts assez proches de la frontière pour que des partenaires les spécialisent. Nemotron 4 Super est attendu début 2027. Le groupe se place ainsi en concurrent partiel de clients comme OpenAI et Anthropic.",
+          "pourquoi": "Le principal fournisseur de puces monte dans la couche modèles, ce qui rebat les relations avec ses plus gros acheteurs.",
+          "source": "JournalArta",
+          "url": "https://journalarta.com/en/2026/12/28/nvidia-ai-models-chip-customers-nemotron/",
+          "logo": "nvidia.com",
+          "importance": 2
+        },
+        {
+          "titre": "Baidu ferme sa plateforme d'agents AgentBuilder le 31 décembre",
+          "resume": "La plateforme d'agents Wenxin de Baidu cesse de fonctionner le 31 décembre ; agents, plugins, flux de travail et bases de connaissances deviendront indisponibles. Ses capacités sont intégrées à Baidu Yijing, son produit d'humains numériques. La création de nouveaux agents était déjà bloquée depuis le 31 août.",
+          "pourquoi": "Les plateformes d'agents autonomes peinent à durer ; les groupes chinois les fondent dans des produits existants.",
+          "source": "TechNode",
+          "url": "https://technode.com/2026/12/16/baidu-folds-agent-platform-capabilities-into-digital-human-business-ahead-of-shutdown/",
+          "logo": "baidu.com",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Recherche & science",
+      "articles": [
+        {
+          "titre": "OpenAI revendique une preuve de la partie « rang » de la conjecture de Birch et Swinnerton-Dyer",
+          "resume": "Publié le 19 décembre, un texte d'environ 900 pages, produit par un modèle interne non publié, établit selon OpenAI l'égalité du rang pour les courbes elliptiques sur les rationnels, avec 23 600 fichiers Lean. Le coefficient dominant reste indéterminé en général. Aucune validation externe n'est confirmée par OpenAI et le Clay Institute ne reconnaît pas le résultat ; des rapports de presse font état de vérifications logicielles réussies, non confirmées ici.",
+          "pourquoi": "Si elle tient, ce serait un jalon majeur pour l'IA en mathématiques ; pour l'instant, c'est une revendication à vérifier.",
+          "source": "The Next Web",
+          "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof",
+          "logo": "openai.com",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "theme": "Business & marché",
+      "articles": [
+        {
+          "titre": "Nvidia a investi au moins 70 Md$ dans l'écosystème de l'IA en 2026",
+          "resume": "D'après AI Affairs, qui cite CNBC, Zacks et Dealroom, Nvidia a participé à 148 tours de financement en 2026 contre 97 en 2025. Ses achats d'actions ont atteint 58 Md$ sur neuf mois à fin octobre, notamment dans OpenAI, Anthropic et xAI.",
+          "pourquoi": "Nvidia finance des clients qui achètent ses puces, ce qui soulève la question de la circularité du financement de l'IA.",
+          "source": "AI Affairs",
+          "url": "https://www.aiaffairs.com/markets/nvidia-70-billion-ai-investments-2026/",
+          "logo": "nvidia.com",
+          "importance": 2
+        },
+        {
+          "titre": "Les fournisseurs d'OpenAI reculent après des objectifs trimestriels qui auraient été manqués",
+          "resume": "Selon Stocktwits, relayé par AI Affairs et non confirmé par OpenAI, l'entreprise aurait raté ses objectifs internes du quatrième trimestre. Oracle perdait près de 4 % et CoreWeave plus de 5 % en avant-Bourse. Il s'agit d'informations rapportées, non vérifiées à la source.",
+          "pourquoi": "Le marché reste très sensible à la capacité d'OpenAI à honorer ses engagements d'infrastructure.",
+          "source": "AI Affairs (d'après Stocktwits)",
+          "url": "https://www.aiaffairs.com/markets/openai-suppliers-fall-reported-revenue-miss/",
+          "logo": "openai.com",
+          "importance": 1
+        },
+        {
+          "titre": "Le Japon proposerait près de 2 000 Md¥ pour l'IA et les semi-conducteurs",
+          "resume": "Selon DigiTimes, relayé par AI Affairs, le gouvernement japonais proposerait environ 2 000 Md¥ (environ 12 Md$) pour l'IA et les puces dans le budget de l'exercice démarrant en avril 2027. Il s'agit d'une proposition, pas d'un budget voté.",
+          "pourquoi": "Tokyo poursuit une politique de souveraineté technologique, à l'image des autres grandes économies.",
+          "source": "AI Affairs (d'après DigiTimes)",
+          "url": "https://www.aiaffairs.com/government/japan-ai-chips-fiscal-2027-budget-proposal/",
+          "logo": "digital.go.jp",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Régulation & société",
+      "articles": [
+        {
+          "titre": "La Chine examine en première lecture son projet de loi sur l'IA",
+          "resume": "La commission permanente de l'Assemblée nationale populaire tient sa session de fin d'année du 28 au 31 décembre, avec un projet de loi sur l'IA à l'ordre du jour. Selon AI Affairs, citant Reuters, le texte compterait 81 articles, réglementerait l'IA par niveaux et prévoirait une responsabilité juridique ; ces détails restent à confirmer par une source officielle.",
+          "pourquoi": "La Chine passerait de règles sectorielles à une loi-cadre, ce qui pèsera sur les acteurs mondiaux.",
+          "source": "China Daily / AI Affairs",
+          "url": "https://global.chinadaily.com.cn/a/202612/22/WS6b29d148e4b03ebf851a3ab0.html",
+          "logo": "npc.gov.cn",
+          "importance": 3
+        },
+        {
+          "titre": "Quatre États américains attaquent en justice les grands développeurs d'IA",
+          "resume": "Le Nouveau-Mexique, le Rhode Island, le Kentucky et le New Hampshire ont déposé une plainte fédérale contre OpenAI, Anthropic, Google, Meta, SpaceX et des entreprises chinoises. Ils réclament notamment une évaluation indépendante et des normes de sécurité avant tout nouveau modèle à haut risque. Les entreprises contestent les accusations ; aucune décision sur le fond n'a été rendue.",
+          "pourquoi": "Des États tentent d'imposer par la voie judiciaire un encadrement que le niveau fédéral n'a pas fixé.",
+          "source": "Governing",
+          "url": "https://www.governing.com/artificial-intelligence/states-take-ai-companies-to-court-citing-threat-to-humanity",
+          "logo": "governing.com",
+          "importance": 2
+        },
+        {
+          "titre": "Quatre États américains appliquent de nouvelles règles sur l'IA au 1er janvier",
+          "resume": "D'après AI Affairs, l'Illinois exige des plans de prévention des catastrophes de la part des grands développeurs de modèles avancés, avec audit indépendant, et la Californie interdit pendant quatre ans la vente de jouets contenant des chatbots.",
+          "pourquoi": "Le patchwork réglementaire américain se renforce État par État.",
+          "source": "AI Affairs",
+          "url": "https://www.aiaffairs.com/government/four-us-states-ai-laws-january-2027/",
+          "logo": "aiaffairs.com",
+          "importance": 2
+        },
+        {
+          "titre": "La Turquie ordonne à Google de ne pas pénaliser les éditeurs qui limitent l'usage IA de leurs contenus",
+          "resume": "Selon AI Affairs, l'autorité turque de la concurrence exige que Google laisse les éditeurs de presse régler l'usage de leurs contenus par l'IA sans perdre en visibilité dans la recherche. Elle a aussi pris des mesures temporaires visant l'IA de Meta sur WhatsApp.",
+          "pourquoi": "La concurrence devient un levier de régulation de l'IA générative dans la recherche.",
+          "source": "AI Affairs",
+          "url": "https://www.aiaffairs.com/government/turkey-google-ai-search-meta-whatsapp-measures/",
+          "logo": "google.com",
+          "importance": 1
+        }
+      ]
+    }
+  ]
+}

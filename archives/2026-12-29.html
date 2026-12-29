@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le Brief IA · Mardi 29 décembre 2026</title>
+<meta name="description" content="Intrusion chez Mistral Vibe, le projet de loi chinoise sur l&#x27;IA en première lecture et OpenAI revendique une preuve mathématique encore non validée">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,800;1,9..144,400&family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f7fb; --bg2:#eef0f6; --card:#ffffff; --card2:#f4f5fa; --ink:#141a2e; --muted:#5d6680;
+  --line:#e2e5ef; --accent:#4f46e5; --accent-ink:#ffffff;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --head:"Space Grotesk","Inter",system-ui,sans-serif;
+  --title:"Fraunces",Georgia,"Times New Roman",serif;
+  color-scheme:light;
+}
+/* Couleur par thème */
+.t-modeles-produits{--c:#4f46e5;--g1:#4338ca;--g2:#7c3aed}
+.t-recherche-science{--c:#0d9488;--g1:#0f766e;--g2:#0891b2}
+.t-business-marche{--c:#d97706;--g1:#c2410c;--g2:#f59e0b}
+.t-regulation-societe{--c:#e11d48;--g1:#be123c;--g2:#f43f5e}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.kick{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.dot{display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--c,var(--accent));margin-right:8px;vertical-align:1px}
+
+/* En-tête centré */
+.mast{text-align:center;padding:30px 0 22px;background:var(--card);border-bottom:1px solid var(--line)}
+.mast .kick{color:var(--muted);letter-spacing:.24em}
+.logo{display:inline-block;margin:4px 0 8px;font-family:var(--title);font-weight:800;font-size:clamp(46px,8vw,78px);
+  line-height:1;letter-spacing:-.025em;text-decoration:none;font-variation-settings:"opsz" 144}
+.logo span{font-family:var(--head);font-weight:700;font-size:.42em;vertical-align:.62em;margin-left:.18em;
+  background:var(--accent);color:var(--accent-ink);padding:.1em .32em;border-radius:.28em;letter-spacing:0}
+.tagline{font-family:var(--title);font-style:italic;font-size:17px;color:var(--muted)}
+.rule{width:64px;height:3px;background:var(--accent);border-radius:3px;margin:16px auto 0}
+/* Menu des thèmes */
+.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 90%,transparent);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top nav{display:flex;justify-content:center;gap:4px;padding:10px 0;overflow-x:auto;scrollbar-width:none}
+@media (max-width:820px){ .top nav{justify-content:flex-start} }
+.top nav a{flex:none;text-decoration:none;font-size:13px;font-weight:500;padding:6px 11px;border-radius:8px;color:var(--muted)}
+.top nav a:hover{background:var(--card);color:var(--ink)}
+.top nav a.btn{background:var(--ink);color:var(--bg);font-weight:600}
+
+/* Titre du jour */
+.hero{padding:34px 0 10px;text-align:center}
+.hero .kick{color:var(--accent)}
+.hero h1{font-family:var(--head);font-weight:700;font-size:clamp(26px,4vw,40px);line-height:1.15;
+  letter-spacing:-.02em;margin:10px auto 0;max-width:900px}
+.hero .meta{margin-top:12px;color:var(--muted);font-size:14px}
+.hero .meta a{color:var(--accent);text-decoration:none}
+
+/* En-têtes de bloc */
+.blk{margin-top:38px}
+.blk-h{display:flex;align-items:center;justify-content:space-between;margin:0 0 14px}
+.blk-h h2{font-family:var(--head);font-size:24px;margin:0;letter-spacing:-.01em;display:flex;align-items:center}
+.blk-h .kick{color:var(--muted)}
+
+/* L'essentiel : liste à filets */
+.ess{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.ess li{display:flex;gap:14px;align-items:baseline;padding:12px 14px;border-bottom:1px solid var(--line);
+  border-left:3px solid var(--accent);background:var(--card)}
+.ess li b{font-family:var(--mono);color:var(--accent);font-size:13px}
+
+/* À la une : grands encadrés colorés */
+.une-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:720px){ .une-grid{grid-template-columns:1fr} }
+.une{box-shadow:0 12px 30px -12px var(--g1);position:relative;border-radius:18px;padding:26px 26px 22px;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,var(--g1),var(--g2));display:flex;flex-direction:column;min-height:240px}
+.une::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;
+  background:rgba(255,255,255,.08)}
+.une .kick{color:rgba(255,255,255,.85)}
+.une h3{font-family:var(--head);font-size:clamp(20px,2.4vw,26px);line-height:1.2;margin:12px 0 10px;letter-spacing:-.01em}
+.une h3 a{text-decoration:none}
+.une h3 a:hover{text-decoration:underline}
+.une p{margin:0 0 12px;color:rgba(255,255,255,.88);font-size:15px}
+.une .why{font-size:14px;background:rgba(0,0,0,.2);border-radius:10px;padding:10px 12px}
+.une .src{margin-top:auto;padding-top:12px;font-family:var(--mono);font-size:12px}
+.une .src a{color:#fff;text-decoration:none;font-weight:600}
+.une-grid .une:first-child:nth-last-child(odd){grid-column:1/-1}
+.une-grid .une:first-child:nth-last-child(odd) h3{font-size:clamp(22px,3vw,30px)}
+
+/* Sections : grille de cartes */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}
+.card{box-shadow:0 1px 2px rgba(20,26,46,.04);background:var(--card);border:1px solid var(--line);border-left:3px solid var(--c);border-radius:12px;
+  padding:18px 20px;display:flex;flex-direction:column;transition:transform .15s ease,border-color .15s ease}
+.card:hover{transform:translateY(-2px);border-color:var(--c);box-shadow:0 10px 24px rgba(20,26,46,.08)}
+.card .kick{color:var(--c)}
+.card h3{font-family:var(--head);font-size:19px;line-height:1.25;margin:8px 0 8px}
+.card h3 a{text-decoration:none}
+.card h3 a:hover{color:var(--c)}
+.card p{margin:0 0 10px;font-size:15px}
+.card .why{font-size:14px;color:var(--muted);background:var(--card2);border-radius:8px;padding:9px 11px}
+.card .why b,.une .why b{color:inherit;font-weight:700}
+.card .src{margin-top:auto;padding-top:8px;font-family:var(--mono);font-size:11.5px;color:var(--muted)}
+.card .src a{color:var(--c);text-decoration:none}
+.card .lvl{margin-left:auto;color:var(--c);font-size:15px;line-height:1}
+
+/* Archives */
+.arch{list-style:none;padding:0;margin:26px 0;display:grid;gap:12px}
+.arch a{display:grid;grid-template-columns:200px 1fr auto;gap:16px;padding:18px 20px;text-decoration:none;
+  align-items:baseline;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px}
+.arch a:hover{border-color:var(--accent)}
+.arch .d{font-family:var(--mono);color:var(--accent);font-size:12px;text-transform:uppercase}
+.arch .t{font-family:var(--head);font-size:19px;line-height:1.3}
+.arch .n{font-family:var(--mono);font-size:12px;color:var(--muted);white-space:nowrap}
+@media (max-width:640px){ .arch a{grid-template-columns:1fr} }
+
+
+/* Icônes & logos */
+.ico{width:20px;height:20px;flex:none}
+.blk-h h2 .ico{width:26px;height:26px;color:var(--c,var(--accent));margin-right:10px;padding:4px;
+  background:color-mix(in srgb,var(--c,var(--accent)) 12%,transparent);border-radius:8px;box-sizing:content-box}
+.top nav a .ico{width:15px;height:15px;vertical-align:-3px;margin-right:5px}
+.une .big{position:absolute;right:18px;top:18px;width:84px;height:84px;color:rgba(255,255,255,.22);stroke-width:1.5}
+.une h3{padding-right:90px}
+.who{display:flex;align-items:center;gap:10px;min-width:0}
+.logo-src{width:28px;height:28px;border-radius:8px;background:#fff;padding:3px;flex:none;
+  box-shadow:0 0 0 1px var(--line)}
+.une .logo-src{box-shadow:none}
+.who .kick{overflow:hidden;text-overflow:ellipsis}
+footer{margin:56px 0 0;padding:24px 0 44px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+footer a{color:var(--accent)}
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap">
+  <a class="logo" href="../index.html">Le Brief<span>IA</span></a>
+  <div class="tagline">L'actualité de l'IA en 5 minutes, chaque matin</div>
+  <div class="rule"></div>
+</div></header>
+<div class="top"><div class="wrap"><nav><a href="#modeles-produits"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v2M15 3v2M9 19v2M15 19v2M3 9h2M3 15h2M19 9h2M19 15h2"/><rect x="5" y="5" width="14" height="14" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg>Modèles &amp; produits</a><a href="#recherche-science"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7 15h10"/></svg>Recherche &amp; science</a><a href="#business-marche"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/><path d="M15 7h5v5"/></svg>Business &amp; marché</a><a href="#regulation-societe"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14"/><path d="M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/></svg>Régulation &amp; société</a><a class="btn" href="../archives/index.html">Archives</a></nav></div></div>
+<main class="wrap">
+<div class="hero">
+  <div class="kick"><span class="dot"></span>Édition n°19 · Mardi 29 décembre 2026</div>
+  <h1>Intrusion chez Mistral Vibe, le projet de loi chinoise sur l&#x27;IA en première lecture et OpenAI revendique une preuve mathématique encore non validée</h1>
+  <div class="meta">11 sujets · <a href="../archives/index.html">toutes les éditions →</a></div>
+</div>
+<section class="blk"><div class="blk-h"><h2><span class="dot"></span>L'essentiel</h2><span class="kick">3 points</span></div><ol class="ess"><li><b>01</b><span>Mistral AI prévient des utilisateurs de Vibe qu&#x27;un tiers a accédé à un nombre limité de bacs à sable créés les 3 et 4 novembre : code, fichiers et identifiants ont pu être exposés, et il faut renouveler les secrets.</span></li><li><b>02</b><span>Le projet de loi chinoise sur l&#x27;IA, qui compterait 81 articles selon des agrégateurs, est examiné par la commission permanente de l&#x27;Assemblée nationale populaire lors de sa session du 28 au 31 décembre.</span></li><li><b>03</b><span>OpenAI affirme qu&#x27;un modèle interne a prouvé la partie « rang » de la conjecture de Birch et Swinnerton-Dyer ; la preuve passe des vérifications logicielles mais n&#x27;est validée ni par les mathématiciens ni par le Clay Institute.</span></li></ol></section>
+<section class="blk"><div class="blk-h"><h2><span class="dot"></span>À la une</h2><span class="kick">3 sujets</span></div><div class="une-grid"><article class="une t-modeles-produits">
+  <svg class="big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v2M15 3v2M9 19v2M15 19v2M3 9h2M3 15h2M19 9h2M19 15h2"/><rect x="5" y="5" width="14" height="14" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg>
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=mistral.ai&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Modèles &amp; produits / ActuIA (relayant l&#x27;avis de Mistral)</div></div>
+  <h3><a href="https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/" target="_blank" rel="noopener">Mistral AI alerte des utilisateurs de Vibe après une intrusion dans des bacs à sable</a></h3>
+  <p>Dans un courriel daté du 24 décembre, Mistral indique qu&#x27;un tiers non identifié a accédé à un nombre limité de bacs à sable Vibe créés les 3 et 4 novembre. Du code issu de GitHub, des fichiers, l&#x27;historique de session et des identifiants ont pu être exposés, sans que l&#x27;entreprise puisse dire ce qui a été copié. L&#x27;accès de l&#x27;intrus a été révoqué ; les clients concernés doivent changer leurs mots de passe et clés.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Les environnements d&#x27;exécution d&#x27;agents de code concentrent des secrets, et l&#x27;incident rappelle qu&#x27;il faut y mettre des identifiants à droits limités.</p>
+  <div class="src"><a href="https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/" target="_blank" rel="noopener">Lire la source →</a></div>
+</article><article class="une t-recherche-science">
+  <svg class="big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7 15h10"/></svg>
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=openai.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Recherche &amp; science / The Next Web</div></div>
+  <h3><a href="https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof" target="_blank" rel="noopener">OpenAI revendique une preuve de la partie « rang » de la conjecture de Birch et Swinnerton-Dyer</a></h3>
+  <p>Publié le 19 décembre, un texte d&#x27;environ 900 pages, produit par un modèle interne non publié, établit selon OpenAI l&#x27;égalité du rang pour les courbes elliptiques sur les rationnels, avec 23 600 fichiers Lean. Le coefficient dominant reste indéterminé en général. Aucune validation externe n&#x27;est confirmée par OpenAI et le Clay Institute ne reconnaît pas le résultat ; des rapports de presse font état de vérifications logicielles réussies, non confirmées ici.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Si elle tient, ce serait un jalon majeur pour l&#x27;IA en mathématiques ; pour l&#x27;instant, c&#x27;est une revendication à vérifier.</p>
+  <div class="src"><a href="https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof" target="_blank" rel="noopener">Lire la source →</a></div>
+</article><article class="une t-regulation-societe">
+  <svg class="big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14"/><path d="M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/></svg>
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=npc.gov.cn&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Régulation &amp; société / China Daily / AI Affairs</div></div>
+  <h3><a href="https://global.chinadaily.com.cn/a/202612/22/WS6b29d148e4b03ebf851a3ab0.html" target="_blank" rel="noopener">La Chine examine en première lecture son projet de loi sur l&#x27;IA</a></h3>
+  <p>La commission permanente de l&#x27;Assemblée nationale populaire tient sa session de fin d&#x27;année du 28 au 31 décembre, avec un projet de loi sur l&#x27;IA à l&#x27;ordre du jour. Selon AI Affairs, citant Reuters, le texte compterait 81 articles, réglementerait l&#x27;IA par niveaux et prévoirait une responsabilité juridique ; ces détails restent à confirmer par une source officielle.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> La Chine passerait de règles sectorielles à une loi-cadre, ce qui pèsera sur les acteurs mondiaux.</p>
+  <div class="src"><a href="https://global.chinadaily.com.cn/a/202612/22/WS6b29d148e4b03ebf851a3ab0.html" target="_blank" rel="noopener">Lire la source →</a></div>
+</article></div></section>
+<section class="blk t-modeles-produits" id="modeles-produits"><div class="blk-h"><h2><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v2M15 3v2M9 19v2M15 19v2M3 9h2M3 15h2M19 9h2M19 15h2"/><rect x="5" y="5" width="14" height="14" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg>Modèles &amp; produits</h2><span class="kick">3 sujets</span></div><div class="grid"><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=nvidia.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">JournalArta</div><span class="lvl" title="Sujet important">★</span></div>
+  <h3><a href="https://journalarta.com/en/2026/12/28/nvidia-ai-models-chip-customers-nemotron/" target="_blank" rel="noopener">Nvidia veut devenir une « entreprise de modèles de pointe » avec Nemotron 4</a></h3>
+  <p>Selon un article du 28 décembre fondé sur un entretien de Jensen Huang, Nvidia veut proposer des modèles ouverts assez proches de la frontière pour que des partenaires les spécialisent. Nemotron 4 Super est attendu début 2027. Le groupe se place ainsi en concurrent partiel de clients comme OpenAI et Anthropic.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Le principal fournisseur de puces monte dans la couche modèles, ce qui rebat les relations avec ses plus gros acheteurs.</p>
+  <div class="src"><a href="https://journalarta.com/en/2026/12/28/nvidia-ai-models-chip-customers-nemotron/" target="_blank" rel="noopener">Lire la source →</a></div>
+</article><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=baidu.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">TechNode</div></div>
+  <h3><a href="https://technode.com/2026/12/16/baidu-folds-agent-platform-capabilities-into-digital-human-business-ahead-of-shutdown/" target="_blank" rel="noopener">Baidu ferme sa plateforme d&#x27;agents AgentBuilder le 31 décembre</a></h3>
+  <p>La plateforme d&#x27;agents Wenxin de Baidu cesse de fonctionner le 31 décembre ; agents, plugins, flux de travail et bases de connaissances deviendront indisponibles. Ses capacités sont intégrées à Baidu Yijing, son produit d&#x27;humains numériques. La création de nouveaux agents était déjà bloquée depuis le 31 août.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Les plateformes d&#x27;agents autonomes peinent à durer ; les groupes chinois les fondent dans des produits existants.</p>
+  <div class="src"><a href="https://technode.com/2026/12/16/baidu-folds-agent-platform-capabilities-into-digital-human-business-ahead-of-shutdown/" target="_blank" rel="noopener">Lire la source →</a></div>
+</article></div></section>
+<section class="blk t-business-marche" id="business-marche"><div class="blk-h"><h2><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/><path d="M15 7h5v5"/></svg>Business &amp; marché</h2><span class="kick">3 sujets</span></div><div class="grid"><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=nvidia.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">AI Affairs</div><span class="lvl" title="Sujet important">★</span></div>
+  <h3><a href="https://www.aiaffairs.com/markets/nvidia-70-billion-ai-investments-2026/" target="_blank" rel="noopener">Nvidia a investi au moins 70 Md$ dans l&#x27;écosystème de l&#x27;IA en 2026</a></h3>
+  <p>D&#x27;après AI Affairs, qui cite CNBC, Zacks et Dealroom, Nvidia a participé à 148 tours de financement en 2026 contre 97 en 2025. Ses achats d&#x27;actions ont atteint 58 Md$ sur neuf mois à fin octobre, notamment dans OpenAI, Anthropic et xAI.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Nvidia finance des clients qui achètent ses puces, ce qui soulève la question de la circularité du financement de l&#x27;IA.</p>
+  <div class="src"><a href="https://www.aiaffairs.com/markets/nvidia-70-billion-ai-investments-2026/" target="_blank" rel="noopener">Lire la source →</a></div>
+</article><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=openai.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">AI Affairs (d&#x27;après Stocktwits)</div></div>
+  <h3><a href="https://www.aiaffairs.com/markets/openai-suppliers-fall-reported-revenue-miss/" target="_blank" rel="noopener">Les fournisseurs d&#x27;OpenAI reculent après des objectifs trimestriels qui auraient été manqués</a></h3>
+  <p>Selon Stocktwits, relayé par AI Affairs et non confirmé par OpenAI, l&#x27;entreprise aurait raté ses objectifs internes du quatrième trimestre. Oracle perdait près de 4 % et CoreWeave plus de 5 % en avant-Bourse. Il s&#x27;agit d&#x27;informations rapportées, non vérifiées à la source.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Le marché reste très sensible à la capacité d&#x27;OpenAI à honorer ses engagements d&#x27;infrastructure.</p>
+  <div class="src"><a href="https://www.aiaffairs.com/markets/openai-suppliers-fall-reported-revenue-miss/" target="_blank" rel="noopener">Lire la source →</a></div>
+</article><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=digital.go.jp&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">AI Affairs (d&#x27;après DigiTimes)</div></div>
+  <h3><a href="https://www.aiaffairs.com/government/japan-ai-chips-fiscal-2027-budget-proposal/" target="_blank" rel="noopener">Le Japon proposerait près de 2 000 Md¥ pour l&#x27;IA et les semi-conducteurs</a></h3>
+  <p>Selon DigiTimes, relayé par AI Affairs, le gouvernement japonais proposerait environ 2 000 Md¥ (environ 12 Md$) pour l&#x27;IA et les puces dans le budget de l&#x27;exercice démarrant en avril 2027. Il s&#x27;agit d&#x27;une proposition, pas d&#x27;un budget voté.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Tokyo poursuit une politique de souveraineté technologique, à l&#x27;image des autres grandes économies.</p>
+  <div class="src"><a href="https://www.aiaffairs.com/government/japan-ai-chips-fiscal-2027-budget-proposal/" target="_blank" rel="noopener">Lire la source →</a></div>
+</article></div></section>
+<section class="blk t-regulation-societe" id="regulation-societe"><div class="blk-h"><h2><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14"/><path d="M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/></svg>Régulation &amp; société</h2><span class="kick">4 sujets</span></div><div class="grid"><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=governing.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">Governing</div><span class="lvl" title="Sujet important">★</span></div>
+  <h3><a href="https://www.governing.com/artificial-intelligence/states-take-ai-companies-to-court-citing-threat-to-humanity" target="_blank" rel="noopener">Quatre États américains attaquent en justice les grands développeurs d&#x27;IA</a></h3>
+  <p>Le Nouveau-Mexique, le Rhode Island, le Kentucky et le New Hampshire ont déposé une plainte fédérale contre OpenAI, Anthropic, Google, Meta, SpaceX et des entreprises chinoises. Ils réclament notamment une évaluation indépendante et des normes de sécurité avant tout nouveau modèle à haut risque. Les entreprises contestent les accusations ; aucune décision sur le fond n&#x27;a été rendue.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Des États tentent d&#x27;imposer par la voie judiciaire un encadrement que le niveau fédéral n&#x27;a pas fixé.</p>
+  <div class="src"><a href="https://www.governing.com/artificial-intelligence/states-take-ai-companies-to-court-citing-threat-to-humanity" target="_blank" rel="noopener">Lire la source →</a></div>
+</article><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=aiaffairs.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">AI Affairs</div><span class="lvl" title="Sujet important">★</span></div>
+  <h3><a href="https://www.aiaffairs.com/government/four-us-states-ai-laws-january-2027/" target="_blank" rel="noopener">Quatre États américains appliquent de nouvelles règles sur l&#x27;IA au 1er janvier</a></h3>
+  <p>D&#x27;après AI Affairs, l&#x27;Illinois exige des plans de prévention des catastrophes de la part des grands développeurs de modèles avancés, avec audit indépendant, et la Californie interdit pendant quatre ans la vente de jouets contenant des chatbots.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> Le patchwork réglementaire américain se renforce État par État.</p>
+  <div class="src"><a href="https://www.aiaffairs.com/government/four-us-states-ai-laws-january-2027/" target="_blank" rel="noopener">Lire la source →</a></div>
+</article><article class="card">
+  <div class="who"><img class="logo-src" src="https://www.google.com/s2/favicons?domain=google.com&amp;sz=64" alt="" width="28" height="28" loading="lazy"><div class="kick">AI Affairs</div></div>
+  <h3><a href="https://www.aiaffairs.com/government/turkey-google-ai-search-meta-whatsapp-measures/" target="_blank" rel="noopener">La Turquie ordonne à Google de ne pas pénaliser les éditeurs qui limitent l&#x27;usage IA de leurs contenus</a></h3>
+  <p>Selon AI Affairs, l&#x27;autorité turque de la concurrence exige que Google laisse les éditeurs de presse régler l&#x27;usage de leurs contenus par l&#x27;IA sans perdre en visibilité dans la recherche. Elle a aussi pris des mesures temporaires visant l&#x27;IA de Meta sur WhatsApp.</p>
+  <p class="why"><b>Pourquoi ça compte.</b> La concurrence devient un levier de régulation de l&#x27;IA générative dans la recherche.</p>
+  <div class="src"><a href="https://www.aiaffairs.com/government/turkey-google-ai-search-meta-whatsapp-measures/" target="_blank" rel="noopener">Lire la source →</a></div>
+</article></div></section>
+<footer>
+  Revue générée automatiquement chaque matin par un agent Claude Code.
+  Les résumés sont des reformulations ; lisez les sources pour le détail.<br>
+  <a href="../archives/index.html">Toutes les éditions</a>
+</footer>
+</main>
+</body>
+</html>
