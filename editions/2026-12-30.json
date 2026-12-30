@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-30",
+  "titre": "Google signale un vol de code de deux modèles, Anthropic retire un module de collecte de Claude Desktop et le Wall Street s'inquiète de l'IA",
+  "essentiel": [
+    "Google a annoncé qu'un pirate a dérobé des copies de code utilisé pour deux de ses modèles d'IA ; le titre Alphabet a reculé lors de la séance du 29 décembre.",
+    "Anthropic a désactivé le module « Umber Finch » de Claude Desktop, un composant chiffré qui collectait plus de 130 données sur les machines, et dit l'avoir conçu contre les fermes de comptes.",
+    "Oracle aurait conclu un emprunt d'environ 16 Md$ pour acheter des puces sur mesure destinées aux centres de données d'OpenAI, selon The Information relayé par Reuters (non confirmé officiellement)."
+  ],
+  "sections": [
+    {
+      "theme": "Modèles & produits",
+      "articles": [
+        {
+          "titre": "Anthropic retire de Claude Desktop un module de contrôle des appareils",
+          "resume": "Un module chiffré baptisé Umber Finch, repéré par des chercheurs, collectait plus de 130 données sur les machines (fuseau horaire, langue, réglages TPM et Secure Boot, présence d'un proxy sur le port 7890). Anthropic l'a désactivé par une mise à jour qui rétablit une version sans le composant. Un salarié, Addy Osmani, explique qu'il visait les fermes de comptes et les revendeurs d'accès, ne tournait que sur une partie des installations et ne lisait pas les conversations.",
+          "pourquoi": "Un composant opaque activé à distance sur des postes d'utilisateurs fragilise la confiance, d'autant qu'Anthropic n'a pas détaillé les données reçues ni leur durée de conservation.",
+          "source": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+          "logo": "anthropic.com",
+          "importance": 3
+        },
+        {
+          "titre": "Sand.ai publie en open source le modèle vidéo MAGI-2, adapté aux puces chinoises",
+          "resume": "Le modèle de base compte environ 482 Md de paramètres en mélange d'experts, dont 27 Md actifs par jeton, et produit de la vidéo avec audio en 540p ou 720p. Poids et code d'inférence sont ouverts depuis le 29 décembre, et plus d'une dizaine de partenaires, dont Metax et Moore Threads, l'ont adapté dès le premier jour. La licence n'est pas précisée dans l'article.",
+          "pourquoi": "Un modèle vidéo ouvert de cette taille, prêt sur des puces nationales, montre l'avance de l'écosystème chinois sur l'open source hors Nvidia.",
+          "source": "QbitAI",
+          "url": "https://www.qbitai.com/2026/12/520025.html",
+          "logo": "sand.ai",
+          "importance": 2
+        },
+        {
+          "titre": "Google récapitule ses 60 annonces IA de 2026",
+          "resume": "Le bilan annuel de Google cite notamment les familles Gemini 3.x, Gemma 4 en poids ouverts, les TPU de huitième génération et, pour décembre, Nano Banana 3, Gemini Titanium (cyberdéfense), Gemini Helium et CellGemma pour la recherche sur le cancer.",
+          "pourquoi": "Le rythme de sortie, un nouveau modèle presque chaque mois, résume la course aux versions de 2026.",
+          "source": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+          "logo": "google.com",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Business & marché",
+      "articles": [
+        {
+          "titre": "Google dit qu'un pirate a dérobé du code lié à deux de ses modèles d'IA",
+          "resume": "Selon Reuters, Google a indiqué qu'un pirate avait volé des copies de code utilisé pour deux de ses modèles. Alphabet a reculé en Bourse le 29 décembre, dans une séance où Wall Street a fini en baisse (S&P 500 : -0,34 %, Nasdaq : -0,61 %). Les détails sur les modèles concernés n'ont pas été précisés dans la dépêche.",
+          "pourquoi": "Le code des modèles de pointe devient une cible, et les marchés réagissent déjà aux incidents de sécurité des laboratoires.",
+          "source": "Reuters via Boursorama",
+          "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-baisse-l-ia-incite-a-la-prudence-a19964e7ec12247eeda41b5b43ff189c",
+          "logo": "google.com",
+          "importance": 3
+        },
+        {
+          "titre": "Oracle emprunterait environ 16 Md$ pour acheter des puces destinées à OpenAI",
+          "resume": "D'après The Information, cité par Reuters, Oracle a conclu un emprunt allant jusqu'à 16 Md$ pour acquérir des puces sur mesure pour les centres de données d'OpenAI. Ce serait le premier accord de financement de ce type pour OpenAI. L'information n'est pas confirmée par les entreprises dans la dépêche.",
+          "pourquoi": "La charge de l'infrastructure d'OpenAI se déporte vers ses partenaires, qui s'endettent pour la porter.",
+          "source": "Reuters via Boursorama",
+          "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-baisse-l-ia-incite-a-la-prudence-a19964e7ec12247eeda41b5b43ff189c",
+          "logo": "oracle.com",
+          "importance": 2
+        },
+        {
+          "titre": "Nvidia : 139 opérations d'investissement en 2026 selon PitchBook",
+          "resume": "TechCrunch fait le point sur les paris de Nvidia : 139 opérations en 2026 d'après PitchBook, contre 67 en 2025, hors son fonds NVentures. Le panorama rappelle 30 Md$ investis dans OpenAI en mars et le rachat annoncé de Hugging Face pour 12,93 Md$.",
+          "pourquoi": "Nvidia finance ses clients et l'écosystème qui achète ses puces, ce qui nourrit les critiques sur un financement circulaire.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "logo": "nvidia.com",
+          "importance": 1
+        },
+        {
+          "titre": "2027 : l'IA coûterait moins cher à utiliser et plus cher à construire",
+          "resume": "D'après des données de Ramp, la consommation de jetons a bondi de 89 % depuis l'été alors que les dépenses sont restées stables. Les investisseurs interrogés prévoient un possible doublement du prix de location des GPU, une consolidation des « neoclouds » et un glissement vers des modèles ouverts jugés suffisants.",
+          "pourquoi": "L'écart entre usage croissant et revenus stables met la pression sur la rentabilité des fournisseurs de modèles fermés.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "logo": "techcrunch.com",
+          "importance": 1
+        },
+        {
+          "titre": "Le directeur de l'IA de Meta s'excuse après la fuite d'un enregistrement privé",
+          "resume": "Le New York Times a obtenu un enregistrement de propos tenus à l'été 2026 par Alexandr Wang devant des fondateurs. Il y juge que l'IA fera mieux que les humains pour bâtir des entreprises et que les États devraient redistribuer les richesses créées, avec un langage insultant envers les humains. Wang s'est excusé sur X et parle d'extraits sortis de leur contexte ; Meta n'a pas commenté dans l'article.",
+          "pourquoi": "Le décalage avec le discours public de Meta sur l'IA au service des travailleurs alimente le débat sur l'emploi.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+          "logo": "meta.com",
+          "importance": 2
+        }
+      ]
+    },
+    {
+      "theme": "Régulation & société",
+      "articles": [
+        {
+          "titre": "Trump annonce que la loi limitant les exportations de puces d'IA vers la Chine devrait entrer en vigueur",
+          "resume": "D'après la dépêche Reuters du 30 décembre, Donald Trump a déclaré que le texte, déjà adopté par le Congrès, devrait entrer en vigueur. Ce point prolonge le suivi de la veille sans détail nouveau sur le contenu du texte.",
+          "pourquoi": "Il durcit durablement l'accès de la Chine aux puces avancées américaines, avec des effets attendus sur Nvidia.",
+          "source": "Reuters via Boursorama",
+          "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-baisse-l-ia-incite-a-la-prudence-a19964e7ec12247eeda41b5b43ff189c",
+          "logo": "nvidia.com",
+          "importance": 2
+        },
+        {
+          "titre": "Sony autorise l'entraînement d'IA sur les données PlayStation, sans option de refus dédiée",
+          "resume": "La version 10 de la politique de confidentialité PlayStation, en vigueur le 29 septembre selon la notice japonaise, permet d'utiliser des données personnelles pour entraîner des modèles d'IA. Parmi sept choix de confidentialité, aucun ne concerne l'IA. Le courriel envoyé vers Noël ne mentionnerait pas ce point ; Sony n'a pas répondu aux demandes de précisions publiées à ce jour.",
+          "pourquoi": "Les changements de politique de données au profit de l'IA passent par des notifications discrètes, ce qui attire l'attention des autorités de protection.",
+          "source": "PPC Land",
+          "url": "https://ppc.land/playstations-ai-clause-took-effect-in-september-the-email-came-at-christmas/",
+          "logo": "playstation.com",
+          "importance": 2
+        }
+      ]
+    }
+  ]
+}
