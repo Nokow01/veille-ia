@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-31",
+  "titre": "Alphabet juge matériel le vol de code Gemini, SpaceX accusé d'avoir entraîné Grok avec Claude et les patrons de l'IA convoqués au Congrès le 9 février",
+  "essentiel": [
+    "Alphabet a déclaré à la SEC que le vol de code lié à Gemini 4 Hydrogen et Gemini 4 Carbon était « matériel » pour les investisseurs, sans dire si les poids des modèles ont été pris.",
+    "Selon le New York Times, des ingénieurs de SpaceX ont utilisé Claude pendant plus d'un an pour entraîner Grok ; Elon Musk conteste l'ampleur et la version des faits.",
+    "Les dirigeants d'Anthropic, Google, Meta, OpenAI et SpaceX doivent témoigner le 9 février 2027 devant la commission Énergie et Commerce de la Chambre des représentants."
+  ],
+  "sections": [
+    {
+      "theme": "Modèles & produits",
+      "articles": [
+        {
+          "titre": "Alphabet qualifie de « matériel » le vol de code lié à Gemini 4",
+          "resume": "Dans un dépôt 8-K du 29 décembre, Alphabet indique qu'un pirate a exploité un identifiant d'employé pour entrer dans un environnement de test cloud isolé, pendant les fêtes, et copier du code lié à Gemini 4 Hydrogen et Gemini 4 Carbon. Le document ne précise ni le code pris ni si les poids des modèles sont concernés. Google affirme que ses produits fonctionnent, que les données clients semblent intactes et qu'aucune altération des modèles n'est constatée.",
+          "pourquoi": "Classer l'incident comme matériel pour les investisseurs montre qu'il est pris au sérieux, alors que l'étendue réelle de la fuite reste inconnue.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+          "logo": "google.com",
+          "importance": 3
+        },
+        {
+          "titre": "SpaceX aurait entraîné Grok avec les réponses de Claude pendant plus d'un an",
+          "resume": "Le New York Times, qui s'appuie sur plus d'une douzaine de salariés actuels et anciens, affirme que des ingénieurs de SpaceX ont utilisé Claude pour entraîner Grok, jusqu'à lancer une collecte de 100 000 exemples de code. Anthropic s'était plaint en novembre, et SpaceX a arrêté ces projets. Elon Musk répond que c'est lui qui a coupé l'accès et que la part de Claude est « microscopique » ; ses affirmations, dont un contrat Tesla–Anthropic, ne sont pas confirmées.",
+          "pourquoi": "L'affaire illustre la bataille autour de la distillation, interdite par les conditions d'Anthropic, entre concurrents qui sont aussi clients.",
+          "source": "The Next Web",
+          "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+          "logo": "anthropic.com",
+          "importance": 3
+        },
+        {
+          "titre": "Anthropic impose 30 jours de conservation des données pour Claude Opus 5.6, même en « zéro rétention »",
+          "resume": "Les entreprises sous contrat de rétention zéro verront leurs requêtes et réponses conservées 30 jours avec Opus 5.6, comme c'est déjà le cas pour d'autres modèles de la firme. Anthropic invoque la sécurité, certaines attaques de jailbreak n'apparaissant que sur plusieurs requêtes, et assure ne pas utiliser ces données pour l'entraînement. Des exceptions sont possibles, ou le retour à Opus 5.5.",
+          "pourquoi": "Les clients sensibles doivent désormais choisir entre le modèle le plus récent et la confidentialité totale.",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+          "logo": "anthropic.com",
+          "importance": 2
+        },
+        {
+          "titre": "Anthropic supprimera les données de son test antifraude sur Claude Desktop",
+          "resume": "Le test a touché moins de 10 % des comptes Free, Pro, Max et Ultra du 15 au 27 décembre, pas les comptes Team ni Enterprise. Anthropic dit qu'il ne lisait ni les conversations ni les documents, vise les comptes revendant des accès, et promet de supprimer les données collectées sauf obligation légale. Elle s'engage à plus de transparence pour de futurs tests.",
+          "pourquoi": "Complète le retrait du module signalé hier : l'entreprise répond à la critique en effaçant les données.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+          "logo": "anthropic.com",
+          "importance": 2
+        },
+        {
+          "titre": "1X livre ses premiers robots NEO à son entourage, sans téléopération",
+          "resume": "Selon une mise à jour du 29 décembre, 1X a commencé à livrer NEO à des proches de l'équipe dans la baie de San Francisco. Le mode de contrôle à distance a été retiré du produit de base : le modèle du monde et la navigation tournent sur une puce Nvidia Thor embarquée. Les livraisons aux développeurs glissent à 2027 et aucune date n'est donnée pour les foyers.",
+          "pourquoi": "Le robot domestique passe en autonomie complète, mais le calendrier grand public reste flou.",
+          "source": "Unite.AI",
+          "url": "https://www.unite.ai/1x-begins-neo-home-robot-deliveries-to-friends-and-family/",
+          "logo": "1x.tech",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Recherche & science",
+      "articles": [
+        {
+          "titre": "Une preuve assistée par IA de la correspondance de Langlands est en cours de vérification",
+          "resume": "Un auteur anonyme a publié sur GitHub un code Lean de plus de 18 millions de lignes qui prétend établir la réciprocité de Langlands pour les groupes linéaires généraux sur les corps de nombres. Selon SiliconANGLE, l'auditeur Andrew Sutherland (MIT) avait vu cinq vérifications sur huit réussies et rien de rejeté, deux n'ayant pas pu tourner. Même si elles passent, elles ne disent pas si les énoncés signifient bien ce que leurs noms laissent croire ; la paternité reste non confirmée.",
+          "pourquoi": "Si la preuve tient, ce serait un résultat majeur obtenu avec une IA ; en attendant, c'est une affirmation non validée.",
+          "source": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/",
+          "logo": "lean-lang.org",
+          "importance": 2
+        }
+      ]
+    },
+    {
+      "theme": "Business & marché",
+      "articles": [
+        {
+          "titre": "Oracle emprunterait jusqu'à 15,7 Md$ à Broadcom pour des puces OpenAI",
+          "resume": "Selon The Information, relayé par CNBC, Oracle financerait via Broadcom l'achat des puces d'inférence Jalapeño d'OpenAI. Des dépôts SEC d'Oracle et de Broadcom confirment un prêt aux conditions concordantes (taux fixe de 5,5 %, tirage possible jusqu'en mars 2029), mais sans nommer OpenAI ni les puces. Le lien avec OpenAI reste donc non confirmé par les entreprises.",
+          "pourquoi": "Précise le montage évoqué hier (environ 16 Md$) : le financement des puces passe par des prêts entre fournisseurs.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+          "logo": "oracle.com",
+          "importance": 1
+        },
+        {
+          "titre": "Entrust rachète PlainID pour sécuriser les agents d'IA",
+          "resume": "Entrust annonce l'acquisition de la start-up israélienne PlainID, spécialisée dans l'autorisation en temps réel ; le prix n'est pas public et Calcalist l'estime à environ 250 M$. Une centaine de salariés rejoindront une nouvelle unité dédiée à la sécurité des agents autonomes. L'opération n'est pas encore finalisée.",
+          "pourquoi": "Décider ce que chaque agent a le droit de faire devient un marché à part entière.",
+          "source": "Calcalist",
+          "url": "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl",
+          "logo": "entrust.com",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Régulation & société",
+      "articles": [
+        {
+          "titre": "Cinq patrons de l'IA convoqués au Congrès américain le 9 février",
+          "resume": "La commission Énergie et Commerce de la Chambre annonce la venue de Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman et Elon Musk le 9 février 2027. Les élus citent des cyberattaques assistées par IA contre des agences, des craintes sur le chiffrement et un sondage où une majorité d'Américains juge l'IA trop rapide. Frank Pallone, futur président de la commission, veut en faire une priorité.",
+          "pourquoi": "Le Congrès à majorité démocrate peut relancer une législation fédérale qui n'a jusqu'ici pas trouvé de majorité.",
+          "source": "Euronews",
+          "url": "https://euronews.com/2026/12/30/ai-industry-leaders-to-testify-before-us-congress-amid-mounting-security-concerns",
+          "logo": "energycommerce.house.gov",
+          "importance": 3
+        },
+        {
+          "titre": "La Corée du Sud approuve un plan public de 4 645 Md won pour une IA de pointe pilotée par le privé",
+          "resume": "Le plan adopté le 30 décembre prévoit 4 645 Md won d'argent public en 2027. Un seul consortium sera retenu, les investisseurs privés devant détenir plus de 70 % du capital et l'État moins de 30 %. Les candidatures courent du 31 décembre au 30 mars, pour un lancement visé en juillet 2027 et des modèles d'au moins 2 000 Md de paramètres.",
+          "pourquoi": "Séoul veut une IA souveraine compétitive avec les meilleurs modèles ouverts, en misant sur un financement mixte.",
+          "source": "Unite.AI",
+          "url": "https://www.unite.ai/south-korea-approves-frontier-ai-plan-for-private-led-company/",
+          "logo": "msit.go.kr",
+          "importance": 2
+        }
+      ]
+    }
+  ]
+}
