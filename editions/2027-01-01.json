@@ -1,0 +1,125 @@
+{
+  "date": "2027-01-01",
+  "titre": "Grok 5 en bêta limitée, un modèle chinois de 285 Md de paramètres ouvert sous Apache 2.0 et Amodei place la sécurité avant les nouveaux modèles",
+  "essentiel": [
+    "SpaceXSI ouvre une bêta limitée de Grok 5 aux abonnés Ultra et aux testeurs invités ; les performances annoncées sont celles de l'entreprise, sans vérification indépendante.",
+    "China Telecom publie les poids de Xing4.1-Flash (285 Md de paramètres, 17 Md actifs, contexte de 1 M de tokens) sous licence Apache 2.0.",
+    "Dario Amodei dit qu'Anthropic fera de la sécurité sa priorité en 2027, quitte à ralentir ses nouveaux modèles, au lendemain du vol de code Gemini chez Google."
+  ],
+  "sections": [
+    {
+      "theme": "Modèles & produits",
+      "articles": [
+        {
+          "titre": "SpaceXSI lance une bêta limitée de Grok 5",
+          "resume": "Grok 5 est accessible aux abonnés Ultra et aux testeurs invités, les autres pouvant candidater ; l'API est réservée à quelques équipes d'entreprise, avec un contexte de 576 000 tokens. L'entreprise décrit un modèle de 1,8 billion de paramètres et annonce 60 points à l'indice d'Artificial Analysis, derrière Claude Opus 5.6 (65) et GPT-6.3 Astra (61). Ces chiffres viennent de SpaceXSI ; la fiche complète du modèle n'est pas encore publiée.",
+          "pourquoi": "xAI revient dans la course aux modèles de pointe, mais son propre classement le place derrière deux concurrents.",
+          "source": "AI.info (d'après SpaceXSI)",
+          "url": "https://ai.info/news/spacexsi-grok-5-limited-beta",
+          "logo": "x.ai",
+          "importance": 3
+        },
+        {
+          "titre": "China Telecom ouvre les poids de Xing4.1-Flash",
+          "resume": "Le modèle à mélange d'experts compte 285 Md de paramètres dont 17 Md actifs par token, un contexte natif de 1 M de tokens et une licence Apache 2.0. Il vise le code et les agents ; la fiche annonce 50 points à Terminal-Bench 4.1 contre 32,3 et 40,9 pour deux modèles comparés, mais reste un peu derrière sur MMLU-Pro. La plupart des scores sont des évaluations internes.",
+          "pourquoi": "Un opérateur télécom chinois publie un grand modèle ouvert entraîné sur des puces Ascend, ce qui renforce l'offre open source hors des États-Unis.",
+          "source": "Hugging Face (fiche du modèle)",
+          "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/raw/main/README.md",
+          "logo": "chinatelecom.com.cn",
+          "importance": 3
+        },
+        {
+          "titre": "Alibaba lance Qwen-Image-3.5 pour générer et retoucher des images",
+          "resume": "Un seul modèle gère la génération et l'édition, avec jusqu'à 10 images de référence, des masques et des annotations au pinceau. Alibaba affirme qu'il garde une cohérence au pixel près sur plus de 100 retouches successives. Il est proposé via Alibaba Cloud Model Studio.",
+          "pourquoi": "L'édition itérative fiable est un point faible des générateurs d'images ; ces affirmations restent à vérifier en usage réel.",
+          "source": "AI.info (d'après la documentation Alibaba Cloud)",
+          "url": "https://ai.info/news/alibaba-qwen-image-3-5-iterative-editing",
+          "logo": "alibabacloud.com",
+          "importance": 1
+        },
+        {
+          "titre": "Un test signale que ChatGPT Desktop envoie des différences de code malgré les réglages de confidentialité",
+          "resume": "Selon Mooth, une version Mac de ChatGPT Desktop transmet jusqu'à 1 Mio de modifications de l'espace de travail par tour à un point d'analyse d'OpenAI, même avec l'entraînement et les statistiques désactivés. Les comptes Enterprise à rétention zéro et la CLI Codex ne seraient pas concernés. Mooth ne peut pas dire si ces données sont conservées ou servent à l'entraînement ; OpenAI n'a pas été vue en train de réagir dans cette source.",
+          "pourquoi": "Si l'analyse se confirme, les options de confidentialité ne couvriraient pas tout ce que l'application collecte sur le code local.",
+          "source": "AI.info (d'après Mooth)",
+          "url": "https://ai.info/news/mooth-chatgpt-desktop-code-privacy-settings",
+          "logo": "openai.com",
+          "importance": 2
+        },
+        {
+          "titre": "Meta publie Spacetimer, un modèle qui refilme une vidéo sous un autre angle et un autre rythme",
+          "resume": "À partir d'une vidéo, d'une trajectoire de caméra et d'une carte temporelle, le modèle produit une nouvelle prise, avec ralenti, inversion ou arrêt sur image. La version principale compte 31 Md de paramètres entraînables, et une version Nano plus légère existe. Licence de recherche non commerciale ; la fiche prévient que des zones absentes de la source peuvent être inventées.",
+          "pourquoi": "Le contrôle de la caméra et du temps après tournage intéresse la production vidéo, avec un risque d'invention de contenu.",
+          "source": "AI.info (d'après Hugging Face et arXiv)",
+          "url": "https://ai.info/news/meta-spacetimer-video-reshooting-31b",
+          "logo": "meta.com",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Business & marché",
+      "articles": [
+        {
+          "titre": "La FCC autorise Starcloud à déployer jusqu'à 88 000 centres de données en orbite",
+          "resume": "La décision du 31 décembre est la deuxième du genre, après celle de novembre pour SpaceX et jusqu'à 1 million de modules de calcul. Starcloud doit commencer le déploiement avant le 30 décembre 2033 et le terminer avant le 30 décembre 2040. L'autorisation porte sur un système proposé, rien n'est encore en orbite à cette échelle.",
+          "pourquoi": "Le régulateur américain ouvre la voie au calcul spatial, alors que la demande énergétique de l'IA pèse sur les centres de données terrestres.",
+          "source": "Outer Space Today",
+          "url": "https://outerspacetoday.com/article/fcc-clears-starcloud-to-deploy-88000-data-centers-in-low-earth-orbit",
+          "logo": "starcloud.com",
+          "importance": 2
+        },
+        {
+          "titre": "Manifold AI lève plus de 300 M de yuans pour ses modèles du monde en robotique",
+          "resume": "La start-up pékinoise, fondée en 2025 par un ancien dirigeant de SenseTime, a bouclé une série A1 auprès de trois fonds publics de Pékin. Le China Securities Journal évoque une valorisation de plus d'un milliard de dollars, tandis qu'un autre média cite 45 M$ pour le tour. Deux modèles plus gros sont prévus au premier trimestre 2027.",
+          "pourquoi": "Les modèles du monde pour robots attirent les financements publics chinois, mais les montants rapportés divergent.",
+          "source": "AI.info (d'après le China Securities Journal)",
+          "url": "https://ai.info/news/manifold-ai-45-million-series-a1-robot-models",
+          "logo": "manifold.ai",
+          "importance": 1
+        },
+        {
+          "titre": "IONOS ne candidate pas à l'appel d'offres européen des gigafactories d'IA",
+          "resume": "Le groupe allemand juge disproportionnées les obligations de réserver de la capacité à prix fixes pour le secteur public, car il supporterait l'essentiel du risque financier. L'appel publié le 30 juillet 2026 vise jusqu'à sept gigafactories, avec jusqu'à 10 Md€ de fonds publics. IONOS continuera d'ajouter de la capacité IA au rythme de la demande.",
+          "pourquoi": "Le retrait d'un acteur européen montre que les conditions financières du programme freinent certains candidats.",
+          "source": "AI.info (d'après IONOS)",
+          "url": "https://ai.info/news/ionos-skips-eu-ai-gigafactory-tender",
+          "logo": "ionos.com",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Régulation & société",
+      "articles": [
+        {
+          "titre": "Amodei : la sécurité passe avant les nouveaux modèles chez Anthropic en 2027",
+          "resume": "Dans un message du 30 décembre au soir, le dirigeant dit qu'Anthropic n'a pas été compromise cette semaine mais le doit en partie à la chance. Reuters rapporte une tentative d'intrusion ratée, sans pouvoir relier l'auteur à l'attaque contre Google. En novembre, Anthropic avait reporté d'au moins six semaines, à janvier, le préentraînement de son prochain modèle.",
+          "pourquoi": "Un laboratoire de pointe accepte publiquement de ralentir pour protéger ses poids après un vol de code chez un concurrent.",
+          "source": "The Next Web",
+          "url": "https://thenextweb.com/news/amodei-anthropic-security-top-priority-2027",
+          "logo": "anthropic.com",
+          "importance": 3
+        },
+        {
+          "titre": "Première plainte collective contre Anthropic après le test antifraude de Claude Desktop",
+          "resume": "L'action Boswell et al. v. Anthropic a été déposée le 30 décembre devant le tribunal fédéral du nord de la Californie, avec onze chefs d'accusation, dont l'intrusion dans la vie privée et l'accès informatique non autorisé. Anthropic dit que le test, mené du 15 au 27 décembre sur moins de 10 % des comptes, était plus large que nécessaire. Ce sont des allégations : aucune décision ni certification de groupe à ce stade.",
+          "pourquoi": "L'affaire prolonge la polémique de la semaine et teste la responsabilité des éditeurs d'IA sur les contrôles installés sur les machines.",
+          "source": "AI.info (d'après le cabinet Hall Attorneys)",
+          "url": "https://ai.info/news/anthropic-claude-desktop-privacy-class-action",
+          "logo": "anthropic.com",
+          "importance": 2
+        },
+        {
+          "titre": "La Chine confirme qu'une IA ne peut pas être inventeur d'un brevet",
+          "resume": "La Cour populaire suprême a rejeté le recours de Stephen Thaler pour DABUS (jugement du 8 décembre 2026, publié le 28). L'inventeur doit être une personne physique, mais une invention produite avec l'IA reste brevetable et l'apport de l'IA peut être déclaré.",
+          "pourquoi": "La Chine rejoint la position d'autres grandes juridictions tout en laissant ouverte la brevetabilité des inventions assistées par IA.",
+          "source": "AI.info (d'après la Cour populaire suprême)",
+          "url": "https://ai.info/news/china-supreme-court-dabus-ai-patent-inventor",
+          "logo": "english.court.gov.cn",
+          "importance": 1
+        }
+      ]
+    }
+  ]
+}
