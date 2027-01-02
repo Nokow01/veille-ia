@@ -1,0 +1,134 @@
+{
+  "date": "2027-01-02",
+  "titre": "Anthropic reconnaît avoir envoyé des titres de chats à un prestataire antifraude, OpenAI publie des préprints revendiquant une preuve de Riemann non vérifiée et les lois américaines sur l'IA entrent en vigueur",
+  "essentiel": [
+    "Anthropic indique avoir transmis par erreur à Sift, son prestataire antifraude, des titres de chats, de projets et d'artefacts (de juin 2024 à décembre 2026) ainsi que, dans certains cas, la localisation mobile ; les conversations complètes n'ont pas été partagées.",
+    "OpenAI a mis en ligne 39 préprints de mathématiques qui revendiquent notamment la Grande hypothèse de Riemann ; ils n'ont pas été relus par des pairs et aucune évaluation indépendante n'était publiée au 1er janvier.",
+    "Le 1er janvier, les règles américaines sont entrées en vigueur : loi RAISE à New York, texte révisé au Colorado, divulgation des développeurs de modèles de pointe en Illinois ; des agences fédérales appellent par ailleurs à accélérer la migration vers la cryptographie post-quantique."
+  ],
+  "sections": [
+    {
+      "theme": "Modèles & produits",
+      "articles": [
+        {
+          "titre": "Anthropic reconnaît avoir envoyé par erreur des titres de chats à Sift",
+          "resume": "Anthropic explique que des titres de chats, de projets et d'artefacts, parfois des adresses de pages et, dans des cas limités, la localisation du mobile ont été transmis à Sift, son prestataire antifraude. Les conversations complètes et les requêtes API n'ont pas été partagées. L'entreprise dit corriger le problème, faire supprimer les données chez Sift et auditer ses autres prestataires ; elle demande de mettre à jour l'application mobile. Un chercheur avait publié le 31 décembre des fichiers de cache de Claude Desktop montrant selon lui un envoi similaire.",
+          "pourquoi": "Les titres peuvent reprendre mot pour mot des consignes d'utilisateurs : l'incident pèse sur la confiance dans la gestion des données, au moment où une plainte collective vise déjà l'entreprise.",
+          "source": "Centre d'aide Claude (Anthropic)",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "logo": "anthropic.com",
+          "importance": 3
+        },
+        {
+          "titre": "Apodex lance Flash 1.0, un modèle de 200 Md de paramètres pour la recherche scientifique",
+          "resume": "Ce modèle à mélange d'experts active environ 7 Md de paramètres par token et est proposé par API à 0,15 $ le million de tokens en entrée non mis en cache et 0,60 $ en sortie. Les scores cités (43,00 % à Terminal-Bench 4.1, 31 à l'indice d'Artificial Analysis) concernent une version préliminaire, antérieure à l'apprentissage par renforcement final. Un rapport technique est annoncé pour janvier.",
+          "pourquoi": "Les chiffres viennent de l'éditeur et ne sont pas encore vérifiés de façon indépendante, mais le prix très bas vise directement les modèles chinois ouverts.",
+          "source": "PR Newswire (Apodex)",
+          "url": "https://www.prnewswire.com/news-releases/introducing-apodex-flash-1-0--the-first-foundation-model-of-2027--born-in-silicon-valley-and-built-for-scientific-discovery-302977212.html",
+          "logo": "apodex.ai",
+          "importance": 2
+        },
+        {
+          "titre": "ByteDance ouvre un aperçu de SeedWorld, son « modèle de monde programmable »",
+          "resume": "SeedWorld 1.0 Preview génère des scènes interactives avec son intégré, dont on peut régler la disposition, le mouvement des objets et les angles de caméra. L'accès est réservé à des partenaires en entreprise invités, avec une liste d'attente. ByteDance revendique de meilleurs résultats sur cinq benchmarks publics et des politiques de robotique entraînées en simulation qui progressent sur de vrais robots ; ces résultats n'ont pas été vérifiés de façon indépendante.",
+          "pourquoi": "Les modèles de monde s'installent comme outil d'entraînement pour la robotique, un terrain où les groupes chinois avancent vite.",
+          "source": "ByteDance Seed",
+          "url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+          "logo": "bytedance.com",
+          "importance": 2
+        },
+        {
+          "titre": "Huawei annonce plus de 5 000 tokens/s par carte sur DeepSeek-V4.1-Flash",
+          "resume": "Selon Huawei, sa carte Atlas 650E dépasse 5 000 tokens par seconde en décodage (5 078 mesurés) avec un contexte de 128 000 tokens, soit 61,7 % de plus que la version précédente de son logiciel. Le test utilise des charges d'experts simulées et une acceptation spéculative fixe : les performances réelles seront différentes.",
+          "pourquoi": "Huawei cherche à montrer que ses puces Ascend peuvent servir de grands modèles ouverts sans recourir à Nvidia.",
+          "source": "FENGNEXT",
+          "url": "https://www.fengnext.com/news/huawei-atlas-650e-hits-5-000-tokens-s-decoding-on-deepseek-v4-1-flash-8zJZHqVAqXJ",
+          "logo": "huawei.com",
+          "importance": 1
+        }
+      ]
+    },
+    {
+      "theme": "Recherche & science",
+      "articles": [
+        {
+          "titre": "OpenAI publie 39 préprints revendiquant une preuve de la Grande hypothèse de Riemann",
+          "resume": "La série, déposée sur le dépôt GitHub de mathématiques d'OpenAI, revendique aussi la conjecture de Ramanujan généralisée et des cas de conjectures de Langlands, Hasse-Weil et Fontaine-Mazur. D'après MLQ.ai, les textes viennent d'un modèle interne non nommé et n'ont pas été relus par des pairs ; le dépôt parle de « différents stades de vérification » et renvoie à des énoncés Lean pour contrôle externe. Aucune évaluation indépendante n'était publiée au 1er janvier.",
+          "pourquoi": "Il s'agit d'affirmations non validées : tant que des mathématiciens ou des vérifications Lean complètes ne les confirment pas, il faut les traiter comme des revendications.",
+          "source": "AI.info (d'après MLQ.ai et le dépôt d'OpenAI)",
+          "url": "https://ai.info/news/openai-arithmetic-tensor-curve-preprints",
+          "logo": "openai.com",
+          "importance": 3
+        },
+        {
+          "titre": "Une « surprise de généralisation » mesure les échecs imprévus des modèles",
+          "resume": "Un préprint d'une équipe de 34 auteurs propose une métrique estimant à quel point un résultat sur un problème nouveau surprendrait quelqu'un qui connaît les scores d'évaluation du modèle. Appliquée à cinq familles de modèles sur 81 benchmarks, elle distingue des systèmes aux scores pourtant proches. Le banc SurpriseBench, centré sur les échecs, plafonne à 22 % pour les modèles testés.",
+          "pourquoi": "Elle s'attaque à la loi de Goodhart : des scores de benchmark élevés ne garantissent pas que le modèle tienne face à l'inédit.",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.51058",
+          "logo": "arxiv.org",
+          "importance": 2
+        },
+        {
+          "titre": "Newtonometry : le meilleur agent IA réussit 40,7 % de tâches de science appliquée",
+          "resume": "Des chercheurs de Surge AI ont construit 41 tâches rédigées par des scientifiques et ingénieurs, dont beaucoup contiennent des fichiers erronés que l'agent doit repérer. Sur 36 configurations, la meilleure (GPT 6.3 Astra) passe 40,7 % des essais et la médiane 5,3 % ; dix tâches n'ont aucun succès. La notation utilise un modèle Claude comme juge, ce qui introduit une possible part de subjectivité.",
+          "pourquoi": "Le test montre que les agents peinent encore à détecter des erreurs non signalées dans des dossiers de travail réalistes.",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/2612.49532",
+          "logo": "surgehq.ai",
+          "importance": 2
+        }
+      ]
+    },
+    {
+      "theme": "Régulation & société",
+      "articles": [
+        {
+          "titre": "Les nouvelles règles américaines sur l'IA entrent en vigueur au 1er janvier",
+          "resume": "À New York, la loi RAISE oblige les développeurs de modèles de pointe à publier leurs cadres de sécurité et à déclarer les incidents majeurs ; les amendes maximales sont de 1 M$ puis 3 M$, et les petits développeurs sont exemptés. Le Colorado applique une version révisée de sa loi, centrée sur les décisions automatisées, avec notamment des obligations pour les chatbots envers les mineurs. La Californie met en œuvre des lois sur la transparence des contenus IA et les centres de données. La loi new-yorkaise sur les chatbots émotionnels est repoussée au 1er juin 2027.",
+          "pourquoi": "Faute de cadre fédéral, ce sont les États qui fixent les règles, ce qui crée un patchwork que les laboratoires doivent gérer.",
+          "source": "AI.info (d'après The Verge)",
+          "url": "https://ai.info/news/state-ai-rules-colorado-new-york-california-2027",
+          "logo": "ny.gov",
+          "importance": 3
+        },
+        {
+          "titre": "Des agences américaines demandent d'accélérer la migration vers la cryptographie post-quantique",
+          "resume": "Dans une déclaration du 30 décembre, l'ODNI, la NSA, la CISA, le NIST et le bureau du cyber-directeur national estiment que des découvertes de laboratoires d'IA de pointe menacent certains algorithmes à clé publique. Ils demandent d'atténuer sans attendre l'usage de DSA, de groupes Diffie-Hellman obsolètes et de la cryptographie à couplages, et d'accélérer la transition des courbes elliptiques comme P-256 et Ed25519. Leur évaluation de début décembre (pas de menace immédiate et généralisée) n'a pas changé.",
+          "pourquoi": "Les autorités présentent pour la première fois les progrès de l'IA comme un facteur d'urgence pour le calendrier de la cryptographie.",
+          "source": "CISA",
+          "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+          "logo": "cisa.gov",
+          "importance": 2
+        },
+        {
+          "titre": "La Virginie déclare l'état d'urgence après des cyberattaques contre ses agences",
+          "resume": "La gouverneure a signé le 31 décembre un décret mobilisant la Garde nationale pour la cybersécurité et autorisant jusqu'à 12 M$ de fonds d'urgence, pour 45 jours. Deux agences ont été touchées les 24 et 25 décembre. Son bureau affirme que l'IA accroît la vitesse et l'ampleur des attaques ; selon l'article, la Virginie est le cinquième État à déclarer une urgence de ce type en décembre.",
+          "pourquoi": "La menace d'attaques assistées par IA pousse des États à recourir à des mesures d'exception.",
+          "source": "AI.info (d'après le bureau du gouverneur de Virginie)",
+          "url": "https://ai.info/news/virginia-cyber-emergency-national-guard-ai",
+          "logo": "virginia.gov",
+          "importance": 2
+        },
+        {
+          "titre": "L'Illinois impose une déclaration aux développeurs de modèles de pointe",
+          "resume": "Depuis le 1er janvier, les grands développeurs de modèles de pointe actifs dans l'État doivent déposer une déclaration à jour, renouvelée chaque année. La loi SB 315, signée en juillet 2026, prévoit aussi des canaux de signalement confidentiels et des audits indépendants, au plus tôt à partir de 2028.",
+          "pourquoi": "Après New York, un deuxième grand État impose de la transparence aux laboratoires.",
+          "source": "AI.info (d'après l'agence IEMA de l'Illinois)",
+          "url": "https://ai.info/news/illinois-frontier-ai-developer-disclosures",
+          "logo": "illinois.gov",
+          "importance": 1
+        },
+        {
+          "titre": "Plaud confirme qu'un intrus a accédé à des enregistrements et résumés IA de clients",
+          "resume": "Plaud a détecté le 15 décembre une activité non autorisée dans une partie de son stockage AWS ; le 31 décembre, elle a identifié les espaces de travail concernés (enregistrements, transcriptions et résumés). L'entreprise dit n'avoir aucune preuve d'utilisation abusive, a prévenu les autorités et offre 90 jours d'abonnement aux clients touchés.",
+          "pourquoi": "Les enregistrements de réunions stockés dans le cloud sont des données sensibles, et l'alerte aux clients a pris deux semaines.",
+          "source": "Plaud",
+          "url": "https://security.plaud.ai/notice",
+          "logo": "plaud.ai",
+          "importance": 1
+        }
+      ]
+    }
+  ]
+}
